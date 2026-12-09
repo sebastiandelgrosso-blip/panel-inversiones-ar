@@ -1,13 +1,257 @@
 {
- "actualizado": "2026-12-08T23:29:28.728Z",
+ "actualizado": "2026-12-09T07:54:43.937Z",
  "items": [
   {
-   "t": "Samsung to acquire Modexus Solutions for $14.5 billion in AI cooling push",
+   "t": "El Gobierno promulgó la reforma de la Carta Orgánica del Banco Central: que cambiará en las reservas y el financiamiento",
+   "link": "https://www.infobae.com/economia/2026/12/09/el-gobierno-promulgo-la-reforma-de-la-carta-organica-del-banco-central-que-cambiara-en-las-reservas-y-el-financiamiento/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-09T07:40:18.000Z",
+   "tags": []
+  },
+  {
+   "t": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+   "link": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-09T06:24:15.000Z",
+   "tags": []
+  },
+  {
+   "t": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+   "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-09T06:03:11.000Z",
+   "tags": []
+  },
+  {
+   "t": "Israel is one vote away from a post-Netanyahu era. Here's what could change",
+   "link": "https://www.cnbc.com/2026/12/09/israel-eisenkot-government-policy.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-09T06:00:01.000Z",
+   "tags": []
+  },
+  {
+   "t": "El Gobierno busca ponerle un techo al riesgo país para que no contagie al dólar durante 2027",
+   "link": "https://www.infobae.com/economia/2026/12/09/el-gobierno-busca-ponerle-un-techo-al-riesgo-pais-para-que-no-contagie-al-dolar-durante-2027/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-09T05:39:02.000Z",
+   "tags": [
+    "BONOS"
+   ]
+  },
+  {
+   "t": "El anuncio de recompra de deuda ató el escenario externo y el interno",
+   "link": "https://www.infobae.com/economia/2026/12/09/el-anuncio-de-recompra-de-deuda-ato-el-escenario-externo-y-el-interno/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-09T05:38:22.000Z",
+   "tags": [
+    "BONOS"
+   ]
+  },
+  {
+   "t": "Bienes Personales 2026: qué hacer con los dólares antes de fin de año para pagar menos impuestos",
+   "link": "https://www.infobae.com/economia/2026/12/09/bienes-personales-2026-que-hacer-con-los-dolares-antes-de-fin-de-ano-para-pagar-menos-impuestos/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-09T05:37:59.000Z",
+   "tags": []
+  },
+  {
+   "t": "En qué invertir el aguinaldo para proteger los ahorros, ganarle a la inflación y generar ganancias",
+   "link": "https://www.infobae.com/economia/2026/12/09/en-que-invertir-el-aguinaldo-para-proteger-los-ahorros-ganarle-a-la-inflacion-y-generar-ganancias/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-09T05:36:46.000Z",
+   "tags": []
+  },
+  {
+   "t": "A poco del cierre de año: cómo terminan las ventas de autos 0 Km en 2026, quiénes son los ganadores y quienes los perdedores",
+   "link": "https://www.infobae.com/economia/2026/12/09/a-poco-del-cierre-de-ano-como-terminan-las-ventas-de-autos-0-km-en-2026-quienes-son-los-ganadores-y-quienes-los-perdedores/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-09T05:36:17.000Z",
+   "tags": []
+  },
+  {
+   "t": "Supermiércoles de tasas: la Reserva Federal de EEUU y el Banco Central de Brasil darán hoy señales clave para la Argentina",
+   "link": "https://www.infobae.com/economia/2026/12/09/supermiercoles-de-tasas-la-reserva-federal-de-eeuu-y-el-banco-central-de-brasil-daran-hoy-senales-clave-para-la-argentina/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-09T05:35:48.000Z",
+   "tags": []
+  },
+  {
+   "t": "Anses apura los pagos de diciembre para que lleguen antes de las fiestas: cuándo se cobran haberes y aguinaldos",
+   "link": "https://www.infobae.com/economia/2026/12/09/anses-apura-los-pagos-de-diciembre-para-que-lleguen-antes-de-las-fiestas-cuando-se-cobran-haberes-y-aguinaldos/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-09T05:34:59.000Z",
+   "tags": []
+  },
+  {
+   "t": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
+   "link": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-09T04:59:38.000Z",
+   "tags": []
+  },
+  {
+   "t": "Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges",
+   "link": "https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-09T04:12:45.000Z",
+   "tags": []
+  },
+  {
+   "t": "How to stop money anxiety from ruining your holidays",
+   "link": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories",
+   "src": "MarketWatch",
+   "region": "US",
+   "fecha": "2026-12-09T04:08:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
    "link": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
    "src": "CNBC",
    "region": "US",
-   "fecha": "2026-12-08T23:24:53.000Z",
+   "fecha": "2026-12-09T03:58:35.000Z",
    "tags": []
+  },
+  {
+   "t": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+   "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-09T03:22:14.000Z",
+   "tags": [
+    "NVDA"
+   ]
+  },
+  {
+   "t": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+   "link": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-09T03:15:59.000Z",
+   "tags": []
+  },
+  {
+   "t": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
+   "link": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-09T03:01:08.000Z",
+   "tags": []
+  },
+  {
+   "t": "Diálogos de Wall Street: la Fed va por otra suba de tasas pese al temblor de la IA",
+   "link": "https://www.ambito.com/finanzas/dialogos-wall-street-la-fed-va-otra-suba-tasas-pese-al-temblor-la-ia-n6353821",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-09T03:00:00.000Z",
+   "tags": [
+    "SPY"
+   ]
+  },
+  {
+   "t": "Calendario Anses: cuándo cobro la AUH en diciembre 2026 si mi DNI termina en 1",
+   "link": "https://www.lanacion.com.ar/economia/calendario-anses-cuando-cobro-la-auh-en-diciembre-2026-si-mi-dni-termina-en-1-nid08122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-09T02:33:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
+   "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
+   "src": "MarketWatch",
+   "region": "US",
+   "fecha": "2026-12-09T02:30:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+   "link": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-09T02:19:47.000Z",
+   "tags": []
+  },
+  {
+   "t": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+   "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+   "src": "MarketWatch",
+   "region": "US",
+   "fecha": "2026-12-09T02:15:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Consumo bajo presión: los ingresos de los hogares cayeron 4% en el último año y empataron los niveles de 2023",
+   "link": "https://www.ambito.com/economia/consumo-presion-los-ingresos-los-hogares-cayeron-4-el-ultimo-ano-y-empataron-los-niveles-2023-n6353717",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-09T01:12:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Lululemon is staring down yet another reset: ‘Our beloved icons became stale’",
+   "link": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
+   "src": "MarketWatch",
+   "region": "US",
+   "fecha": "2026-12-09T01:03:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
+   "link": "https://www.cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-09T00:43:18.000Z",
+   "tags": []
+  },
+  {
+   "t": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
+   "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
+   "src": "MarketWatch",
+   "region": "US",
+   "fecha": "2026-12-09T00:31:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Cae el riesgo país y perfora la barrera de los 900 puntos tras los dichos de Milei sobre una posible recompra de bonos soberanos",
+   "link": "https://www.infobae.com/economia/2026/12/08/retrocede-el-riesgo-pais-pero-caen-las-acciones-argentinas-que-se-operan-en-nueva-york/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-09T00:16:10.000Z",
+   "tags": [
+    "BONOS"
+   ]
+  },
+  {
+   "t": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
+   "link": "https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-08T23:58:53.000Z",
+   "tags": []
+  },
+  {
+   "t": "Qué es una recompra de deuda, cuántos dólares necesitaría y cómo es que puede bajar al riesgo país",
+   "link": "https://www.infobae.com/economia/2026/12/08/que-es-una-recompra-de-deuda-cuantos-dolares-necesitaria-y-como-es-que-puede-bajar-al-riesgo-pais/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-08T23:47:11.000Z",
+   "tags": [
+    "BONOS"
+   ]
   },
   {
    "t": "Lululemon says it will exit footwear category, reports declining sales",
@@ -36,16 +280,6 @@
    ]
   },
   {
-   "t": "Cae el riesgo país y perfora la barrera de los 900 puntos tras los dichos de Milei sobre una posible recompra de bonos soberanos",
-   "link": "https://www.infobae.com/economia/2026/12/08/retrocede-el-riesgo-pais-pero-caen-las-acciones-argentinas-que-se-operan-en-nueva-york/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-08T23:07:40.000Z",
-   "tags": [
-    "BONOS"
-   ]
-  },
-  {
    "t": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
    "link": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html",
    "src": "CNBC",
@@ -62,16 +296,6 @@
    "region": "AR",
    "fecha": "2026-12-08T22:45:20.000Z",
    "tags": []
-  },
-  {
-   "t": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-   "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-08T22:38:45.000Z",
-   "tags": [
-    "NVDA"
-   ]
   },
   {
    "t": "Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says",
@@ -121,14 +345,6 @@
    ]
   },
   {
-   "t": "Investors are anxious ahead of the Federal Reserve’s interest-rate decision. These charts show why.",
-   "link": "https://www.marketwatch.com/story/investors-are-anxious-ahead-of-the-federal-reserves-interest-rate-decision-these-charts-show-why-825efae6?mod=mw_rss_topstories",
-   "src": "MarketWatch",
-   "region": "US",
-   "fecha": "2026-12-08T22:06:00.000Z",
-   "tags": []
-  },
-  {
    "t": "Mariano Balbarrey, de la cerveza en un cuartito a un acuerdo inédito: “Es como conseguir la licencia para fabricar Ferrari”",
    "link": "https://www.lanacion.com.ar/economia/campo/mariano-balbarrey-de-la-cerveza-en-un-cuartito-a-un-acuerdo-inedito-es-como-conseguir-la-licencia-nid08122026/",
    "src": "La Nación",
@@ -141,14 +357,6 @@
    "link": "https://www.ambito.com/finanzas/criptomonedas-bitcoin-cae-y-las-altcoins-registran-perdidas-4-n6353675",
    "src": "Ámbito",
    "region": "AR",
-   "fecha": "2026-12-08T22:00:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Lululemon has gotten off to a tough start this holiday season",
-   "link": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
-   "src": "MarketWatch",
-   "region": "US",
    "fecha": "2026-12-08T22:00:00.000Z",
    "tags": []
   },
@@ -166,14 +374,6 @@
    "src": "Ámbito",
    "region": "AR",
    "fecha": "2026-12-08T21:59:27.000Z",
-   "tags": []
-  },
-  {
-   "t": "Has inflation peaked? This bond giant says yes.",
-   "link": "https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories",
-   "src": "MarketWatch",
-   "region": "US",
-   "fecha": "2026-12-08T21:56:00.000Z",
    "tags": []
   },
   {
@@ -203,16 +403,6 @@
    "tags": []
   },
   {
-   "t": "Qué es una recompra de deuda, cuántos dólares necesitaría y cómo es que puede bajar al riesgo país",
-   "link": "https://www.infobae.com/economia/2026/12/08/que-es-una-recompra-de-deuda-cuantos-dolares-necesitaria-y-como-es-que-puede-bajar-al-riesgo-pais/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-08T21:40:39.000Z",
-   "tags": [
-    "BONOS"
-   ]
-  },
-  {
    "t": "El riesgo país cayó con fuerza por debajo de los 900 puntos y los ADRs avanzaron sobre el final de la rueda",
    "link": "https://www.ambito.com/finanzas/los-adrs-extienden-las-perdidas-pero-el-riesgo-pais-se-mantiene-debajo-los-1000-puntos-n6353645",
    "src": "Ámbito",
@@ -221,22 +411,6 @@
    "tags": [
     "BONOS"
    ]
-  },
-  {
-   "t": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-   "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-   "src": "MarketWatch",
-   "region": "US",
-   "fecha": "2026-12-08T21:30:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
-   "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
-   "src": "MarketWatch",
-   "region": "US",
-   "fecha": "2026-12-08T21:15:00.000Z",
-   "tags": []
   },
   {
    "t": "El Banco Central hace equilibrio para tratar de evitar presiones sobre las tasas",
@@ -525,14 +699,6 @@
    ]
   },
   {
-   "t": "‘Take your 5%’: Why the market may keep moving into bonds through the Fed's next rate hike",
-   "link": "https://www.cnbc.com/2026/12/08/bonds-federal-reserve-kevin-warsh-rates.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-08T16:27:27.000Z",
-   "tags": []
-  },
-  {
    "t": "Javier Milei anticipó una posible recompra de bonos: \"Desaparecería el riesgo país\"",
    "link": "https://www.ambito.com/economia/javier-milei-anticipo-una-posible-recompra-bonos-desapareceria-el-riesgo-pais-n6353664",
    "src": "Ámbito",
@@ -623,14 +789,6 @@
    "tags": [
     "NVDA"
    ]
-  },
-  {
-   "t": "How automating retirement savings can help you stay on track: It's like a 'cheat code,' says CFP",
-   "link": "https://www.cnbc.com/make-it/2026/12/08/how-automating-retirement-savings-can-help-you-stay-on-track.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-08T15:15:01.000Z",
-   "tags": []
   },
   {
    "t": "Los expertos daban por hecha la fusión entre Tesla y SpaceX: por qué se cayó a último momento",
@@ -765,27 +923,11 @@
    "tags": []
   },
   {
-   "t": "KKR's Eric Mogelof: The Blue Wave won't stop the rising tide of alts",
-   "link": "https://www.cnbc.com/2026/12/08/kkrs-eric-mogelof-the-blue-wave-wont-stop-the-rising-tide-of-alts.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-08T14:00:01.000Z",
-   "tags": []
-  },
-  {
    "t": "El último fin de semana largo del año antes de las Fiestas tuvo una facturación de $399.290 millones",
    "link": "https://www.lanacion.com.ar/economia/el-ultimo-fin-de-semana-largo-del-ano-antes-de-las-fiestas-tuvo-una-facturacion-de-399290-millones-nid08122026/",
    "src": "La Nación",
    "region": "AR",
    "fecha": "2026-12-08T13:57:29.000Z",
-   "tags": []
-  },
-  {
-   "t": "Congress eyes first farm bill passage since 2018",
-   "link": "https://www.cnbc.com/2026/12/08/farm-bill-congress-groceries-ethanol.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-08T13:51:48.000Z",
    "tags": []
   },
   {
@@ -797,39 +939,11 @@
    "tags": []
   },
   {
-   "t": "Santoli: S&P 500 heads for just an average return year after Nvidia, Tesla and bitcoin turmoil",
-   "link": "https://www.cnbc.com/2026/12/08/sp-500-on-pace-for-average-2026-return.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-08T13:35:52.000Z",
-   "tags": [
-    "NVDA",
-    "TSLA",
-    "SPY"
-   ]
-  },
-  {
-   "t": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
-   "link": "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-08T13:12:17.000Z",
-   "tags": []
-  },
-  {
    "t": "Inflación: los precios de los alimentos muestran señales de desaceleración y se moderan las proyecciones de diciembre",
    "link": "https://www.ambito.com/economia/inflacion-los-precios-los-alimentos-muestran-senales-desaceleracion-y-se-moderan-las-proyecciones-diciembre-n6353576",
    "src": "Ámbito",
    "region": "AR",
    "fecha": "2026-12-08T13:08:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Why one CEO argues that this real estate sector is 'almost immune to the economic cycle'",
-   "link": "https://www.cnbc.com/2026/12/08/ceo-says-this-real-estate-sector-is-almost-immune-to-economic-cycle.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-08T13:00:40.000Z",
    "tags": []
   },
   {
@@ -1148,123 +1262,6 @@
    "src": "Infobae",
    "region": "AR",
    "fecha": "2026-12-08T05:49:41.000Z",
-   "tags": []
-  },
-  {
-   "t": "La inflación arrancó diciembre con variaciones mínimas: qué esperan las consultoras para el último mes del año",
-   "link": "https://www.infobae.com/economia/2026/12/08/la-inflacion-arranco-diciembre-con-variaciones-minimas-que-esperan-las-consultoras-para-el-ultimo-mes-del-ano/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-08T05:40:43.000Z",
-   "tags": []
-  },
-  {
-   "t": "Se amplía la brecha de los ingresos en el país: qué provincias ganaron y cuáles perdieron en los últimos tres años",
-   "link": "https://www.infobae.com/economia/2026/12/08/se-amplia-la-brecha-de-los-ingresos-en-el-pais-que-provincias-ganaron-y-cuales-perdieron-en-los-ultimos-tres-anos/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-08T05:40:25.000Z",
-   "tags": []
-  },
-  {
-   "t": "Cambios en los planes de ahorro para comprar autos: por qué el Gobierno insiste con desregular y qué tendrían que hacer los usuarios",
-   "link": "https://www.infobae.com/economia/2026/12/08/cambios-en-los-planes-de-ahorro-para-comprar-autos-por-que-el-gobierno-insiste-con-desregular-y-que-tendrian-que-hacer-los-usuarios/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-08T05:40:05.000Z",
-   "tags": []
-  },
-  {
-   "t": "El gasto público repuntó en noviembre, pero el ajuste persiste: cuáles son las áreas con mayores recortes en 2026",
-   "link": "https://www.infobae.com/economia/2026/12/08/el-gasto-publico-repunto-en-noviembre-pero-el-ajuste-persiste-cuales-son-las-areas-con-mayores-recortes-en-2026/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-08T05:37:29.000Z",
-   "tags": []
-  },
-  {
-   "t": "Un gigante de Wall Street dejó afuera a la Argentina de los países para invertir y el mercado apuesta a una recompra de deuda",
-   "link": "https://www.infobae.com/economia/2026/12/08/un-gigante-de-wall-street-dejo-afuera-a-la-argentina-de-los-paises-para-invertir-y-el-mercado-apuesta-a-una-recompra-de-deuda/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-08T05:37:12.000Z",
-   "tags": [
-    "SPY",
-    "BONOS"
-   ]
-  },
-  {
-   "t": "“Se equivocan”: por qué la crisis de Nvidia no puede compararse con la burbuja puntocom de los 2000, según un millonario argentino",
-   "link": "https://www.infobae.com/economia/2026/12/08/se-equivocan-por-que-la-crisis-de-nvidia-no-puede-compararse-con-la-burbuja-puntocom-de-los-2000-segun-un-millonario-argentino/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-08T05:34:10.000Z",
-   "tags": [
-    "NVDA"
-   ]
-  },
-  {
-   "t": "El debate de la pobreza debería centrarse en cómo crecer",
-   "link": "https://www.infobae.com/opinion/2026/12/08/el-debate-de-la-pobreza-deberia-centrarse-en-como-crecer/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-08T05:33:54.000Z",
-   "tags": []
-  },
-  {
-   "t": "Artesanos, costumbres y mitos de una tradición que nació entre el fuego y el acero",
-   "link": "https://www.lanacion.com.ar/economia/campo/artesanos-costumbres-y-mitos-de-una-tradicion-que-nacio-entre-el-fuego-y-el-acero-nid05122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-08T03:23:16.000Z",
-   "tags": []
-  },
-  {
-   "t": "La difícil tarea de construir la  competitividad metro a metro en la agroindustria",
-   "link": "https://www.lanacion.com.ar/economia/campo/la-dificil-tarea-de-construir-la-competitividad-metro-a-metro-en-la-agroindustria-nid05122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-08T03:21:50.000Z",
-   "tags": []
-  },
-  {
-   "t": "Gabriel Pinto Cáceres, creador de la ingeniosa expendedora de carne: “A esta primera máquina la consideramos un laboratorio”",
-   "link": "https://www.lanacion.com.ar/economia/campo/gabriel-pinto-caceres-creador-de-la-ingeniosa-expendedora-de-carne-a-esta-primera-maquina-la-nid06122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-08T03:20:06.000Z",
-   "tags": []
-  },
-  {
-   "t": "Leche de burra: un emprendimiento argentino quedó entre los más innovadores del planeta",
-   "link": "https://www.lanacion.com.ar/economia/campo/leche-de-burra-un-emprendimiento-argentino-quedo-entre-los-mas-innovadores-del-planeta-nid07122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-08T03:18:27.000Z",
-   "tags": []
-  },
-  {
-   "t": "“Ni soñaba con esto”: invirtió US$200.000 con ocho amigos y recuperó una bodega cerrada de la Patagonia",
-   "link": "https://www.lanacion.com.ar/economia/campo/ni-sonaba-con-esto-invirtio-us200000-con-ocho-amigos-y-recupero-una-bodega-cerrada-de-la-patagonia-nid05122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-08T03:16:51.000Z",
-   "tags": []
-  },
-  {
-   "t": "Tasas: los inversores también están atentos a lo que haga Suiza",
-   "link": "https://www.ambito.com/economia/tasas-los-inversores-tambien-estan-atentos-lo-que-haga-suiza-n6353500",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-08T03:00:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Federico Lauría: construyó un gigante del entretenimiento a partir de la libertad creativa y la colaboración",
-   "link": "https://www.lanacion.com.ar/economia/federico-lauria-construyo-un-gigante-del-entretenimiento-a-partir-de-la-libertad-creativa-y-la-nid07122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-08T02:55:00.000Z",
    "tags": []
   }
  ]
