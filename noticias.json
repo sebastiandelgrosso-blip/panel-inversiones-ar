@@ -1,204 +1,768 @@
 {
- "actualizado": "2026-12-15T06:32:05.532Z",
+ "actualizado": "2026-12-16T02:37:46.495Z",
  "items": [
-  {
-   "t": "Reunión clave: Caputo tendrá un mano a mano con Scott Bessent y hay expectativa por el apoyo de EEUU al Gobierno",
-   "link": "https://www.infobae.com/economia/2026/12/15/reunion-clave-caputo-tendra-un-mano-a-mano-con-scott-bessent-y-hay-expectativa-por-el-apoyo-de-eeuu-al-gobierno/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-15T06:10:21.000Z",
-   "tags": [
-    "BONOS"
-   ]
-  },
-  {
-   "t": "Tras el derrumbe bursátil, empresas argentinas salieron a recomprar sus propias acciones",
-   "link": "https://www.infobae.com/economia/2026/12/15/tras-el-derrumbe-bursatil-empresas-argentinas-salieron-a-recomprar-sus-propias-acciones/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-15T06:10:01.000Z",
-   "tags": []
-  },
-  {
-   "t": "El Gobierno reforzó el poder de fuego del Banco Central para contener el dólar a diez meses de las elecciones",
-   "link": "https://www.infobae.com/economia/2026/12/15/el-gobierno-reforzo-el-poder-de-fuego-del-banco-central-para-contener-el-dolar-a-diez-meses-de-las-elecciones/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-15T06:09:54.000Z",
-   "tags": []
-  },
-  {
-   "t": "Con menos producción de autos y más importaciones, la industria autopartista agudizó su crisis en octubre y volvió a caer",
-   "link": "https://www.infobae.com/economia/2026/12/15/con-menos-produccion-de-autos-y-mas-importaciones-la-industria-autopartista-agudizo-su-crisis-en-octubre-y-volvio-a-caer/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-15T06:09:47.000Z",
-   "tags": []
-  },
-  {
-   "t": "Con el riesgo país cerca de 1.000 puntos, el mercado espera una señal de Estados Unidos",
-   "link": "https://www.infobae.com/economia/2026/12/15/con-el-riesgo-pais-cerca-de-1000-puntos-el-mercado-espera-una-senal-de-estados-unidos/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-15T06:09:35.000Z",
-   "tags": [
-    "BONOS"
-   ]
-  },
-  {
-   "t": "El peligro de enamorarse de los indicadores económicos",
-   "link": "https://www.infobae.com/opinion/2026/12/15/el-peligro-de-enamorarse-de-los-indicadores-economicos/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-15T06:09:29.000Z",
-   "tags": []
-  },
-  {
-   "t": "Hoy se conoce el dato de inflación de noviembre: qué número esperan las consultoras",
-   "link": "https://www.infobae.com/economia/2026/12/15/hoy-se-conoce-el-dato-de-inflacion-de-noviembre-que-numero-esperan-las-consultoras/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-15T06:09:10.000Z",
-   "tags": []
-  },
-  {
-   "t": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
-   "link": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-15T05:37:05.000Z",
-   "tags": [
-    "NVDA"
-   ]
-  },
-  {
-   "t": "G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further",
-   "link": "https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-15T05:34:32.000Z",
-   "tags": []
-  },
-  {
-   "t": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
-   "link": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-15T05:03:54.000Z",
-   "tags": []
-  },
-  {
-   "t": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
-   "link": "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-15T04:43:03.000Z",
-   "tags": []
-  },
-  {
-   "t": "China's economy shows continued weakness in November as key economic indicators disappoint",
-   "link": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-15T03:30:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Read the email threatening to end the Lakers' TV deal",
-   "link": "https://www.cnbc.com/2026/12/14/read-the-email-threatening-to-end-the-lakers-tv-deal.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-15T03:17:51.000Z",
-   "tags": []
-  },
-  {
-   "t": "Dólar blue hoy: a cuánto opera este martes 15 de diciembre",
-   "link": "https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-opera-este-martes-15-diciembre-n6355906",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-15T03:01:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Dólar hoy: a cuánto cotiza este martes 15 de diciembre",
-   "link": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-martes-15-diciembre-n6355905",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-15T03:01:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "El INDEC da a conocer la inflación de noviembre, que podría ser la más baja del año",
-   "link": "https://www.ambito.com/inflacion-noviembre-2026",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-15T03:00:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Luis Perez Companc: uno de los principales inversores de la Argentina, con una estrategia enfocada en energía, agro y alimentos",
-   "link": "https://www.lanacion.com.ar/economia/luis-perez-companc-uno-de-los-principales-inversores-de-la-argentina-con-una-estrategia-enfocada-en-nid14122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-15T02:55:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "El Gobierno intimó a ATE por el paro de aeropuertos: qué pasará con la medida de fuerza",
-   "link": "https://www.infobae.com/economia/2026/12/15/el-gobierno-intimo-a-ate-por-el-paro-de-aeropuertos-que-pasara-con-la-medida-de-fuerza/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-15T02:46:21.000Z",
-   "tags": []
-  },
   {
    "t": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?",
    "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
    "src": "MarketWatch",
    "region": "US",
-   "fecha": "2026-12-15T02:15:00.000Z",
+   "fecha": "2026-12-16T02:30:00.000Z",
    "tags": []
+  },
+  {
+   "t": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
+   "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+   "src": "MarketWatch",
+   "region": "US",
+   "fecha": "2026-12-16T02:15:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Luis Caputo celebró la renovación del swap con EEUU y abrió la puerta a una recompra de deuda",
+   "link": "https://www.ambito.com/economia/luis-caputo-celebro-la-renovacion-del-swap-y-analiza-recomprar-deuda-n6356315",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-16T02:05:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Warren Buffett left 99% of his estate to charity — but that’s not even the most surprising part of his will",
+   "link": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
+   "src": "MarketWatch",
+   "region": "US",
+   "fecha": "2026-12-16T02:00:00.000Z",
+   "tags": [
+    "BRKB"
+   ]
+  },
+  {
+   "t": "“EEUU está plenamente comprometido con la estabilización de Argentina”: Bessent confirmó el swap y dijo que visitará el país en 2027",
+   "link": "https://www.infobae.com/economia/2026/12/15/caputo-se-reunio-con-el-secretario-del-tesoro-de-eeuu-scott-bessent-mas-tarde-daremos-precisiones/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-16T01:53:16.000Z",
+   "tags": []
+  },
+  {
+   "t": "Wall Street no encuentra piso: los temores por la inflación y la IA volvieron a golpear al mercado",
+   "link": "https://www.ambito.com/finanzas/wall-street-busca-recuperarse-el-balance-oracle-mientras-repunta-el-oro-y-cae-el-petroleo-us84-n6355936",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-16T01:44:00.000Z",
+   "tags": [
+    "SPY"
+   ]
+  },
+  {
+   "t": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
+   "link": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
+   "src": "MarketWatch",
+   "region": "US",
+   "fecha": "2026-12-16T01:35:00.000Z",
+   "tags": [
+    "NVDA"
+   ]
+  },
+  {
+   "t": "Finanzas al día: novedades de bancos, inversiones y mercado de capitales",
+   "link": "https://www.ambito.com/economia/finanzas-al-dia-novedades-bancos-inversiones-y-mercado-capitales-n6335525",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-16T01:31:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
+   "link": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-16T01:30:39.000Z",
+   "tags": []
+  },
+  {
+   "t": "Caputo confirmó que analiza una recompra de deuda y que busca el respaldo de Estados Unidos",
+   "link": "https://www.lanacion.com.ar/economia/luis-caputo-destaco-la-relacion-fluida-con-eeuu-y-dijo-que-el-riesgo-pais-sube-por-y-el-lio-nid15122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-16T01:30:17.000Z",
+   "tags": [
+    "BONOS"
+   ]
+  },
+  {
+   "t": "El FMI advirtió que la debilidad económica podría presionar al dólar en 2027 y detalló el plan de intervención oficial",
+   "link": "https://www.lanacion.com.ar/economia/el-fmi-advirtio-que-la-debilidad-economica-podria-presionar-al-dolar-en-2027-y-detallo-el-plan-de-nid15122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-16T01:17:01.000Z",
+   "tags": []
+  },
+  {
+   "t": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
+   "link": "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-16T01:16:48.000Z",
+   "tags": []
+  },
+  {
+   "t": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
+   "link": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-16T01:14:13.000Z",
+   "tags": [
+    "NVDA"
+   ]
+  },
+  {
+   "t": "El fantasma de la inflación, la maquinita y el plan platita: el video hecho con IA con el que Milei festejó la inflación de 1,5%",
+   "link": "https://www.infobae.com/economia/2026/12/15/el-fantasma-de-la-inflacion-la-maquinita-y-el-plan-platita-el-video-hecho-con-ia-con-el-que-milei-festejo-la-inflacion-de-15/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-16T01:07:18.000Z",
+   "tags": []
+  },
+  {
+   "t": "El FMI le otorgó un waiver a la Argentina por no cumplir las metas fiscales de junio",
+   "link": "https://www.ambito.com/economia/el-fmi-le-otorgo-un-waiver-la-argentina-no-cumplir-las-metas-fiscales-junio-n6356308",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-16T00:42:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Elogios, flexibilidad cambiaria y que los logros se traduzcan en más crecimiento y empleo: 12 frases de Kristalina Georgieva",
+   "link": "https://www.infobae.com/economia/2026/12/16/elogios-flexibilidad-cambiaria-y-que-los-logros-se-traduzcan-en-mas-crecimiento-y-empleo-12-frases-de-kristalina-georgieva/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-16T00:28:31.000Z",
+   "tags": []
+  },
+  {
+   "t": "Reservas, riesgo país y un nuevo “perdón”: las claves para entender el nuevo reporte del FMI sobre la economía argentina",
+   "link": "https://www.infobae.com/economia/2026/12/16/reservas-riesgo-pais-y-un-nuevo-perdon-las-claves-para-entender-el-nuevo-reporte-del-fmi-sobre-la-economia-argentina/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-16T00:20:30.000Z",
+   "tags": [
+    "BONOS"
+   ]
   },
   {
    "t": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
    "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
    "src": "MarketWatch",
    "region": "US",
-   "fecha": "2026-12-15T01:15:00.000Z",
+   "fecha": "2026-12-16T00:15:00.000Z",
    "tags": []
   },
   {
-   "t": "Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part",
-   "link": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
+   "t": "Tras reunirse con Luis Caputo, Scott Bessent confirmó la continuidad del swap y anticipó una visita para 2027",
+   "link": "https://www.ambito.com/economia/fin-la-cumbre-luis-caputo-y-scott-bessent-fue-una-excelente-reunion-n6356159",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-16T00:12:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "El FMI aprobó la tercera revisión del acuerdo con la Argentina y girará los USD 900 millones pendientes",
+   "link": "https://www.infobae.com/economia/2026/12/15/el-fmi-aprobo-la-tercera-revision-del-acuerdo-con-la-argentina-y-girara-los-usd-900-millones-pendientes/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-15T23:58:49.000Z",
+   "tags": []
+  },
+  {
+   "t": "El FMI celebró baja de inflación, pero advirtió a Caputo que debe sumar más reservas",
+   "link": "https://www.iprofesional.com/economia/472260-el-fmi-celebro-baja-de-inflacion-pero-advirtio-al-gobierno-que-debe-sumar-mas-reservas",
+   "src": "iProfesional",
+   "region": "AR",
+   "fecha": "2026-12-15T23:48:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "El FMI aprobó la tercera revisión del acuerdo con la Argentina y habilitó un desembolso de u$s900 millones",
+   "link": "https://www.ambito.com/el-fmi-aprobo-la-tercera-revision-del-acuerdo-la-argentina-y-desembolsara-us900-millones-n6356298",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-15T23:42:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "El FMI aprobó la revisión del acuerdo con Argentina y girará u$s900 millones",
+   "link": "https://www.iprofesional.com/finanzas/472258-el-fmi-aprobo-la-revision-del-acuerdo-con-argentina-y-girara-us900-millones",
+   "src": "iProfesional",
+   "region": "AR",
+   "fecha": "2026-12-15T23:42:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+   "link": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-15T23:41:39.000Z",
+   "tags": []
+  },
+  {
+   "t": "Luz verde del FMI: pidió al Gobierno seguir sumando dólares a las reservas y darle flexibilidad al tipo de cambio",
+   "link": "https://www.lanacion.com.ar/economia/el-fmi-aprobo-la-tercera-revision-del-acuerdo-con-la-argentina-y-girara-us900-millones-nid15122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-15T23:36:50.000Z",
+   "tags": []
+  },
+  {
+   "t": "Las tasas reales pasan a terreno positivo y la city debate qué hará el BCRA ante la escasez de pesos",
+   "link": "https://www.ambito.com/finanzas/las-tasas-reales-pasan-terreno-positivo-y-la-city-debate-que-hara-el-bcra-la-escasez-pesos-n6356112",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-15T23:32:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Revive el plazo fijo tradicional y ahora vuelve a rendir por encima de la inflación",
+   "link": "https://www.iprofesional.com/finanzas/472252-plazo-fijo-gana-inflacion-economistas-alerta-clave-ahorristas-diciembre-2026",
+   "src": "iProfesional",
+   "region": "AR",
+   "fecha": "2026-12-15T23:32:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Starbucks CEO says the coffee giant's turnaround is gaining steam",
+   "link": "https://www.cnbc.com/2026/12/15/starbucks-ceo-says-the-coffee-giants-turnaround-is-gaining-steam.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-15T23:30:07.000Z",
+   "tags": []
+  },
+  {
+   "t": "“El mercado interno está complicado porque la plata en los bolsillos es escasa”: el duro diagnóstico de Bullrich ante empresarios",
+   "link": "https://www.infobae.com/economia/2026/12/15/el-mercado-interno-esta-complicado-porque-la-plata-en-los-bolsillos-es-escasa-el-duro-diagnostico-de-bullrich-ante-empresarios/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-15T23:21:41.000Z",
+   "tags": []
+  },
+  {
+   "t": "La UIA reclamó mayor protección para la industria y pidió convertir el Mercosur en una plataforma de exportación",
+   "link": "https://www.infobae.com/economia/2026/12/15/la-uia-reclamo-mayor-proteccion-para-la-industria-y-pidio-convertir-el-mercosur-en-una-plataforma-de-exportacion/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-15T23:15:54.000Z",
+   "tags": []
+  },
+  {
+   "t": "What the Uncle Nearest case teaches founders about telling investors the truth",
+   "link": "https://www.cnbc.com/make-it/2026/12/15/what-the-uncle-nearest-case-teaches-founders-about-telling-investors-the-truth.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-15T23:05:19.000Z",
+   "tags": []
+  },
+  {
+   "t": "Cómo jubilarse rico: un libro que te permite planificar tus finanzas y vivir con libertad",
+   "link": "https://www.iprofesional.com/finanzas/472254-como-jubilarse-rico-un-libro-que-te-permite-planificar-tus-finanzas-y-vivir-con-libertad",
+   "src": "iProfesional",
+   "region": "AR",
+   "fecha": "2026-12-15T23:05:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Plazo fijo en dólares a 30 días: ¿conviene inmovilizar ahorros con las tasas actuales?",
+   "link": "https://www.ambito.com/economia/plazo-fijo-dolares-30-dias-conviene-inmovilizar-ahorros-las-tasas-actuales-n6356137",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-15T23:00:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "La UIA pidió fortalecer la relación con Brasil y advirtió sobre los riesgos para la industria argentina",
+   "link": "https://www.lanacion.com.ar/economia/la-uia-pidio-fortalecer-la-relacion-con-brasil-y-advirtio-sobre-los-riesgos-para-la-industria-nid15122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-15T22:55:52.000Z",
+   "tags": []
+  },
+  {
+   "t": "Warren Buffett’s will: Radical transparency or TMI?",
+   "link": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories",
    "src": "MarketWatch",
    "region": "US",
-   "fecha": "2026-12-15T01:00:00.000Z",
+   "fecha": "2026-12-15T22:48:00.000Z",
    "tags": [
     "BRKB"
    ]
   },
   {
-   "t": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
-   "link": "https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-15T00:30:14.000Z",
-   "tags": []
-  },
-  {
-   "t": "Why Oracle’s earnings beat could bring good news for the AI trade",
-   "link": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories",
-   "src": "MarketWatch",
-   "region": "US",
-   "fecha": "2026-12-15T00:07:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Advierten que en un municipio bonaerense hay un solo patrullero operativo para vigilar 475.000 hectáreas",
-   "link": "https://www.lanacion.com.ar/economia/campo/advierten-que-en-un-municipio-bonaerense-hay-un-solo-patrullero-operativo-para-vigilar-475000-nid14122026/",
+   "t": "La deuda bruta se redujo en cerca de US$7000 millones en noviembre",
+   "link": "https://www.lanacion.com.ar/economia/la-deuda-bruta-se-redujo-en-unos-us7000-millones-en-noviembre-nid15122026/",
    "src": "La Nación",
    "region": "AR",
-   "fecha": "2026-12-14T23:59:01.000Z",
+   "fecha": "2026-12-15T22:44:05.000Z",
+   "tags": []
+  },
+  {
+   "t": "Real blue: a cuánto operó este martes 15 de diciembre",
+   "link": "https://www.ambito.com/finanzas/real-blue-cuanto-opero-este-martes-15-diciembre-n6356280",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-15T22:32:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "El BCRA realizó la compra más alta del mes y las reservas superaron los u$s50.000 millones",
+   "link": "https://www.iprofesional.com/finanzas/472246-el-bcra-realizo-la-compra-mas-alta-del-mes-y-las-reservas-superaron-los-50000-millones-dolares",
+   "src": "iProfesional",
+   "region": "AR",
+   "fecha": "2026-12-15T22:32:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Principal Financial’s 401(k) plans are back online following cybersecurity outage",
+   "link": "https://www.marketwatch.com/story/principal-financials-401-k-plans-are-back-online-following-cybersecurity-outage-e7fa4735?mod=mw_rss_topstories",
+   "src": "MarketWatch",
+   "region": "US",
+   "fecha": "2026-12-15T22:30:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Kalshi asks Supreme Court to send rulings on sports contracts back to appeals courts",
+   "link": "https://www.cnbc.com/2026/12/15/kalshi-asks-supreme-court-to-send-rulings-on-sports-contracts-back-to-appeals-courts.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-15T22:25:03.000Z",
+   "tags": []
+  },
+  {
+   "t": "El índice de estabilidad financiera mejoró un 1,9% en la última semana y acumuló un avance del 5,5% en 2026",
+   "link": "https://www.ambito.com/finanzas/el-indice-estabilidad-financiera-mejoro-un-19-la-ultima-semana-y-acumulo-un-avance-del-55-2026-n6356171",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-15T22:24:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "El dólar oficial ya tiene nuevo techo de la banda para enero de 2027: ¿hasta cuánto podrá subir?",
+   "link": "https://www.ambito.com/finanzas/el-dolar-oficial-ya-tiene-nuevo-techo-la-banda-enero-2027-hasta-cuanto-podra-subir-n6356260",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-15T22:21:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "El riesgo país cayó tras el encuentro entre Caputo con Bessent y las acciones argentinas subieron hasta 7% en Wall Street",
+   "link": "https://www.infobae.com/economia/2026/12/15/el-riesgo-pais-cayo-tras-el-encuentro-entre-caputo-con-bessent-y-las-acciones-argentinas-subieron-hasta-7-en-wall-street/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-15T22:17:00.000Z",
+   "tags": [
+    "SPY",
+    "BONOS"
+   ]
+  },
+  {
+   "t": "Cuánto cuesta viajar desde CABA a los destinos turísticos de Argentina y Brasil",
+   "link": "https://www.iprofesional.com/actualidad/472241-cuanto-cuesta-viajar-desde-caba-a-los-destinos-turisticos-de-argentina-y-brasil",
+   "src": "iProfesional",
+   "region": "AR",
+   "fecha": "2026-12-15T22:15:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Milei y Caputo celebraron el dato de inflación de noviembre: “Es la más baja desde mayo de 2020″",
+   "link": "https://www.infobae.com/economia/2026/12/15/milei-y-caputo-celebraron-el-dato-de-inflacion-de-noviembre-es-la-mas-baja-desde-mayo-de-2020/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-15T22:14:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Un productor sufrió daños en 1000 hectáreas de arroz tras un temporal con granizo y vientos de más de 100 kilómetros por hora",
+   "link": "https://www.lanacion.com.ar/economia/campo/un-productor-sufrio-danos-en-1000-hectareas-de-arroz-tras-un-temporal-con-granizo-y-vientos-de-mas-nid15122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-15T22:12:55.000Z",
+   "tags": []
+  },
+  {
+   "t": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
+   "link": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-15T22:12:47.000Z",
+   "tags": []
+  },
+  {
+   "t": "\"No logro entender\": Sturzenegger criticó a los bancos por las tasas de los créditos UVA",
+   "link": "https://www.iprofesional.com/finanzas/472249-no-logro-entender-sturzenegger-critico-a-los-bancos-por-las-tasas-de-los-creditos-uva",
+   "src": "iProfesional",
+   "region": "AR",
+   "fecha": "2026-12-15T22:11:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "El Banco Central realizó la mayor compra de dólares del mes y las reservas superaron los USD 50.000 millones",
+   "link": "https://www.infobae.com/economia/2026/12/15/el-banco-central-realizo-la-mayor-compra-de-dolares-del-mes-y-las-reservas-superaron-los-usd-50000-millones/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-15T22:10:25.000Z",
+   "tags": []
+  },
+  {
+   "t": "Crisis en Efectivo Si: ¿caso aislado o refleja la situación de las compañías financieras?",
+   "link": "https://www.iprofesional.com/finanzas/472238-crisis-efectivo-si-caso-aislado-o-refleja-la-situacion-de-las-companias-financieras",
+   "src": "iProfesional",
+   "region": "AR",
+   "fecha": "2026-12-15T22:05:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Euro hoy y Euro blue hoy: a cuánto cotizó este martes 15 de diciembre",
+   "link": "https://www.ambito.com/finanzas/euro-hoy-y-euro-blue-hoy-cuanto-cotizo-este-martes-15-diciembre-n6356274",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-15T22:01:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "El riesgo país volvió a ubicarse debajo de los 950 puntos y los ADR saltaron hasta 7%",
+   "link": "https://www.iprofesional.com/finanzas/472180-el-riesgo-pais-ahora-baja-y-los-adr-se-disparan-en-wall-street",
+   "src": "iProfesional",
+   "region": "AR",
+   "fecha": "2026-12-15T21:50:00.000Z",
+   "tags": [
+    "BONOS"
+   ]
+  },
+  {
+   "t": "People from all walks of life are using AI more than ever before, CNBC survey finds",
+   "link": "https://www.cnbc.com/2026/12/15/ai-usage-survey.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-15T21:48:51.000Z",
+   "tags": []
+  },
+  {
+   "t": "Aumento de producción y dudas: cuál es la proyección de la industria automotriz para el 2027 luego de caer 15% este año",
+   "link": "https://www.infobae.com/economia/2026/12/15/aumento-de-produccion-y-dudas-cual-es-la-proyeccion-de-la-industria-automotriz-para-el-2027-luego-de-caer-15-este-ano/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-15T21:48:18.000Z",
+   "tags": []
+  },
+  {
+   "t": "H&R Block to pay $5 million in refunds in free tax filing settlement",
+   "link": "https://www.cnbc.com/2026/12/15/hr-block-free-tax-filing-settlement.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-15T21:46:32.000Z",
+   "tags": []
+  },
+  {
+   "t": "Rand Paul’s new proposal: No Social Security for the children of rich people",
+   "link": "https://www.marketwatch.com/story/rand-pauls-new-proposal-no-social-security-for-the-children-of-rich-people-a6220556?mod=mw_rss_topstories",
+   "src": "MarketWatch",
+   "region": "US",
+   "fecha": "2026-12-15T21:44:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Los ADRs subieron hasta 8% de la mano de los bancos, mientras que el riesgo país cayó por primera vez en cinco ruedas",
+   "link": "https://www.ambito.com/finanzas/los-bonos-dolares-operan-mayoria-bajas-y-el-riesgo-pais-roza-los-1000-puntos-n6356008",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-15T21:41:00.000Z",
+   "tags": [
+    "BONOS"
+   ]
+  },
+  {
+   "t": "Calendario Anses: cuándo cobro la AUH en diciembre 2026 si mi DNI termina en 4",
+   "link": "https://www.lanacion.com.ar/economia/calendario-anses-cuando-cobro-la-auh-en-diciembre-2026-si-mi-dni-termina-en-4-nid15122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-15T21:26:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Trump talks up fusion’s ‘tremendous potential’ a day after Trump Media shareholders OK fusion-company merger",
+   "link": "https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8?mod=mw_rss_topstories",
+   "src": "MarketWatch",
+   "region": "US",
+   "fecha": "2026-12-15T21:24:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Los bonos rebotaron y bajó el riesgo país luego de la auspiciosa reunión de Luis Caputo con Scott Bessent",
+   "link": "https://www.infobae.com/economia/2026/12/15/la-bolsa-portena-sube-y-el-riesgo-pais-opera-estable-a-la-espera-de-la-reunion-de-caputo-en-estados-unidos/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-15T21:19:52.000Z",
+   "tags": [
+    "BONOS"
+   ]
+  },
+  {
+   "t": "Testamento de Warren Buffett sorprendió con u$s20M para 28 personas y premios a empleados",
+   "link": "https://www.iprofesional.com/economia/472228-warren-buffett-fondo-20-millones-beneficiara-circulo-intimo",
+   "src": "iProfesional",
+   "region": "AR",
+   "fecha": "2026-12-15T21:15:00.000Z",
+   "tags": [
+    "BRKB"
+   ]
+  },
+  {
+   "t": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
+   "link": "https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories",
+   "src": "MarketWatch",
+   "region": "US",
+   "fecha": "2026-12-15T21:08:00.000Z",
+   "tags": [
+    "PFE"
+   ]
+  },
+  {
+   "t": "Inflación de noviembre: los alimentos traccionaron la baja y el indicador que más mira el Gobierno cayó a mínimos en nueve años",
+   "link": "https://www.infobae.com/economia/2026/12/15/inflacion-de-noviembre-los-alimentos-traccionaron-la-baja-y-el-indicador-que-mas-mira-el-gobierno-cayo-a-minimos-en-nueve-anos/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-15T20:58:07.000Z",
+   "tags": []
+  },
+  {
+   "t": "Camuzzi invertirá más de $3500 millones para ampliar la red de gas en la provincia de Buenos Aires",
+   "link": "https://www.lanacion.com.ar/economia/camuzzi-invertira-mas-de-3500-millones-para-ampliar-la-red-de-gas-en-la-provincia-de-buenos-aires-nid15122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-15T20:56:52.000Z",
+   "tags": []
+  },
+  {
+   "t": "El Banco Central compró US$101 millones y las reservas volvieron a superar los US$50.000 millones",
+   "link": "https://www.lanacion.com.ar/economia/el-banco-central-compro-us101-millones-y-las-reservas-volvieron-a-superar-los-us50000-millones-nid15122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-15T20:48:37.000Z",
+   "tags": []
+  },
+  {
+   "t": "Dólar hoy y dólar blue hoy minuto a minuto: a cuánto opera este martes 15 de diciembre",
+   "link": "https://www.ambito.com/finanzas/dolar-hoy-y-dolar-blue-hoy-minuto-minuto-cuanto-opera-este-martes-15-diciembre-n6355925",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-15T20:48:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "El dólar blue encadenó su tercer aumento consecutivo, a contramano del oficial y los financieros",
+   "link": "https://www.ambito.com/finanzas/el-dolar-blue-encadeno-su-tercer-aumento-consecutivo-contramano-del-oficial-y-los-financieros-n6356228",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-15T20:43:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "El dólar global se acercó a máximos de 21 meses y Wall Street operó con señales mixtas por la IA",
+   "link": "https://www.ambito.com/uruguay/economia/el-dolar-global-se-acerco-maximos-21-meses-y-wall-street-opero-senales-mixtas-la-ia-n6355947",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-15T20:43:00.000Z",
+   "tags": [
+    "SPY"
+   ]
+  },
+  {
+   "t": "El efectivo va desapareciendo y más localidades se quedan sin cajeros automáticos",
+   "link": "https://www.iprofesional.com/finanzas/472060-argentina-sin-cajeros-puso-alerta-miles-aislados-efectivo-diciembre-2026",
+   "src": "iProfesional",
+   "region": "AR",
+   "fecha": "2026-12-15T20:43:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Bancos apuestan al sistema de cupones de tarjetas para impulsar el crédito en 2027",
+   "link": "https://www.iprofesional.com/finanzas/471697-creditos-bancarios-jaque-alternativas-ineditas-alivio-negocios-diciembre-2026",
+   "src": "iProfesional",
+   "region": "AR",
+   "fecha": "2026-12-15T20:40:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este martes 15 de diciembre",
+   "link": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid15122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-15T20:37:42.000Z",
+   "tags": []
+  },
+  {
+   "t": "Nueva opción de crédito: préstamos en pesos con garantía en dólares que arrancan con tasa de 20%",
+   "link": "https://www.iprofesional.com/finanzas/471849-prestamos-pesos-garantia-dolares-liberan-15-millones-tasas-20-por-ciento-diciembre-2026",
+   "src": "iProfesional",
+   "region": "AR",
+   "fecha": "2026-12-15T20:36:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+   "link": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-15T20:34:26.000Z",
+   "tags": []
+  },
+  {
+   "t": "La City reordena su tablero de inversiones tras dato de inflación más bajo de lo esperado",
+   "link": "https://www.iprofesional.com/finanzas/472229-en-que-invertir-tras-dato-de-inflacion-ipc-indec-que-sorprendio-a-la-city",
+   "src": "iProfesional",
+   "region": "AR",
+   "fecha": "2026-12-15T20:33:00.000Z",
+   "tags": [
+    "BONOS"
+   ]
+  },
+  {
+   "t": "IRS staffing shortages limit in-person help for taxpayers, federal watchdog says",
+   "link": "https://www.cnbc.com/2026/12/15/irs-taxpayer-assistance-centers-staffing-shortages.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-15T20:28:45.000Z",
+   "tags": []
+  },
+  {
+   "t": "El petróleo cayó 2% y tocó mínimos de cuatro meses por los temores sobre la demanda global",
+   "link": "https://www.ambito.com/uruguay/economia/el-petroleo-cayo-2-y-toco-minimos-cuatro-meses-los-temores-la-demanda-global-n6355951",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-15T20:28:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
+   "link": "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-15T20:25:57.000Z",
+   "tags": []
+  },
+  {
+   "t": "Jubilaciones de Anses: cómo será el primer aumento de 2027 y qué montos se cobrarán",
+   "link": "https://www.lanacion.com.ar/economia/jubilaciones-de-anses-como-sera-el-primer-aumento-de-2027-y-que-montos-se-cobraran-nid15122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-15T20:24:09.000Z",
+   "tags": []
+  },
+  {
+   "t": "Por la desaceleración precios, la canasta básica alimentaria registró la baja más importante de la última década",
+   "link": "https://www.infobae.com/economia/2026/12/15/por-la-desaceleracion-precios-la-canasta-basica-alimentaria-registro-la-baja-mas-importante-de-la-ultima-decada/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-15T20:19:52.000Z",
+   "tags": []
+  },
+  {
+   "t": "El dólar bajó por primera vez en casi dos semanas pese a la tendencia devaluatoria del real brasileño",
+   "link": "https://www.infobae.com/economia/2026/12/15/el-dolar-bajo-por-primera-vez-en-casi-dos-semanas-pese-a-la-tendencia-devaluatoria-del-real-brasileno/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-15T20:19:02.000Z",
+   "tags": []
+  },
+  {
+   "t": "El BCRA compró u$s101 millones luego de tres ruedas en pausa y las reservas superaron los u$s50.000 millones",
+   "link": "https://www.ambito.com/finanzas/el-bcra-compro-us101-millones-luego-tres-ruedas-pausa-y-las-reservas-superaron-los-us50000-millones-n6356221",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-15T20:12:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "As the AI trade cracks, Apple's options are doing something unusual. Here's one way to play it",
+   "link": "https://www.cnbc.com/2026/12/15/as-the-ai-trade-cracks-apples-options-are-doing-something-unusual-heres-one-way-to-play-it.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-15T20:10:10.000Z",
+   "tags": [
+    "AAPL"
+   ]
+  },
+  {
+   "t": "Expoagro 2027: ya hay más de 700 expositores confirmados y una renovada agenda de actividades",
+   "link": "https://www.lanacion.com.ar/economia/campo/expoagro-2027-ya-hay-mas-de-700-expositores-confirmados-y-una-renovada-agenda-de-actividades-nid15122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-15T20:10:01.000Z",
+   "tags": []
+  },
+  {
+   "t": "Entre la sorpresa y la desaceleración de un rubro clave: los economistas analizaron la inflación más baja de la gestión de Milei",
+   "link": "https://www.infobae.com/economia/2026/12/15/entre-la-sorpresa-y-la-desaceleracion-de-un-rubro-clave-los-economistas-analizaron-la-inflacion-mas-baja-de-la-gestion-de-milei/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-15T20:07:58.000Z",
+   "tags": []
+  },
+  {
+   "t": "La canasta que mide la indigencia registró su mayor caída desde 2016",
+   "link": "https://www.lanacion.com.ar/economia/la-canasta-que-mide-la-indigencia-registro-su-mayor-caida-desde-2016-nid15122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-15T20:02:25.000Z",
+   "tags": []
+  },
+  {
+   "t": "Caputo celebró el descenso de la inflación en noviembre y destacó la baja de la Canasta Básica Alimentaria",
+   "link": "https://www.lanacion.com.ar/economia/caputo-celebro-el-descenso-de-la-inflacion-en-noviembre-y-destaco-la-baja-de-la-canasta-basica-nid15122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-15T20:01:01.000Z",
+   "tags": []
+  },
+  {
+   "t": "Inflación de noviembre: cuál es el IPC acumulado y qué proyectan las consultoras para este año",
+   "link": "https://www.lanacion.com.ar/economia/inflacion-de-noviembre-cual-es-el-ipc-acumulado-y-que-proyectan-las-consultoras-para-este-ano-nid15122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-15T20:00:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "How falling oil prices can take pressure off the Fed and help stocks",
+   "link": "https://www.cnbc.com/investingclub/2026/12/15/how-falling-oil-prices-can-take-pressure-off-the-fed-and-help-stocks.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-15T19:55:58.000Z",
+   "tags": []
+  },
+  {
+   "t": "Martín Lousteau cuestionó las proyecciones económicas del Gobierno y advirtió: “Tenemos más pobres”",
+   "link": "https://www.infobae.com/economia/2026/12/15/martin-lousteau-cuestiono-las-proyecciones-economicas-del-gobierno-y-advirtio-tenemos-mas-pobres/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-15T19:48:43.000Z",
+   "tags": []
+  },
+  {
+   "t": "Las acciones argentinas escalaron hasta 7% en Wall Street y el riesgo país cedió por debajo de los 950 puntos",
+   "link": "https://www.lanacion.com.ar/economia/las-acciones-argentinas-suben-hasta-5-en-wall-street-mientras-que-el-riesgo-pais-se-acerca-a-los-980-nid15122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-15T19:43:53.000Z",
+   "tags": [
+    "SPY",
+    "BONOS"
+   ]
+  },
+  {
+   "t": "La economía del conocimiento exportó un récord de USD 10.500 millones, pero el superávit se derrumbó 46% en dos años",
+   "link": "https://www.infobae.com/economia/2026/12/15/la-economia-del-conocimiento-exporto-un-record-de-usd-10500-millones-pero-el-superavit-se-derrumbo-46-en-dos-anos/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-15T19:38:00.000Z",
    "tags": []
   },
   {
@@ -206,97 +770,425 @@
    "link": "https://www.lanacion.com.ar/economia/campo/un-violento-temporal-dano-cultivos-derribo-silos-y-dejo-un-trabajador-rural-herido-nid14122026/",
    "src": "La Nación",
    "region": "AR",
-   "fecha": "2026-12-14T23:58:36.000Z",
+   "fecha": "2026-12-15T19:34:01.000Z",
    "tags": []
   },
   {
-   "t": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
-   "link": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-14T23:51:05.000Z",
-   "tags": []
-  },
-  {
-   "t": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
-   "link": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-14T23:29:10.000Z",
-   "tags": []
-  },
-  {
-   "t": "India busca aliados para disputarle el dominio de tierras raras a China",
-   "link": "https://www.ambito.com/economia/india-busca-aliados-disputarle-el-dominio-tierras-raras-china-n6355850",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-14T23:28:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Desalojos exprés y expropiaciones más caras: las claves de las reformas que rigen desde mañana con la “ley de tierras”",
-   "link": "https://www.lanacion.com.ar/economia/desalojos-expres-y-expropiaciones-mas-caras-las-claves-de-las-reformas-que-rigen-desde-manana-con-la-nid14122026/",
+   "t": "“Un estafador preso”: lo buscaban por un perjuicio de $780 millones a productores y una malla gástrica lo delató",
+   "link": "https://www.lanacion.com.ar/economia/campo/un-estafador-preso-lo-buscaban-por-un-perjuicio-de-780-millones-a-productores-y-una-malla-gastrica-nid15122026/",
    "src": "La Nación",
    "region": "AR",
-   "fecha": "2026-12-14T23:15:26.000Z",
+   "fecha": "2026-12-15T19:28:40.000Z",
    "tags": []
   },
   {
-   "t": "El BCRA sumó su tercera jornada seguida sin compra de dólares, aunque las reservas subieron tras desembolso del BID",
-   "link": "https://www.ambito.com/finanzas/el-bcra-sumo-su-tercera-rueda-seguida-compra-dolares-aunque-las-reservas-subieron-desembolso-del-bid-n6355800",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-14T23:15:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Un imperio a los 44 años: empezó con cuatro empleados, compró campos, camiones e hizo un novedoso desarrollo inmobiliario",
-   "link": "https://www.lanacion.com.ar/economia/campo/un-imperio-a-los-44-anos-empezo-con-cuatro-empleados-compro-campos-camiones-e-hizo-un-novedoso-nid14122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-14T23:14:48.000Z",
-   "tags": []
-  },
-  {
-   "t": "El dólar en el mundo se fortaleció y rozó máximos en 21 meses en el inicio de una semana clave para los bancos centrales",
-   "link": "https://www.ambito.com/finanzas/el-dolar-el-mundo-se-fortalece-y-roza-maximos-21-meses-el-inicio-una-semana-clave-los-bancos-centrales-n6355524",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-14T22:57:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "El dólar global se mantuvo cerca de máximos de 21 meses mientras Wall Street cayó ante las dudas sobre la IA",
-   "link": "https://www.ambito.com/uruguay/economia/el-dolar-global-se-mantuvo-cerca-maximos-21-meses-mientras-wall-street-cayo-las-dudas-la-ia-n6355546",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-14T22:52:00.000Z",
+   "t": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
+   "link": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-15T19:25:23.000Z",
    "tags": [
     "SPY"
    ]
   },
   {
-   "t": "Cuándo paga el aguinaldo la provincia de Santa Fe para trabajadores de la administración pública",
-   "link": "https://www.lanacion.com.ar/economia/cuando-paga-el-aguinaldo-la-provincia-de-santa-fe-para-trabajadores-de-la-administracion-publica-nid14122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-14T22:48:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Judge dismisses criminal leak case against James Comey",
-   "link": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-14T22:42:01.000Z",
-   "tags": []
-  },
-  {
-   "t": "Presión fiscal: alertan que la carga de Ingresos Brutos sobre el comercio saltó hasta 50% desde 2010",
-   "link": "https://www.ambito.com/economia/presion-fiscal-alertan-que-la-carga-ingresos-brutos-el-comercio-salto-50-2010-n6355747",
+   "t": "El costo de la canasta básica alimentaria cayó 0,4% en noviembre, según el INDEC",
+   "link": "https://www.ambito.com/economia/el-costo-la-canasta-basica-alimentaria-cayo-04-noviembre-segun-el-indec-n6356178",
    "src": "Ámbito",
    "region": "AR",
-   "fecha": "2026-12-14T22:38:00.000Z",
+   "fecha": "2026-12-15T19:24:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "La inflación en noviembre fue de 1,5% y acumuló 31,9% en los últimos doce meses",
+   "link": "https://www.infobae.com/economia/2026/12/15/la-inflacion-en-noviembre-fue-de-15-y-acumulo-319-en-los-ultimos-doce-meses/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-15T19:20:51.000Z",
+   "tags": []
+  },
+  {
+   "t": "Newsan invirtió US$1,5 millones en Ushuaia para ampliar su negocio pesquero",
+   "link": "https://www.lanacion.com.ar/economia/negocios/newsan-invirtio-us15-millones-en-ushuaia-para-ampliar-su-negocio-pesquero-nid15122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-15T19:14:56.000Z",
+   "tags": []
+  },
+  {
+   "t": "Principal’s 401(k) accounts are back online after outage. What to check when you log in",
+   "link": "https://www.cnbc.com/2026/12/15/principal-401k-outage-what-to-check.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-15T19:13:23.000Z",
+   "tags": []
+  },
+  {
+   "t": "Dólar blue hoy: a cuánto cerró este martes 15 de diciembre",
+   "link": "https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-cerro-este-martes-15-diciembre-n6356174",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-15T19:12:31.000Z",
+   "tags": []
+  },
+  {
+   "t": "Dólar hoy: a cuánto cerró este martes 15 de diciembre",
+   "link": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cerro-este-martes-15-diciembre-n6356173",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-15T19:12:20.000Z",
+   "tags": []
+  },
+  {
+   "t": "Principal's 401(k) outage shows how retirement savers are 'at the mercy' of their providers—here's what you can do",
+   "link": "https://www.cnbc.com/make-it/2026/12/15/principal-401k-outage-what-to-do.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-15T19:10:30.000Z",
+   "tags": []
+  },
+  {
+   "t": "How Harvard prof, top Obama economist Jason Furman is tweaking Vanguard portfolio to save on taxes",
+   "link": "https://www.cnbc.com/2026/12/15/stocks-dividends-taxes-vanguard-funds.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-15T19:09:55.000Z",
+   "tags": []
+  },
+  {
+   "t": "La inflación se desaceleró fuerte a 1,5% en noviembre y tocó mínimos de un año y medio",
+   "link": "https://www.ambito.com/economia/la-inflacion-se-desacelero-fuerte-15-noviembre-y-acumula-un-283-2026-n6356172",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-15T19:02:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "La inflación se desaceleró a 1,5% en noviembre y cerrará el año en torno al 30%",
+   "link": "https://www.lanacion.com.ar/economia/la-inflacion-se-desacelero-a-15-en-noviembre-y-cerrara-el-ano-en-torno-al-30-nid15122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-15T19:00:36.000Z",
+   "tags": []
+  },
+  {
+   "t": "La inflación se desaceleró fuerte al 1,5%, la más baja en 18 meses: cómo cerrará el año",
+   "link": "https://www.iprofesional.com/economia/472210-la-inflacion-se-desacelero-fuerte-al-15-la-mas-baja-en-18-meses-como-cerrara-el-ano",
+   "src": "iProfesional",
+   "region": "AR",
+   "fecha": "2026-12-15T19:00:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Quién es el empresario agropecuario que le regaló a sus empleados una casa",
+   "link": "https://www.lanacion.com.ar/economia/quien-es-el-empresario-agropecuario-que-le-regalo-a-sus-empleados-una-casa-nid15122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-15T18:52:22.000Z",
+   "tags": []
+  },
+  {
+   "t": "Dólar blue hoy: a cuánto opera este martes 15 de diciembre",
+   "link": "https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-opera-este-martes-15-diciembre-n6355906",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-15T18:52:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Dólar hoy: a cuánto cotiza este martes 15 de diciembre",
+   "link": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-martes-15-diciembre-n6355905",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-15T18:52:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Economía del conocimiento: crecen las exportaciones, pero cae el empleo",
+   "link": "https://www.lanacion.com.ar/economia/economia-del-conocimiento-crecen-las-exportaciones-pero-cae-el-empleo-nid15122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-15T18:49:11.000Z",
+   "tags": []
+  },
+  {
+   "t": "El dólar mayorista anotó primera baja en seis jornadas y amplió la brecha con el techo de la banda",
+   "link": "https://www.ambito.com/finanzas/el-dolar-oficial-se-mantiene-maximos-nominales-y-el-gobierno-refuerza-la-capacidad-intervencion-del-bcra-n6355929",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-15T18:47:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Vacunos: jornada con subas en el Mercado Agroganadero de Cañuelas",
+   "link": "https://www.lanacion.com.ar/economia/campo/vacunos-jornada-con-subas-en-el-mercado-agroganadero-de-canuelas-nid15122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-15T18:40:12.000Z",
+   "tags": []
+  },
+  {
+   "t": "Préstamos para jubilados de hasta $60 millones a pagar en 6 años: quiénes pueden acceder en diciembre",
+   "link": "https://www.infobae.com/economia/2026/12/15/prestamos-para-jubilados-de-hasta-60-millones-a-pagar-en-6-anos-quienes-pueden-acceder-en-diciembre/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-15T18:37:22.000Z",
+   "tags": []
+  },
+  {
+   "t": "Ravier habló de una nueva ayuda financiera de Estados Unidos a Argentina",
+   "link": "https://www.iprofesional.com/finanzas/472200-asistencia-financiera-argentina-suspenso-cambiar-bolsillo-diciembre-2026",
+   "src": "iProfesional",
+   "region": "AR",
+   "fecha": "2026-12-15T18:37:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
+   "link": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-15T18:28:58.000Z",
+   "tags": []
+  },
+  {
+   "t": "Hasta qué monto el aguinaldo no paga el impuesto a las Ganancias en diciembre 2026",
+   "link": "https://www.ambito.com/economia/hasta-que-monto-el-aguinaldo-no-paga-el-impuesto-las-ganancias-diciembre-2026-n6356142",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-15T18:22:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Caputo se reunió con Scott Bessent en el G20 y anticipó que el encuentro fue \"excelente\"",
+   "link": "https://www.iprofesional.com/finanzas/472187-caputo-se-reunio-con-el-secretario-de-energia-de-eeuu-y-espera-reunirse-con-bessent",
+   "src": "iProfesional",
+   "region": "AR",
+   "fecha": "2026-12-15T18:08:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
+   "link": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-15T18:04:42.000Z",
+   "tags": []
+  },
+  {
+   "t": "Camuzzi sumará 100 kilómetros de red de gas y ampliará el servicio a 45 localidades bonaerenses",
+   "link": "https://www.infobae.com/economia/2026/12/15/camuzzi-sumara-100-kilometros-de-red-de-gas-y-ampliara-el-servicio-a-45-localidades-bonaerenses/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-15T17:50:13.000Z",
+   "tags": []
+  },
+  {
+   "t": "Canadá y Brasil abrirán una negociación comercial bilateral ante la \"lentitud del Mercosur\"",
+   "link": "https://www.infobae.com/economia/2026/12/15/canada-y-brasil-abriran-una-negociacion-comercial-bilateral-ante-la-lentitud-del-mercosur/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-15T17:46:51.000Z",
+   "tags": []
+  },
+  {
+   "t": "Federico Sturzenegger apuntó contra los bancos por los plazos fijos UVA",
+   "link": "https://www.ambito.com/finanzas/federico-sturzenegger-apunto-contra-los-bancos-los-plazos-fijos-uva-n6356116",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-15T17:34:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
+   "link": "https://www.cnbc.com/2026/12/15/principal-says-core-systems-restored-after-outage.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-15T17:26:04.000Z",
+   "tags": []
+  },
+  {
+   "t": "El dólar blue sube a $1.705: qué pasa con los financieros y cuáles son las perspectivas para 2027",
+   "link": "https://www.iprofesional.com/finanzas/472197-dolar-blue-que-pasa-con-el-resto-de-las-cotizaciones-y-que-espera-el-mercado",
+   "src": "iProfesional",
+   "region": "AR",
+   "fecha": "2026-12-15T17:13:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "The economy isn't doing Main Street many favors",
+   "link": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-15T17:00:32.000Z",
+   "tags": []
+  },
+  {
+   "t": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
+   "link": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-15T16:54:45.000Z",
+   "tags": []
+  },
+  {
+   "t": "Lakers accuse Charter of possible ‘theft’ after company threatens to shut down TV deal: Read the letter",
+   "link": "https://www.cnbc.com/2026/12/15/read-the-lakers-response-to-the-threat-to-cancel-their-tv-contract.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-15T16:53:22.000Z",
+   "tags": []
+  },
+  {
+   "t": "Deudas, vacaciones o inversiones: en qué planifican usar el aguinaldo los argentinos en diciembre",
+   "link": "https://www.ambito.com/economia/deudas-vacaciones-o-inversiones-que-planifican-usar-el-aguinaldo-los-argentinos-diciembre-n6356037",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-15T16:48:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Fintech 2027: dónde están las oportunidades de negocio y qué desafíos anticipan los referentes del sector",
+   "link": "https://www.ambito.com/finanzas/fintech-2027-donde-estan-las-oportunidades-negocio-y-que-desafios-anticipan-los-referentes-del-sector-n6354332",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-15T16:41:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "“Tenemos superávit fiscal, pero déficit de infraestructura”: la crítica por el estado de las rutas argentinas",
+   "link": "https://www.infobae.com/economia/2026/12/15/tenemos-superavit-fiscal-pero-deficit-de-infraestructura-la-critica-por-el-estado-de-las-rutas-argentinas/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-15T16:40:50.000Z",
+   "tags": []
+  },
+  {
+   "t": "El dólar se fortalece en el mundo y suma desafíos para el plan del Gobierno y las empresas en 2027",
+   "link": "https://www.lanacion.com.ar/economia/el-dolar-se-fortalece-en-el-mundo-y-suma-desafios-para-el-plan-del-gobierno-y-las-empresas-en-2027-nid15122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-15T16:37:33.000Z",
+   "tags": []
+  },
+  {
+   "t": "Cuándo se paga el aguinaldo para empleadas domésticas en diciembre 2026",
+   "link": "https://www.lanacion.com.ar/economia/cuando-se-paga-el-aguinaldo-para-empleadas-domesticas-en-diciembre-2026-nid15122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-15T16:35:06.000Z",
+   "tags": []
+  },
+  {
+   "t": "El trigo quedó en medio de un fuerte cruce entre el canciller Pablo Quirno y el diputado Guillermo Michel",
+   "link": "https://www.lanacion.com.ar/economia/campo/el-trigo-quedo-en-medio-de-un-fuerte-cruce-entre-pablo-quirno-y-un-exfuncionario-de-alberto-nid15122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-15T16:34:32.000Z",
+   "tags": []
+  },
+  {
+   "t": "Plazo fijo: cuál es la tasa de interés banco por banco este martes 15 de diciembre",
+   "link": "https://www.lanacion.com.ar/economia/plazo-fijo-cual-es-la-tasa-de-interes-banco-por-banco-este-martes-15-de-diciembre-nid15122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-15T16:25:33.000Z",
+   "tags": []
+  },
+  {
+   "t": "“¿Otra aerolínea?\" El anuncio que celebró un ministro y que terminó siendo un malentendido",
+   "link": "https://www.lanacion.com.ar/economia/otra-aerolinea-el-anuncio-que-celebro-un-ministro-y-que-termino-siendo-un-malentendido-nid15122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-15T16:24:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Alerta en la City: los pesos escasean y las tasas no aflojan; el nuevo dilema de Caputo",
+   "link": "https://www.iprofesional.com/finanzas/472189-pesos-escasean-tasas-no-aflojan-dilema-caputo",
+   "src": "iProfesional",
+   "region": "AR",
+   "fecha": "2026-12-15T16:18:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Jornadas de 80 horas, salarios atrasados y acoso: las denuncias de los obreros de una automotriz china en Brasil",
+   "link": "https://www.infobae.com/america/america-latina/2026/12/15/jornadas-de-80-horas-salarios-atrasados-y-acoso-las-denuncias-de-los-obreros-de-una-automotriz-china-en-brasil/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-15T16:16:59.000Z",
+   "tags": []
+  },
+  {
+   "t": "Airbus to increase fuselage production in the U.S. with big North Carolina expansion",
+   "link": "https://www.cnbc.com/2026/12/15/airbus-a350-fuselage-expansion-kinston-north-carolina.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-15T16:13:49.000Z",
+   "tags": []
+  },
+  {
+   "t": "El boom minero también reordena el mapa de los estudios de abogados",
+   "link": "https://www.lanacion.com.ar/economia/el-boom-minero-tambien-reordena-el-mapa-de-los-estudios-de-abogados-nid15122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-15T16:13:13.000Z",
+   "tags": []
+  },
+  {
+   "t": "Cambian los desalojos desde hoy: qué debe ocurrir antes de que te obliguen a dejar una vivienda",
+   "link": "https://www.infobae.com/economia/2026/12/15/cambian-los-desalojos-desde-hoy-que-debe-ocurrir-antes-de-que-te-obliguen-a-dejar-una-vivienda/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-15T16:10:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Aguinaldo del IPS: la provincia de Buenos Aires confirmó la fecha de pago para jubilados y pensionados",
+   "link": "https://www.infobae.com/economia/2026/12/15/aguinaldo-del-ips-la-provincia-de-buenos-aires-confirmo-la-fecha-de-pago-para-jubilados-y-pensionados/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-15T16:09:58.000Z",
+   "tags": []
+  },
+  {
+   "t": "Antes de su encuentro con Bessent, Caputo se reunió con el secretario de Energía de EE.UU para analizar nuevas inversiones en Vaca Muerta",
+   "link": "https://www.infobae.com/economia/2026/12/15/caputo-se-reunio-con-el-secretario-de-energia-de-estados-unidos-para-discutir-inversiones-en-vaca-muerta/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-15T16:02:35.000Z",
+   "tags": []
+  },
+  {
+   "t": "Según el Ieral: la soja recuperó precio, pero la rentabilidad del campo sigue por debajo de niveles históricos",
+   "link": "https://www.lanacion.com.ar/economia/campo/segun-el-ieral-la-soja-recupero-precio-pero-la-rentabilidad-del-campo-sigue-por-debajo-de-niveles-nid15122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-15T15:56:16.000Z",
+   "tags": []
+  },
+  {
+   "t": "¿El fin de los alambrados en el campo?: llega a la Argentina un unicornio que permite manejar el ganado desde el celular",
+   "link": "https://www.infobae.com/economia/2026/12/15/el-fin-de-los-alambrados-en-el-campo-llega-a-la-argentina-un-unicornio-que-permite-manejar-el-ganado-desde-el-celular/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-15T15:54:59.000Z",
+   "tags": []
+  },
+  {
+   "t": "La Argentina redujo su riesgo económico pero perdió atractivo para los inversores, según un ranking regional",
+   "link": "https://www.infobae.com/economia/2026/12/15/la-argentina-redujo-su-riesgo-economico-pero-perdio-atractivo-para-los-inversores-segun-un-ranking-regional/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-15T15:45:56.000Z",
+   "tags": []
+  },
+  {
+   "t": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+   "link": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-15T15:45:12.000Z",
    "tags": []
   },
   {
@@ -304,956 +1196,49 @@
    "link": "https://www.lanacion.com.ar/economia/campo/megacompra-de-tierras-un-importante-grupo-mendocino-y-el-empresario-martin-varsavsky-se-quedaron-con-nid14122026/",
    "src": "La Nación",
    "region": "AR",
-   "fecha": "2026-12-14T22:37:38.000Z",
+   "fecha": "2026-12-15T15:39:39.000Z",
    "tags": []
   },
   {
-   "t": "El petróleo se mantuvo cerca de mínimos de cuatro meses pese a los nuevos ataques en Medio Oriente",
-   "link": "https://www.ambito.com/uruguay/economia/el-petroleo-se-mantuvo-cerca-minimos-cuatro-meses-pese-los-nuevos-ataques-medio-oriente-n6355551",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-14T22:37:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Estados Unidos anunció un acuerdo de cooperación tecnológica con Argentina: IA, energía nuclear y exploración espacial",
-   "link": "https://www.infobae.com/economia/2026/12/14/estados-unidos-anuncio-un-acuerdo-de-cooperacion-tecnologica-con-argentina-ia-energia-nuclear-y-exploracion-espacial/",
+   "t": "Autorizaron la conducción autónoma de Tesla en Europa: qué impacto puede tener en la Argentina",
+   "link": "https://www.infobae.com/economia/2026/12/15/autorizaron-la-conduccion-autonoma-de-tesla-en-europa-que-impacto-puede-tener-en-la-argentina/",
    "src": "Infobae",
    "region": "AR",
-   "fecha": "2026-12-14T22:35:49.000Z",
-   "tags": []
-  },
-  {
-   "t": "Aguinaldo 2026: la fecha de cobro para los trabajadores en diciembre",
-   "link": "https://www.lanacion.com.ar/economia/aguinaldo-2026-la-fecha-de-cobro-para-los-trabajadores-en-diciembre-nid14122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-14T22:35:05.000Z",
-   "tags": []
-  },
-  {
-   "t": "Apple delays AI listening features for Apple Watch to 'address feedback'",
-   "link": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-14T22:27:41.000Z",
+   "fecha": "2026-12-15T15:26:07.000Z",
    "tags": [
-    "AAPL"
+    "TSLA"
    ]
   },
   {
-   "t": "Rio Tinto redobla su apuesta en el país y aumenta su participación en un megaproyecto",
-   "link": "https://www.lanacion.com.ar/economia/rio-tinto-redobla-su-apuesta-en-el-pais-y-aumenta-su-participacion-en-un-megaproyecto-nid14122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-14T22:24:19.000Z",
-   "tags": []
-  },
-  {
-   "t": "El riesgo país volvió a superar los 970 puntos y los ADR subieron hasta 4% en Wall Street",
-   "link": "https://www.iprofesional.com/finanzas/472035-el-riesgo-pais-vuelve-a-subir-y-se-acerca-nuevamente-a-los-1000-puntos-basicos",
-   "src": "iProfesional",
-   "region": "AR",
-   "fecha": "2026-12-14T22:20:00.000Z",
-   "tags": [
-    "SPY",
-    "BONOS"
-   ]
-  },
-  {
-   "t": "A new Social Security proposal would raise taxes — but also benefits for the ‘most vulnerable’",
-   "link": "https://www.marketwatch.com/story/a-new-social-security-proposal-would-raise-taxes-but-also-benefits-for-the-most-vulnerable-ce97e2b9?mod=mw_rss_topstories",
-   "src": "MarketWatch",
-   "region": "US",
-   "fecha": "2026-12-14T22:12:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Real blue: a cuánto operó este lunes 14 de diciembre",
-   "link": "https://www.ambito.com/finanzas/real-blue-cuanto-opero-este-lunes-14-diciembre-n6355834",
+   "t": "El gobierno adelantó que el salario mínimo volverá a crecer por encima de la inflación",
+   "link": "https://www.ambito.com/uruguay/economia/el-gobierno-adelanto-que-el-salario-minimo-volvera-crecer-encima-la-inflacion-n6356047",
    "src": "Ámbito",
    "region": "AR",
-   "fecha": "2026-12-14T22:10:00.000Z",
+   "fecha": "2026-12-15T15:17:31.000Z",
    "tags": []
   },
   {
-   "t": "Euro hoy y Euro blue hoy: a cuánto cotizó este lunes 14 de diciembre",
-   "link": "https://www.ambito.com/finanzas/euro-hoy-y-euro-blue-hoy-cuanto-cotizo-este-lunes-14-diciembre-n6355832",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-14T22:08:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Why this stock-market correction still hasn’t hit bottom",
-   "link": "https://www.marketwatch.com/story/why-this-stock-market-correction-still-hasnt-hit-bottom-98cd453f?mod=mw_rss_topstories",
-   "src": "MarketWatch",
-   "region": "US",
-   "fecha": "2026-12-14T21:59:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Vacunos: el valor de la hacienda se mantuvo muy firme en un remate especial",
-   "link": "https://www.lanacion.com.ar/economia/campo/vacunos-el-valor-de-la-hacienda-se-mantuvo-muy-firme-en-un-remate-especial-nid14122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-14T21:55:05.000Z",
-   "tags": []
-  },
-  {
-   "t": "Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead",
-   "link": "https://www.marketwatch.com/story/stock-market-selloff-is-nearing-a-critical-breaking-point-as-analysts-see-few-signs-of-imminent-rebound-ahead-b7e7ef52?mod=mw_rss_topstories",
-   "src": "MarketWatch",
-   "region": "US",
-   "fecha": "2026-12-14T21:52:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "El Bitcoin cae 3% y permanece en u$s46.000, arrastrado por suba de tasas de la Fed y avances de IA en cifrado",
-   "link": "https://www.ambito.com/finanzas/el-bitcoin-continua-su-caida-y-perfora-los-us47000-arrastrado-suba-tasas-y-avances-ia-cifrado-n6355531",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-14T21:44:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "De la IA a la energía nuclear: la Argentina y Estados Unidos firman un nuevo acuerdo en el G20",
-   "link": "https://www.lanacion.com.ar/economia/de-la-inteligencia-artificial-a-la-energia-nuclear-los-alcances-de-un-nuevo-acuerdo-con-estados-nid14122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-14T21:41:04.000Z",
-   "tags": []
-  },
-  {
-   "t": "Boeing’s turnaround hits turbulence as an engine fix threatens cash-flow ramp",
-   "link": "https://www.marketwatch.com/story/boeings-turnaround-hits-turbulence-as-an-engine-fix-threatens-cash-flow-ramp-30984bb0?mod=mw_rss_topstories",
-   "src": "MarketWatch",
-   "region": "US",
-   "fecha": "2026-12-14T21:39:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Wall Street no logró levantar cabeza: las dudas sobre la IA y la Fed pusieron en jaque el rally navideño",
-   "link": "https://www.ambito.com/finanzas/las-bolsas-del-mundo-operan-disparidad-y-los-futuros-wall-street-anticipan-un-leve-repunte-n6355528",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-14T21:36:00.000Z",
-   "tags": [
-    "SPY"
-   ]
-  },
-  {
-   "t": "Dólar hoy y dólar blue hoy minuto a minuto: a cuánto opera este lunes 14 de diciembre",
-   "link": "https://www.ambito.com/finanzas/dolar-hoy-y-dolar-blue-hoy-minuto-minuto-cuanto-opera-este-lunes-14-diciembre-n6355507",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-14T21:33:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "El riesgo país volvió a acercarse a los 1.000 puntos y el Banco Central no compró dólares por tercer día consecutivo",
-   "link": "https://www.infobae.com/economia/2026/12/14/el-riesgo-pais-volvio-a-acercarse-a-los-1000-puntos-y-el-banco-central-no-compro-dolares-por-tercer-dia-consecutivo/",
+   "t": "\"Cómo jubilarse rico\", el libro con recomendaciones para planificar el retiro con libertad financiera",
+   "link": "https://www.infobae.com/economia/2026/12/15/como-jubilarse-rico-el-libro-con-recomendaciones-para-planificar-el-retiro-con-libertad-financiera/",
    "src": "Infobae",
    "region": "AR",
-   "fecha": "2026-12-14T21:32:00.000Z",
-   "tags": [
-    "BONOS"
-   ]
-  },
-  {
-   "t": "Oracle’s shares jump after earnings beat and new cloud deals",
-   "link": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories",
-   "src": "MarketWatch",
-   "region": "US",
-   "fecha": "2026-12-14T21:30:00.000Z",
+   "fecha": "2026-12-15T15:12:26.000Z",
    "tags": []
   },
   {
-   "t": "Texas data centers could triple state electric grid demand and take up land nearly the size of Austin",
-   "link": "https://www.cnbc.com/2026/12/14/texas-ai-articial-intelligence-data-center-electric-grid-demand.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-14T21:28:44.000Z",
-   "tags": []
-  },
-  {
-   "t": "Los bonos cayeron por cuarta rueda al hilo y el riesgo país trepó a 971 puntos a la espera de señales desde EEUU",
-   "link": "https://www.ambito.com/finanzas/el-riesgo-pais-vuelve-superar-los-950-puntos-una-nueva-baja-los-bonos-dolares-n6355590",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-14T21:25:00.000Z",
-   "tags": [
-    "BONOS"
-   ]
-  },
-  {
-   "t": "Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says",
-   "link": "https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories",
-   "src": "MarketWatch",
-   "region": "US",
-   "fecha": "2026-12-14T21:25:00.000Z",
-   "tags": [
-    "NVDA"
-   ]
-  },
-  {
-   "t": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
-   "link": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-14T21:18:33.000Z",
-   "tags": []
-  },
-  {
-   "t": "Principal says customers can view accounts after outage, but full functionality not yet restored",
-   "link": "https://www.cnbc.com/2026/12/14/principal-financial-401k-outage.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-14T21:13:44.000Z",
-   "tags": []
-  },
-  {
-   "t": "Should you skip your employer's 401(k)? Here's what financial planners say",
-   "link": "https://www.cnbc.com/make-it/2026/12/14/should-you-contribute-to-your-employers-401k.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-14T21:13:38.000Z",
-   "tags": []
-  },
-  {
-   "t": "Subieron las acciones argentinas, mientras cayeron los bonos y se elevó el riesgo país",
-   "link": "https://www.infobae.com/economia/2026/12/14/suben-las-acciones-argentinas-mientras-caen-los-bonos-y-se-eleva-el-riesgo-pais/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-14T21:13:28.000Z",
-   "tags": [
-    "BONOS"
-   ]
-  },
-  {
-   "t": "La presión de Ingresos Brutos sobre el comercio aumentó hasta un 50% desde 2010: cuáles son las provincias que más cobran",
-   "link": "https://www.infobae.com/economia/2026/12/14/la-presion-de-ingresos-brutos-sobre-el-comercio-aumento-hasta-un-50-desde-2010-cuales-son-las-provincias-que-mas-cobran/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-14T21:10:57.000Z",
-   "tags": []
-  },
-  {
-   "t": "Fecha de cobro de Anses: el calendario de pagos para este lunes 14 de diciembre",
-   "link": "https://www.lanacion.com.ar/economia/fecha-de-cobro-de-anses-el-calendario-de-pagos-para-este-lunes-14-de-diciembre-nid14122026/",
+   "t": "La empresa de US$5300 millones que desembarca en la Argentina",
+   "link": "https://www.lanacion.com.ar/economia/campo/la-empresa-de-us5300-millones-que-desembarca-en-la-argentina-nid15122026/",
    "src": "La Nación",
    "region": "AR",
-   "fecha": "2026-12-14T21:08:54.000Z",
+   "fecha": "2026-12-15T15:00:11.000Z",
    "tags": []
   },
   {
-   "t": "Mercados: el riesgo país volvió a subir y superó los 950 puntos, mientras que las acciones rebotaron 5%",
-   "link": "https://www.lanacion.com.ar/economia/dolar/mercados-el-riesgo-pais-vuelve-a-subir-y-supera-los-950-puntos-mientras-que-las-acciones-rebotan-5-nid14122026/",
+   "t": "“Pérdidas de hasta US$650 millones”: advierten que las inundaciones en Buenos Aires son un problema estructural",
+   "link": "https://www.lanacion.com.ar/economia/campo/perdidas-de-hasta-us650-millones-advierten-que-las-inundaciones-en-buenos-aires-son-un-problema-nid15122026/",
    "src": "La Nación",
    "region": "AR",
-   "fecha": "2026-12-14T21:05:57.000Z",
-   "tags": [
-    "BONOS"
-   ]
-  },
-  {
-   "t": "El dólar blue pegó un salto de $20 y alcanzó los $1.700 por primera vez en diciembre",
-   "link": "https://www.ambito.com/finanzas/el-dolar-blue-pego-un-salto-20-y-alcanzo-los-1700-primera-vez-diciembre-n6355749",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-14T21:03:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "ANSES: quiénes cobran hoy, lunes 14 de diciembre de 2026",
-   "link": "https://www.infobae.com/economia/2026/12/14/anses-quienes-cobran-hoy-lunes-14-de-diciembre-de-2026/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-14T20:59:07.000Z",
-   "tags": []
-  },
-  {
-   "t": "La cantidad de empresas registradas acumula 20 meses de caída y es la menor en 19 años",
-   "link": "https://www.lanacion.com.ar/economia/la-cantidad-de-empresas-registradas-acumula-20-meses-de-caida-y-es-la-menor-en-19-anos-nid14122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-14T20:52:39.000Z",
-   "tags": []
-  },
-  {
-   "t": "Todas las fechas de cobro del aguinaldo para los jubilados de Anses en diciembre 2026",
-   "link": "https://www.lanacion.com.ar/economia/todas-las-fechas-de-cobro-del-aguinaldo-para-los-jubilados-de-anses-en-diciembre-2026-nid11122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-14T20:51:18.000Z",
-   "tags": []
-  },
-  {
-   "t": "Luis Caputo le da más poder de fuego al BCRA para intervenir con letras atadas al dólar",
-   "link": "https://www.ambito.com/finanzas/luis-caputo-le-da-mas-poder-fuego-al-bcra-intervenir-letras-atadas-al-dolar-n6355624",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-14T20:44:00.000Z",
-   "tags": [
-    "BONOS"
-   ]
-  },
-  {
-   "t": "Consumo masivo: crecen las compras en autoservicios, mientras caen más de 10% en supermercados",
-   "link": "https://www.ambito.com/economia/consumo-masivo-crecen-las-compras-autoservicios-mientras-caen-mas-10-supermercados-n6355695",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-14T20:41:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Calendario Anses: cuándo cobro la AUH en diciembre 2026 si mi DNI termina en 3",
-   "link": "https://www.lanacion.com.ar/economia/calendario-anses-cuando-cobro-la-auh-en-diciembre-2026-si-mi-dni-termina-en-3-nid10122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-14T20:40:14.000Z",
-   "tags": []
-  },
-  {
-   "t": "Cuándo paga el aguinaldo la provincia de Córdoba para trabajadores de la administración pública",
-   "link": "https://www.lanacion.com.ar/economia/cuando-paga-el-aguinaldo-la-provincia-de-cordoba-para-trabajadores-de-la-administracion-publica-nid14122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-14T20:32:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este lunes 14 de diciembre",
-   "link": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid14122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-14T20:28:29.000Z",
-   "tags": []
-  },
-  {
-   "t": "El dólar minorista operó estable en los bancos y subieron las cotizaciones financieras",
-   "link": "https://www.infobae.com/economia/2026/12/14/el-dolar-minorista-opera-estable-en-los-bancos-y-bajan-las-cotizaciones-financieras/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-14T20:17:47.000Z",
-   "tags": []
-  },
-  {
-   "t": "Google dives deeper into AI agents, while Disney welcomes TikTok videos",
-   "link": "https://www.cnbc.com/investingclub/2026/12/14/google-dives-deeper-into-ai-agents-while-disney-welcomes-tiktok-videos.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-14T20:12:53.000Z",
-   "tags": [
-    "GOOGL",
-    "DIS"
-   ]
-  },
-  {
-   "t": "OpenAI rolls out AI that lets users control a computer by talking to it",
-   "link": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-14T20:12:47.000Z",
-   "tags": []
-  },
-  {
-   "t": "El campo ya juega las elecciones de 2027: la ganadería sostiene el ánimo del agro mientras otras actividades pierden confianza",
-   "link": "https://www.lanacion.com.ar/economia/campo/el-campo-ya-juega-las-elecciones-de-2027-la-ganaderia-sostiene-el-animo-del-agro-mientras-otras-nid14122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-14T20:05:59.000Z",
-   "tags": []
-  },
-  {
-   "t": "La quiebra de Aquarium Mar del Plata: cuánto dinero se recuperó y qué pasó con los animales",
-   "link": "https://www.lanacion.com.ar/economia/negocios/la-quiebra-de-aquarium-mar-del-plata-cuanto-dinero-se-recupero-y-que-paso-con-los-animales-nid14122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-14T19:55:22.000Z",
-   "tags": []
-  },
-  {
-   "t": "Dólar hoy: a cuánto cerró este lunes 14 de diciembre",
-   "link": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cerro-este-lunes-14-diciembre-n6355748",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-14T19:52:22.000Z",
-   "tags": []
-  },
-  {
-   "t": "If AI volatility is wrecking your portfolio, check out this sleepy industrial giant, says Mike Khouw",
-   "link": "https://www.cnbc.com/2026/12/14/if-ai-volatility-is-wrecking-your-portfolio-check-out-this-sleepy-industrial-giant-says-mike-khouw.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-14T19:47:54.000Z",
-   "tags": []
-  },
-  {
-   "t": "El Gobierno acelera las gestiones con bancos internacionales y espera el aval del FMI esta semana",
-   "link": "https://www.lanacion.com.ar/economia/el-gobierno-acelera-las-gestiones-con-los-bancos-y-espera-el-aval-del-fmi-esta-semana-nid14122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-14T19:47:41.000Z",
-   "tags": []
-  },
-  {
-   "t": "El empresario agropecuario que emocionó a todos: le regaló una casa a uno de sus empleados en la fiesta de fin de año",
-   "link": "https://www.infobae.com/economia/2026/12/14/el-empresario-agropecuario-que-emociono-a-todos-le-regalo-una-casa-a-uno-de-sus-empleados-en-la-fiesta-de-fin-de-ano/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-14T19:46:35.000Z",
-   "tags": []
-  },
-  {
-   "t": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
-   "link": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-14T19:41:38.000Z",
-   "tags": [
-    "GOOGL"
-   ]
-  },
-  {
-   "t": "Principal outage: Darden, Stanley Black & Decker flag 401(k) disruption",
-   "link": "https://www.cnbc.com/2026/12/14/principal-outage-401k.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-14T19:40:23.000Z",
-   "tags": []
-  },
-  {
-   "t": "Options traders see big moves for Oracle's earnings. Here are the trades",
-   "link": "https://www.cnbc.com/2026/12/14/options-traders-see-big-moves-for-oracles-earnings-here-are-the-trades.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-14T19:34:37.000Z",
-   "tags": []
-  },
-  {
-   "t": "Ingresos Brutos: la carga tributaria de los comercios aumentó hasta 50% en los últimos 16 años",
-   "link": "https://www.lanacion.com.ar/economia/ingresos-brutos-la-carga-tributaria-de-los-comercios-aumento-hasta-50-en-los-ultimos-16-anos-nid14122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-14T19:34:18.000Z",
-   "tags": []
-  },
-  {
-   "t": "\"El dólar\": Ámbito estrena el segundo capítulo de su informe audiovisual",
-   "link": "https://www.ambito.com/economia/el-dolar-ambito-estrena-el-segundo-capitulo-su-informe-audiovisual-n6355762",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-14T19:34:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Boeing to cut more than 800 workers in Washington state",
-   "link": "https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-14T19:25:52.000Z",
-   "tags": []
-  },
-  {
-   "t": "Plazo fijo de Santander: cuánto ganás si invertís $2 millones a 30 días",
-   "link": "https://www.iprofesional.com/finanzas/472055-plazo-fijo-de-santander-cuanto-ganas-si-invertis-2-millones-de-pesos-a-30-dias",
-   "src": "iProfesional",
-   "region": "AR",
-   "fecha": "2026-12-14T19:10:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Señal de EE.UU. en la cumbre  del G20: Caputo se reunirá con Bessent mañana",
-   "link": "https://www.lanacion.com.ar/economia/senal-de-eeuu-en-el-g20-caputo-se-reunira-con-bessent-manana-nid14122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-14T18:57:56.000Z",
-   "tags": []
-  },
-  {
-   "t": "El dólar oficial se sostuvo en máximos históricos y la brecha cambiaria tocó su mayor nivel en lo que va del mes",
-   "link": "https://www.ambito.com/finanzas/el-dolar-oficial-se-sostiene-maximos-nominales-encadenar-cuatro-semanas-al-alza-n6355535",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-14T18:54:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Dólar blue hoy: a cuánto opera este lunes 14 de diciembre",
-   "link": "https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-opera-este-lunes-14-diciembre-n6355491",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-14T18:48:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Dólar hoy: a cuánto cotiza este lunes 14 de diciembre",
-   "link": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-lunes-14-diciembre-n6355490",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-14T18:48:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "¿De qué vas a vivir cuando dejes de trabajar? Cómo planificar la jubilación a cualquier edad",
-   "link": "https://www.lanacion.com.ar/economia/de-que-vas-a-vivir-cuando-dejes-de-trabajar-como-planificar-la-jubilacion-a-cualquier-edad-nid14122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-14T18:38:54.000Z",
-   "tags": []
-  },
-  {
-   "t": "AES achica su presencia en el país y Mindlin se posiciona para quedarse con una usina estratégica",
-   "link": "https://www.lanacion.com.ar/economia/aes-achica-su-presencia-en-el-pais-y-mindlin-se-posiciona-para-quedarse-con-una-usina-estrategica-nid14122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-14T18:35:59.000Z",
-   "tags": []
-  },
-  {
-   "t": "CEDEAR de memorias para IA puede saltar 62% en dólares y es recomendado por expertos",
-   "link": "https://www.iprofesional.com/finanzas/471882-cedear-tecnologico-puede-saltar-62-por-ciento-dolares-analistas-aprovecharlo",
-   "src": "iProfesional",
-   "region": "AR",
-   "fecha": "2026-12-14T18:25:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Pampa Energía aumentó su participación en dos termoeléctricas que serán privatizadas a comienzos de 2027",
-   "link": "https://www.infobae.com/economia/2026/12/14/pampa-energia-aumento-su-participacion-en-dos-termoelectricas-que-seran-privatizadas-a-comienzos-de-2026/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-14T18:24:11.000Z",
-   "tags": [
-    "PAMP"
-   ]
-  },
-  {
-   "t": "Mercado Pago consiguió ser banco y un dato clave hace prever que será el más grande",
-   "link": "https://www.iprofesional.com/finanzas/471741-por-que-mercado-pago-puede-ser-el-banco-mas-grande-de-argentina",
-   "src": "iProfesional",
-   "region": "AR",
-   "fecha": "2026-12-14T18:23:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "El dólar arrancó la semana con subas: qué pasó con el blue y los financieros",
-   "link": "https://www.iprofesional.com/finanzas/472053-el-dolar-arranca-la-semana-con-subas-que-pasa-con-el-blue-y-los-financieros",
-   "src": "iProfesional",
-   "region": "AR",
-   "fecha": "2026-12-14T18:00:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "“Extraordinario desempeño exportador”: el país ya colocó en el mundo 111,1 millones de toneladas de granos y subproductos",
-   "link": "https://www.lanacion.com.ar/economia/campo/extraordinario-desempeno-exportador-el-pais-ya-coloco-en-el-mundo-1111-millones-de-toneladas-de-nid14122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-14T17:52:38.000Z",
-   "tags": []
-  },
-  {
-   "t": "La estabilidad y los mínimos históricos marcaron el año de brecha de precios con Argentina y Brasil",
-   "link": "https://www.ambito.com/uruguay/economia/la-estabilidad-y-los-minimos-historicos-marcaron-el-ano-brecha-precios-argentina-y-brasil-n6355697",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-14T17:47:11.000Z",
-   "tags": []
-  },
-  {
-   "t": "Dólar e inflación: qué espera para 2027 uno de los economistas más seguidos en la City",
-   "link": "https://www.iprofesional.com/economia/471893-dolar-e-inflacion-que-espera-un-economista-top-para-2027",
-   "src": "iProfesional",
-   "region": "AR",
-   "fecha": "2026-12-14T17:30:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "El Gobierno apura una ingeniería financiera para adelantar fondos de CAF y Fonplata que son clave para el pago de deuda de enero",
-   "link": "https://www.infobae.com/economia/2026/12/14/el-gobierno-apura-una-ingenieria-financiera-para-adelantar-fondos-de-caf-y-fonplata-que-son-clave-para-el-pago-de-deuda-de-enero/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-14T17:20:39.000Z",
-   "tags": []
-  },
-  {
-   "t": "El PBI del G20 aceleró en el tercer trimestre y creció 1%, su mejor registro desde 2024",
-   "link": "https://www.ambito.com/economia/el-pbi-del-g20-acelero-el-tercer-trimestre-y-crecio-1-su-mejor-registro-2024-n6355689",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-14T17:11:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Plazo fijo vs. billeteras virtuales: cuánto ganás hoy con $1.000.000 a 30 días",
-   "link": "https://www.ambito.com/economia/plazo-fijo-vs-billeteras-virtuales-cuanto-ganas-hoy-1000000-30-dias-n6355637",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-14T17:00:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Por qué se disparó en Wall Street el valor de la acción de Anthropic y los expertos recomiendan su compra",
-   "link": "https://www.infobae.com/economia/2026/12/14/por-que-se-disparo-en-wall-street-el-valor-de-la-accion-de-anthropic-y-los-expertos-recomiendan-su-compra/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-14T16:56:15.000Z",
-   "tags": [
-    "SPY"
-   ]
-  },
-  {
-   "t": "La Argentina exportó USD 19.533 millones a Oriente y consolida a la región como principal destino de la agroindustria",
-   "link": "https://www.infobae.com/economia/2026/12/14/la-argentina-exporto-usd-19533-millones-a-oriente-y-consolida-a-la-region-como-principal-destino-de-la-agroindustria/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-14T16:47:55.000Z",
-   "tags": []
-  },
-  {
-   "t": "YPF y Shell presentarán un RIGI por USD 23.000 millones: cómo será la inversión conjunta",
-   "link": "https://www.infobae.com/economia/2026/12/14/ypf-y-shell-presentaran-un-rigi-por-usd-23000-millones-como-sera-la-inversion-conjunta/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-14T16:41:42.000Z",
-   "tags": [
-    "YPFD"
-   ]
-  },
-  {
-   "t": "Alerta en Wall Street: Goldman Sachs advierte que el mercado subestima un riesgo clave para las acciones",
-   "link": "https://www.ambito.com/finanzas/alerta-wall-street-goldman-sachs-advierte-que-el-mercado-subestima-un-riesgo-clave-las-acciones-n6355638",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-14T16:23:00.000Z",
-   "tags": [
-    "SPY"
-   ]
-  },
-  {
-   "t": "Javier Milei defiende su programa económico ante el G20 y busca profundizar el vínculo estratégico con EEUU",
-   "link": "https://www.ambito.com/economia/javier-milei-defiende-su-programa-economico-el-g20-y-busca-profundizar-el-vinculo-estrategico-eeuu-n6355611",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-14T15:57:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Menos compras grandes y más visitas al comercio del barrio: cómo la crisis del bolsillo modificó el consumo de los argentinos",
-   "link": "https://www.infobae.com/economia/2026/12/14/menos-compras-grandes-y-mas-visitas-al-comercio-del-barrio-como-la-crisis-del-bolsillo-modifico-el-consumo-de-los-argentinos/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-14T15:55:34.000Z",
-   "tags": []
-  },
-  {
-   "t": "Con 14 años de carrera científica, creó una empresa que busca cambiar el tratamiento del ACV",
-   "link": "https://www.lanacion.com.ar/economia/negocios/con-14-anos-de-carrera-cientifica-creo-una-empresa-que-busca-cambiar-el-tratamiento-del-acv-nid14122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-14T15:40:42.000Z",
-   "tags": []
-  },
-  {
-   "t": "Inflación: tras el dato porteño, varias consultoras bajaron sus proyecciones y noviembre podría marcar el piso del año",
-   "link": "https://www.lanacion.com.ar/economia/inflacion-tras-el-dato-porteno-varias-consultoras-bajaron-sus-proyecciones-y-noviembre-podria-marcar-nid14122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-14T15:28:32.000Z",
-   "tags": []
-  },
-  {
-   "t": "Los argentinos que levantaron una nueva inversión de la mano de un multimillonario y ahora buscan expandirse a Estados Unidos",
-   "link": "https://www.lanacion.com.ar/economia/IA/los-argentinos-que-levantaron-una-nueva-inversion-de-la-mano-de-un-multimillonario-y-ahora-buscan-nid14122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-14T15:19:01.000Z",
-   "tags": []
-  },
-  {
-   "t": "Con la vuelta de un histórico modelo, ya son 13 los autos compactos que se venden en la Argentina: cuáles son y cuánto cuestan",
-   "link": "https://www.infobae.com/economia/2026/12/14/con-la-vuelta-de-un-historico-modelo-ya-son-13-los-autos-compactos-que-se-venden-en-la-argentina-cuales-son-y-cuanto-cuestan/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-14T15:16:37.000Z",
-   "tags": []
-  },
-  {
-   "t": "Wall Street: Anthropic y General Motors ingresarán al Nasdaq 100 la próxima semana",
-   "link": "https://www.ambito.com/finanzas/wall-street-anthropic-y-general-motors-ingresaran-al-nasdaq-100-la-proxima-semana-n6355634",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-14T15:16:00.000Z",
-   "tags": [
-    "SPY",
-    "QQQ"
-   ]
-  },
-  {
-   "t": "Cuándo cobran el aguinaldo los docentes en diciembre 2026",
-   "link": "https://www.lanacion.com.ar/economia/cuando-cobran-el-aguinaldo-los-docentes-en-diciembre-2026-nid14122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-14T15:10:06.000Z",
-   "tags": []
-  },
-  {
-   "t": "En pleno centro porteño: se registraron valores destacados y una venta ágil en un remate ganadero de 17.000 cabezas",
-   "link": "https://www.lanacion.com.ar/economia/campo/en-pleno-centro-porteno-se-registraron-valores-destacados-y-una-venta-agil-en-un-remate-ganadero-de-nid14122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-14T15:08:27.000Z",
-   "tags": []
-  },
-  {
-   "t": "“Golpe da maquininha”: cómo evitar la estafa más común que sufren los argentinos al pagar con Pix en Brasil",
-   "link": "https://www.infobae.com/economia/2026/12/14/golpe-da-maquininha-como-evitar-la-estafa-mas-comun-que-sufren-los-argentinos-al-pagar-con-pix-en-brasil/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-14T15:07:15.000Z",
-   "tags": []
-  },
-  {
-   "t": "Qué esperar de la próxima reunión entre Donald Trump y Xi Jinping",
-   "link": "https://www.ambito.com/finanzas/que-esperar-la-proxima-reunion-donald-trump-y-xi-jinping-n6355625",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-14T15:00:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Plazo fijo: cuál es la tasa de interés banco por banco este lunes 14 de diciembre",
-   "link": "https://www.lanacion.com.ar/economia/plazo-fijo-cual-es-la-tasa-de-interes-banco-por-banco-este-lunes-14-de-diciembre-nid14122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-14T14:51:43.000Z",
-   "tags": []
-  },
-  {
-   "t": "“La amenaza ya existe”: una experta advierte sobre una tecnología que podría cambiar la seguridad digital",
-   "link": "https://www.lanacion.com.ar/economia/IA/la-amenaza-ya-existe-una-experta-advierte-sobre-una-tecnologia-que-podria-cambiar-la-seguridad-nid14122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-14T14:50:37.000Z",
-   "tags": []
-  },
-  {
-   "t": "Caputo se reúne con Bessent en medio de las dudas del mercado por el financiamiento de 2027",
-   "link": "https://www.iprofesional.com/finanzas/472028-caputo-se-reune-con-bessent-en-busca-de-respaldo-financiero-eeuu",
-   "src": "iProfesional",
-   "region": "AR",
-   "fecha": "2026-12-14T14:36:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
-   "link": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-14T14:35:08.000Z",
-   "tags": [
-    "JPM"
-   ]
-  },
-  {
-   "t": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
-   "link": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-14T14:32:45.000Z",
-   "tags": [
-    "NVDA"
-   ]
-  },
-  {
-   "t": "Por qué el dólar refleja un 60% de chances de un triunfo de Milei en las elecciones 2027",
-   "link": "https://www.iprofesional.com/finanzas/471843-por-que-el-dolar-refleja-60-por-ciento-de-chances-de-un-triunfo-de-milei",
-   "src": "iProfesional",
-   "region": "AR",
-   "fecha": "2026-12-14T14:30:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
-   "link": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-14T14:21:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "La advertencia del Citi para la economía: cómo es \"el dilema de la ambulancia\" que enfrentará Javier Milei en 2027",
-   "link": "https://www.ambito.com/economia/la-advertencia-del-citi-la-como-es-el-dilema-la-ambulancia-que-enfrentara-javier-milei-2027-n6355607",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-14T14:17:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Los bonos soberanos le bajan el pulgar a Javier Milei para 2027 y la probabilidad implícita de reelección cayó por debajo del 50%",
-   "link": "https://www.ambito.com/finanzas/los-bonos-soberanos-le-bajan-el-pulgar-javier-milei-2027-y-la-probabilidad-implicita-reeleccion-cayo-debajo-del-50-n6355560",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-14T14:14:00.000Z",
-   "tags": [
-    "BONOS"
-   ]
-  },
-  {
-   "t": "Expectativa por el apoyo de EEUU en medio del salto del riesgo país: Caputo se reunirá con Scott Bessent",
-   "link": "https://www.infobae.com/economia/2026/12/14/expectativa-por-el-apoyo-de-eeuu-en-medio-del-salto-del-riesgo-pais-caputo-se-reunira-con-scott-bessent/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-14T14:07:20.000Z",
-   "tags": [
-    "BONOS"
-   ]
-  },
-  {
-   "t": "ARBA inició la última etapa para regularizar deudas con descuentos",
-   "link": "https://www.ambito.com/economia/arba-inicio-la-ultima-etapa-regularizar-deudas-descuentos-n6355610",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-14T14:02:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Gordo de Navidad 2026: cuánto cuesta el billete entero y la fracción, fecha y premios",
-   "link": "https://www.ambito.com/economia/gordo-navidad-2026-cuanto-cuesta-el-billete-entero-y-la-fraccion-fecha-y-premios-n6355578",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-14T14:00:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Luis Caputo se reunirá con Scott Bessent en EEUU en medio de las dudas sobre el programa financiero",
-   "link": "https://www.ambito.com/economia/luis-caputo-se-reunira-scott-bessent-eeuu-medio-las-dudas-el-programa-financiero-n6355615",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-14T13:57:00.000Z",
-   "tags": [
-    "BONOS"
-   ]
-  },
-  {
-   "t": "Los cinco cuellos de botella que pueden hacer que el boom minero argentino se vaya por Chile",
-   "link": "https://www.lanacion.com.ar/economia/los-cinco-cuellos-de-botella-que-pueden-hacer-que-el-boom-minero-argentino-se-vaya-por-chile-nid14122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-14T13:55:51.000Z",
-   "tags": []
-  },
-  {
-   "t": "Biocombustibles: las pymes advierten que la nueva ley podría provocar el cierre de 25 empresas y poner en riesgo 9.500 empleos",
-   "link": "https://www.infobae.com/economia/2026/12/14/biocombustibles-las-pymes-advierten-que-la-nueva-ley-podria-provocar-el-cierre-de-25-empresas-y-poner-en-riesgo-9500-empleos/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-14T13:54:31.000Z",
-   "tags": []
-  },
-  {
-   "t": "Qué pasó con la actividad económica en octubre tras la caída en recesión técnica del tercer trimestre",
-   "link": "https://www.infobae.com/economia/2026/12/14/que-paso-con-la-actividad-economica-en-octubre-tras-la-caida-en-recesion-tecnica-del-tercer-trimestre/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-14T13:43:58.000Z",
-   "tags": []
-  },
-  {
-   "t": "Plazo fijo: cuánto pagan los principales bancos por depósitos de $1 millón a 30 días",
-   "link": "https://www.infobae.com/economia/2026/12/14/plazo-fijo-cuanto-pagan-los-principales-bancos-por-depositos-de-1-millon-a-30-dias/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-14T13:39:49.000Z",
-   "tags": []
-  },
-  {
-   "t": "Aguinaldo de diciembre 2026: casos especiales que generan confusión y cómo calcularlos",
-   "link": "https://www.ambito.com/economia/aguinaldo-diciembre-2026-casos-especiales-que-generan-confusion-y-como-calcularlos-n6355588",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-14T13:34:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "En 2027 la Argentina necesitará la mitad de los buques para importar GNL de 2026 y podrían bajar las facturas de gas",
-   "link": "https://www.infobae.com/economia/2026/12/14/en-2027-argentina-necesitara-la-mitad-de-los-buques-para-importar-gnl-de-2026-y-podrian-bajar-las-facturas-de-gas/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-14T13:26:05.000Z",
-   "tags": []
-  },
-  {
-   "t": "Fed's Warsh may not be able to avoid the Cook case much longer",
-   "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-14T13:08:20.000Z",
-   "tags": []
-  },
-  {
-   "t": "Aguinaldo de diciembre 2026: cuándo se cobra, quiénes lo reciben, fecha límite y cómo calcular el monto según tu sueldo",
-   "link": "https://www.ambito.com/economia/aguinaldo-diciembre-2026-cuando-se-cobra-quienes-lo-reciben-fecha-limite-y-como-calcular-el-monto-segun-tu-sueldo-n6353060",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-14T13:03:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "“Primera opción”: el presidente de Toyota habló de la nueva Hilux para el campo, el mercado y los planes para 2027",
-   "link": "https://www.lanacion.com.ar/economia/campo/primera-opcion-el-presidente-de-toyota-hablo-de-la-nueva-hilux-para-el-campo-el-mercado-y-los-planes-nid13122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-14T12:58:12.000Z",
-   "tags": []
-  },
-  {
-   "t": "Calendario SUAF: cuándo cobro la Asignación Familiar de diciembre 2026",
-   "link": "https://www.lanacion.com.ar/economia/calendario-suaf-cuando-cobro-la-asignacion-familiar-de-diciembre-2026-nid07122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-14T12:45:54.000Z",
-   "tags": []
-  },
-  {
-   "t": "Anses: cuándo cobro en diciembre 2026 según el número de DNI",
-   "link": "https://www.lanacion.com.ar/economia/anses-cuando-cobro-en-diciembre-2026-segun-el-numero-de-dni-nid04122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-14T12:45:46.000Z",
-   "tags": []
-  },
-  {
-   "t": "Calendario AUH de Anses: cuándo se cobra la Asignación Universal por Hijo en diciembre 2026",
-   "link": "https://www.lanacion.com.ar/economia/calendario-auh-de-anses-cuando-se-cobra-la-asignacion-universal-por-hijo-en-diciembre-2026-nid02122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-14T12:45:45.000Z",
-   "tags": []
-  },
-  {
-   "t": "Pensiones no Contributivas: cuándo se cobra en diciembre de 2026 según el calendario de pagos de la Anses",
-   "link": "https://www.lanacion.com.ar/economia/pensiones-no-contributivas-cuando-se-cobra-en-diciembre-de-2026-segun-el-calendario-de-pagos-de-la-nid01122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-14T12:45:43.000Z",
-   "tags": []
-  },
-  {
-   "t": "El Gobierno oficializó un monto adicional: de cuánto es la Tarjeta Alimentar en diciembre 2026 con el bono extra",
-   "link": "https://www.lanacion.com.ar/economia/de-cuanto-es-la-tarjeta-alimentar-en-diciembre-2026-con-el-bono-extra-nid30112026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-14T12:45:41.000Z",
-   "tags": []
-  },
-  {
-   "t": "A cuánto llega la jubilación mínima en diciembre de 2026",
-   "link": "https://www.lanacion.com.ar/economia/a-cuanto-llega-la-jubilacion-minima-en-diciembre-de-2026-nid26112026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-14T12:45:39.000Z",
+   "fecha": "2026-12-15T14:54:16.000Z",
    "tags": []
   }
  ]
