@@ -1,12 +1,146 @@
 {
- "actualizado": "2026-12-17T02:46:27.643Z",
+ "actualizado": "2026-12-17T09:40:00.046Z",
  "items": [
+  {
+   "t": "ANSES: quiénes cobran hoy, jueves 17 de diciembre de 2026",
+   "link": "https://www.infobae.com/economia/2026/12/17/anses-quienes-cobran-hoy-jueves-17-de-diciembre-de-2026/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-17T09:00:01.000Z",
+   "tags": []
+  },
+  {
+   "t": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
+   "link": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-17T08:56:23.000Z",
+   "tags": []
+  },
+  {
+   "t": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
+   "link": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-17T08:01:06.000Z",
+   "tags": []
+  },
+  {
+   "t": "Cupo de autos híbridos y eléctricos 2027: dieron a conocer cuántos autos podrá traer cada marca, con una reducción para las líneas chinas",
+   "link": "https://www.infobae.com/economia/2026/12/17/cupo-de-autos-hibridos-y-electricos-2027-dieron-a-conocer-cuantos-autos-podra-traer-cada-marca-con-una-reduccion-para-las-lineas-chinas/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-17T07:33:33.000Z",
+   "tags": []
+  },
+  {
+   "t": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote",
+   "link": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-17T07:29:23.000Z",
+   "tags": []
+  },
+  {
+   "t": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
+   "link": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-17T06:00:01.000Z",
+   "tags": [
+    "SPY"
+   ]
+  },
+  {
+   "t": "El FMI prevé que la economía argentina crecerá 3% en 2027: cuáles serían los tres motores del repunte",
+   "link": "https://www.infobae.com/economia/2026/12/17/el-fmi-preve-que-la-economia-argentina-crecera-3-en-2027-cuales-serian-los-tres-motores-del-repunte/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-17T05:45:07.000Z",
+   "tags": []
+  },
+  {
+   "t": "Cuánto se ahorra el Gobierno con la suspensión de las PASO y el factor económico detrás de la decisión política",
+   "link": "https://www.infobae.com/economia/2026/12/17/cuanto-se-ahorra-el-gobierno-con-la-suspension-de-las-paso-y-el-factor-economico-detras-de-la-decision-politica/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-17T05:44:39.000Z",
+   "tags": []
+  },
+  {
+   "t": "Inflación de servicios: cuánto aumentaron los rubros que más presionan en el bolsillo de los argentinos en el último año",
+   "link": "https://www.infobae.com/economia/2026/12/17/inflacion-de-servicios-cuanto-aumentaron-los-rubros-que-mas-presionan-en-el-bolsillo-de-los-argentinos-en-el-ultimo-ano/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-17T05:44:21.000Z",
+   "tags": []
+  },
+  {
+   "t": "El FMI atribuyó gran parte de la suba del riesgo país a factores locales y no prevé un regreso a los mercados en 2027",
+   "link": "https://www.infobae.com/economia/2026/12/17/el-fmi-atribuyo-gran-parte-de-la-suba-del-riesgo-pais-a-factores-locales-y-no-preve-un-regreso-a-los-mercados-en-2027/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-17T05:44:00.000Z",
+   "tags": [
+    "BONOS"
+   ]
+  },
+  {
+   "t": "Luego de una década de ausencia, el año que viene volverá a hacerse el Salón del Automóvil a Buenos Aires",
+   "link": "https://www.infobae.com/economia/2026/12/17/luego-de-una-decada-de-ausencia-el-ano-que-viene-volvera-a-hacerse-el-salon-del-automovil-a-buenos-aires/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-17T05:43:40.000Z",
+   "tags": []
+  },
+  {
+   "t": "El apoyo explícito de Estados Unidos y el cumplimiento de una meta clave impulsaron la fuerte baja del riesgo país",
+   "link": "https://www.infobae.com/economia/2026/12/17/el-apoyo-explicito-de-estados-unidos-y-el-cumplimiento-de-una-meta-clave-impulsaron-la-fuerte-baja-del-riesgo-pais/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-17T05:43:05.000Z",
+   "tags": [
+    "BONOS"
+   ]
+  },
+  {
+   "t": "Small businesses are betting against their own losses. Here’s how it could pay off",
+   "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-17T05:07:40.000Z",
+   "tags": []
+  },
+  {
+   "t": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
+   "link": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-17T03:52:12.000Z",
+   "tags": []
+  },
   {
    "t": "Beyond the hype: The race to bring robots into everyday life in Asia",
    "link": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
    "src": "CNBC",
    "region": "US",
-   "fecha": "2026-12-17T02:09:37.000Z",
+   "fecha": "2026-12-17T03:40:41.000Z",
+   "tags": []
+  },
+  {
+   "t": "Dólar blue hoy: a cuánto opera este jueves 17 de diciembre",
+   "link": "https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-opera-este-jueves-17-diciembre-n6356788",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-17T03:01:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Dólar hoy: a cuánto cotiza este jueves 17 de diciembre",
+   "link": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-jueves-17-diciembre-n6356787",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-17T03:01:00.000Z",
    "tags": []
   },
   {
@@ -270,16 +404,6 @@
    ]
   },
   {
-   "t": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
-   "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-16T22:44:02.000Z",
-   "tags": [
-    "BONOS"
-   ]
-  },
-  {
    "t": "Compras de Navidad y Año Nuevo: los bancos y billeteras ofrecen hasta 40% de descuento y 24 cuotas sin interés",
    "link": "https://www.ambito.com/economia/compras-navidad-ahorro-todas-las-promociones-bancarias-descuentos-y-reintegros-n6356039",
    "src": "Ámbito",
@@ -533,17 +657,6 @@
    "tags": []
   },
   {
-   "t": "Apple announces $8.5 billion deal with Micron for memory",
-   "link": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-16T20:48:55.000Z",
-   "tags": [
-    "AAPL",
-    "MU"
-   ]
-  },
-  {
    "t": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este miércoles 16 de diciembre",
    "link": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid16122026/",
    "src": "La Nación",
@@ -736,16 +849,6 @@
    "tags": []
   },
   {
-   "t": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
-   "link": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-16T19:15:44.000Z",
-   "tags": [
-    "GOOGL"
-   ]
-  },
-  {
    "t": "Un grupo invierte US$500 millones para expandir sus negocios en la Argentina",
    "link": "https://www.lanacion.com.ar/economia/negocios/un-grupo-invierte-us500-millones-para-expandir-sus-negocios-en-la-argentina-nid16122026/",
    "src": "La Nación",
@@ -815,14 +918,6 @@
    "src": "Ámbito",
    "region": "AR",
    "fecha": "2026-12-16T18:54:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Can the government, and billions of dollars, make flying safer and more efficient?",
-   "link": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-16T18:35:10.000Z",
    "tags": []
   },
   {
@@ -908,14 +1003,6 @@
    "src": "La Nación",
    "region": "AR",
    "fecha": "2026-12-16T18:06:48.000Z",
-   "tags": []
-  },
-  {
-   "t": "United Airlines taps former American exec Raja to run lucrative loyalty program",
-   "link": "https://www.cnbc.com/2026/12/16/united-airlines-vasu-raja-mileageplus.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-16T17:57:28.000Z",
    "tags": []
   },
   {
@@ -1075,16 +1162,6 @@
    "tags": []
   },
   {
-   "t": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
-   "link": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-16T16:39:42.000Z",
-   "tags": [
-    "GOOGL"
-   ]
-  },
-  {
    "t": "Empleados de comercio: cuánto cobrarán en diciembre y qué cambios habrá en enero",
    "link": "https://www.lanacion.com.ar/economia/empleados-de-comercio-cuanto-cobraran-en-diciembre-y-que-cambios-habra-en-enero-nid16122026/",
    "src": "La Nación",
@@ -1171,90 +1248,6 @@
    "region": "AR",
    "fecha": "2026-12-16T15:21:53.000Z",
    "tags": []
-  },
-  {
-   "t": "“Necesitamos una revolución”: fuerte llamado de atención en un evento del agro sobre la educación argentina",
-   "link": "https://www.lanacion.com.ar/economia/campo/necesitamos-una-revolucion-fuerte-llamado-de-atencion-en-un-evento-del-agro-sobre-la-educacion-nid16122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-16T15:02:59.000Z",
-   "tags": []
-  },
-  {
-   "t": "Para el analista Javier Timerman, el 2027 “no va a ser un año tranquilo ni de boom económico”",
-   "link": "https://www.infobae.com/economia/2026/12/16/para-el-analista-javier-timerman-el-2027-no-va-a-ser-un-ano-tranquilo-ni-de-boom-economico/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-16T14:51:22.000Z",
-   "tags": []
-  },
-  {
-   "t": "Jazmín Chebar desembarca en Madrid y acelera su expansión en México",
-   "link": "https://www.lanacion.com.ar/economia/negocios/jazmin-chebar-desembarca-en-madrid-y-acelera-su-expansion-en-mexico-nid16122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-16T14:44:48.000Z",
-   "tags": []
-  },
-  {
-   "t": "El empleo privado formal perdió 7.500 puestos de trabajo en septiembre y lleva 16 meses consecutivos a la baja",
-   "link": "https://www.infobae.com/economia/2026/12/16/el-empleo-privado-formal-perdio-7500-puestos-de-trabajo-en-septiembre-y-lleva-16-meses-consecutivos-a-la-baja/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-16T14:42:24.000Z",
-   "tags": []
-  },
-  {
-   "t": "Wall Street cree que Bitcoin ya no es refugio de valor: qué hay detrás del cambio de opinión",
-   "link": "https://www.ambito.com/finanzas/wall-street-cree-que-bitcoin-ya-no-es-refugio-valor-que-hay-detras-del-cambio-opinion-n6356186",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-16T14:40:00.000Z",
-   "tags": [
-    "SPY"
-   ]
-  },
-  {
-   "t": "Seis pájaros y las sedes de las principales instituciones de la UE: así son los nuevos billetes de euro",
-   "link": "https://www.lanacion.com.ar/economia/seis-pajaros-y-las-sedes-de-las-principales-instituciones-de-la-ue-asi-son-los-nuevos-billetes-de-nid16122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-16T14:39:38.000Z",
-   "tags": []
-  },
-  {
-   "t": "Swap con EEUU: cómo funciona el acuerdo por u$s20.000 millones y qué rol tendrá en el año electoral",
-   "link": "https://www.ambito.com/finanzas/swap-eeuu-como-funciona-el-acuerdo-us20000-millones-y-que-rol-tendra-el-ano-electoral-n6356481",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-16T14:38:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Un gigante da el primer paso: la Argentina exportará trigo a China por segundo año consecutivo y consolida un cliente",
-   "link": "https://www.lanacion.com.ar/economia/campo/un-gigante-da-el-primer-paso-la-argentina-exportara-trigo-a-china-por-segundo-ano-consecutivo-y-nid16122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-16T14:38:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Real hoy: a cuánto cotiza la moneda brasilera oficial y el precio del blue este miércoles 16 de diciembre",
-   "link": "https://www.lanacion.com.ar/economia/real-hoy-a-cuanto-cotiza-la-moneda-brasilera-oficial-y-el-precio-del-blue-este-miercoles-16-de-nid16122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-16T14:35:55.000Z",
-   "tags": []
-  },
-  {
-   "t": "Nvidia se desplomó 50% desde su máximo y su volatilidad llega a niveles no vistos desde 2008",
-   "link": "https://www.ambito.com/finanzas/nvidia-se-desplomo-50-su-maximo-y-su-volatilidad-llega-niveles-no-vistos-2008-n6356465",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-16T14:33:00.000Z",
-   "tags": [
-    "NVDA"
-   ]
   }
  ]
 }
