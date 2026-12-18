@@ -1,20 +1,158 @@
 {
- "actualizado": "2026-12-18T00:28:27.166Z",
+ "actualizado": "2026-12-18T05:52:34.906Z",
  "items": [
+  {
+   "t": "How managers can coach their teams as AI changes the job",
+   "link": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-18T05:01:01.000Z",
+   "tags": []
+  },
+  {
+   "t": "Schwab begins restoring Thinkorswim access after two-day outage, but cause remains unclear",
+   "link": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-18T05:00:52.000Z",
+   "tags": []
+  },
+  {
+   "t": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+   "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-18T03:58:03.000Z",
+   "tags": []
+  },
+  {
+   "t": "Con viento a favor de los mercados, el Gobierno completa una semana financiera con un abanico de datos positivos",
+   "link": "https://www.infobae.com/economia/2026/12/18/con-viento-a-favor-de-los-mercados-el-gobierno-completa-una-semana-financiera-con-un-abanico-de-datos-positivos/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-18T03:28:59.000Z",
+   "tags": [
+    "BONOS"
+   ]
+  },
+  {
+   "t": "El FMI renovó su reclamo para que se actualice la forma de medir la inflación: qué respondió el Gobierno",
+   "link": "https://www.infobae.com/economia/2026/12/18/el-fmi-renovo-su-reclamo-para-que-se-actualice-la-forma-de-medir-la-inflacion-que-respondio-el-gobierno/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-18T03:28:33.000Z",
+   "tags": []
+  },
+  {
+   "t": "Cayeron un 60% las colocaciones de empresas y limitan la disponibilidad de dólares para las reservas del Banco Central",
+   "link": "https://www.infobae.com/economia/2026/12/18/cayeron-un-60-las-colocaciones-de-empresas-y-limitan-la-disponibilidad-de-dolares-para-las-reservas-del-banco-central/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-18T03:28:15.000Z",
+   "tags": []
+  },
+  {
+   "t": "Polémica con el nuevo cupo para que ingresen autos eléctricos e híbridos: menos vehículos chinos y marcas muy enojadas",
+   "link": "https://www.infobae.com/economia/2026/12/18/polemica-con-el-nuevo-cupo-para-que-ingresen-autos-electricos-e-hibridos-menos-vehiculos-chinos-y-marcas-muy-enojadas/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-18T03:27:54.000Z",
+   "tags": []
+  },
+  {
+   "t": "El efecto Bessent no llegó solo: los 7 factores que impulsaron al mercado y que pueden profundizar la caída del riesgo país",
+   "link": "https://www.infobae.com/economia/2026/12/18/el-efecto-bessent-no-llego-solo-los-7-factores-que-impulsaron-al-mercado-y-que-pueden-profundizar-la-caida-del-riesgo-pais/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-18T03:27:15.000Z",
+   "tags": [
+    "BONOS"
+   ]
+  },
+  {
+   "t": "Dólar hoy: a cuánto cotiza este viernes 18 de diciembre",
+   "link": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-viernes-18-diciembre-n6357243",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-18T03:01:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Dólar blue hoy: a cuánto opera este viernes 18 de diciembre",
+   "link": "https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-opera-este-viernes-18-diciembre-n6357244",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-18T03:01:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Lo que se dice en las mesas: la bendición del FMI, el guiño de Scott Bessent y las suspicacias de la city",
+   "link": "https://www.ambito.com/economia/lo-que-se-dice-las-mesas-la-bendicion-del-fmi-el-guino-scott-bessent-y-las-suspicacias-la-city-n6357204",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-18T03:00:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
+   "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
+   "src": "MarketWatch",
+   "region": "US",
+   "fecha": "2026-12-18T02:46:00.000Z",
+   "tags": [
+    "SPY"
+   ]
+  },
+  {
+   "t": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
+   "link": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-18T01:48:52.000Z",
+   "tags": [
+    "MU"
+   ]
+  },
+  {
+   "t": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+   "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+   "src": "MarketWatch",
+   "region": "US",
+   "fecha": "2026-12-18T01:45:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
+   "link": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
+   "src": "MarketWatch",
+   "region": "US",
+   "fecha": "2026-12-18T01:07:00.000Z",
+   "tags": [
+    "MU"
+   ]
+  },
+  {
+   "t": "Compras de Navidad y Año Nuevo: los bancos y billeteras ofrecen hasta 40% de descuento y 24 cuotas sin interés",
+   "link": "https://www.ambito.com/economia/compras-navidad-ahorro-todas-las-promociones-bancarias-descuentos-y-reintegros-n6356039",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-18T00:42:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Dólar, inflación, salarios y actividad: las claves del proyecto de Presupuesto 2027 que aprobó el Senado",
+   "link": "https://www.infobae.com/economia/2026/12/18/dolar-inflacion-salarios-y-actividad-las-claves-del-proyecto-de-presupuesto-2027-que-aprobo-el-senado/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-18T00:35:42.000Z",
+   "tags": []
+  },
   {
    "t": "Bitcoin: qué balance hacen los principales exchanges de criptomonedas sobre 2026 y qué esperan para 2027",
    "link": "https://www.ambito.com/finanzas/bitcoin-que-balance-hacen-los-principales-exchanges-criptomonedas-2026-y-que-esperan-2027-n6356111",
    "src": "Ámbito",
    "region": "AR",
    "fecha": "2026-12-18T00:02:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
-   "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-18T00:00:10.000Z",
    "tags": []
   },
   {
@@ -47,14 +185,6 @@
    "src": "CNBC",
    "region": "US",
    "fecha": "2026-12-17T23:33:36.000Z",
-   "tags": []
-  },
-  {
-   "t": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-   "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-   "src": "MarketWatch",
-   "region": "US",
-   "fecha": "2026-12-17T23:30:00.000Z",
    "tags": []
   },
   {
@@ -182,16 +312,6 @@
    "tags": []
   },
   {
-   "t": "Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest",
-   "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
-   "src": "MarketWatch",
-   "region": "US",
-   "fecha": "2026-12-17T22:27:00.000Z",
-   "tags": [
-    "SPY"
-   ]
-  },
-  {
    "t": "Cocos colocó su primera ON por u$s15 millones con fuerte demanda y se consolida como banco digital",
    "link": "https://www.ambito.com/finanzas/cocos-coloco-su-primera-on-us15-millones-fuerte-demanda-y-se-consolida-como-banco-digital-n6357181",
    "src": "Ámbito",
@@ -232,7 +352,7 @@
    "tags": []
   },
   {
-   "t": "El riesgo país cayó por debajo de los 820 puntos y los ADRs treparon hasta 6,7% en Nueva York",
+   "t": "Los bonos extendieron su rally, el riesgo país perforó los 820 puntos y el Merval tocó máximos en 6 semanas",
    "link": "https://www.ambito.com/finanzas/los-bonos-dolares-pierden-impulso-respaldo-eeuu-pero-el-riesgo-pais-sigue-debajo-los-900-puntos-n6356905",
    "src": "Ámbito",
    "region": "AR",
@@ -379,24 +499,8 @@
    "tags": []
   },
   {
-   "t": "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise",
-   "link": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-17T21:13:23.000Z",
-   "tags": []
-  },
-  {
-   "t": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
-   "link": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-17T21:10:37.000Z",
-   "tags": []
-  },
-  {
-   "t": "El BCRA superó la meta máxima anual de compras y reservas anotaron récord en la era Milei",
-   "link": "https://www.iprofesional.com/finanzas/472558-reservas-banco-central-record-7-anos-calma-mercado-diciembre-2026",
+   "t": "El BCRA superó la meta máxima anual de compras y reservas anotaron nuevo récord desde 2019",
+   "link": "https://www.iprofesional.com/finanzas/472558-el-bcra-supero-la-meta-maxima-anual-de-compras-y-reservas-anotaron-nuevo-record-desde-2019",
    "src": "iProfesional",
    "region": "AR",
    "fecha": "2026-12-17T21:08:00.000Z",
@@ -463,14 +567,6 @@
    "tags": []
   },
   {
-   "t": "How Friday’s record $9 trillion ‘triple witching’ could clear a path for a monster year-end rally",
-   "link": "https://www.marketwatch.com/story/how-fridays-record-9-trillion-triple-witching-could-clear-a-path-for-a-monster-year-end-rally-f0c316ae?mod=mw_rss_topstories",
-   "src": "MarketWatch",
-   "region": "US",
-   "fecha": "2026-12-17T20:43:00.000Z",
-   "tags": []
-  },
-  {
    "t": "La inflación mayorista desaceleró fuerte y cerró noviembre en 0 por ciento",
    "link": "https://www.infobae.com/economia/2026/12/17/la-inflacion-mayorista-en-noviembre-fue-0-y-acumulo-277-en-los-ultimos-doce-meses/",
    "src": "Infobae",
@@ -514,7 +610,7 @@
    "tags": []
   },
   {
-   "t": "Wall Street avanzó nuevamente impulsada por un renovado optimismo en torno a la inteligencia artificial",
+   "t": "Wall Street se disparó hasta 4,1% ante un renovado optimismo en torno a la inteligencia artificial",
    "link": "https://www.ambito.com/finanzas/los-futuros-wall-street-anticipan-otra-jornada-subas-impulsadas-los-semiconductores-n6356819",
    "src": "Ámbito",
    "region": "AR",
@@ -556,6 +652,14 @@
    "src": "Ámbito",
    "region": "AR",
    "fecha": "2026-12-17T19:59:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+   "link": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-17T19:58:18.000Z",
    "tags": []
   },
   {
@@ -818,6 +922,17 @@
    "tags": []
   },
   {
+   "t": "Cedears: las acciones de Micron Technology saltaron hasta 7,2% en Wall Street tras una inversión de u$s25.000 millones",
+   "link": "https://www.ambito.com/finanzas/cedears-las-acciones-micron-technology-saltaron-72-wall-street-una-inversion-us25000-millones-n6357033",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-17T17:24:00.000Z",
+   "tags": [
+    "MU",
+    "SPY"
+   ]
+  },
+  {
    "t": "Aguinaldo 2026: cómo planificar el ingreso de fin de año y qué lugar ocupan los activos digitales",
    "link": "https://www.ambito.com/finanzas/aguinaldo-2026-como-planificar-el-ingreso-fin-ano-y-que-lugar-ocupan-los-activos-digitales-n6357018",
    "src": "Ámbito",
@@ -964,14 +1079,6 @@
    "tags": []
   },
   {
-   "t": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
-   "link": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-17T15:30:43.000Z",
-   "tags": []
-  },
-  {
    "t": "Ranking inmobiliario de América Latina: cuánto vale una propiedad en Buenos Aires en comparación con otras 11 ciudades",
    "link": "https://www.infobae.com/economia/2026/12/17/ranking-inmobiliario-de-america-latina-cuanto-vale-una-propiedad-en-buenos-aires-en-comparacion-con-otras-11-ciudades/",
    "src": "Infobae",
@@ -1025,22 +1132,6 @@
    "src": "La Nación",
    "region": "AR",
    "fecha": "2026-12-17T14:55:39.000Z",
-   "tags": []
-  },
-  {
-   "t": "Compras de Navidad y Año Nuevo: los bancos y billeteras ofrecen hasta 40% de descuento y 24 cuotas sin interés",
-   "link": "https://www.ambito.com/economia/compras-navidad-ahorro-todas-las-promociones-bancarias-descuentos-y-reintegros-n6356039",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-17T14:55:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Chipotle’s removal of nonstick grill liners may be a tougher sell for other chains",
-   "link": "https://www.cnbc.com/2026/12/17/chipotle-nonstick-grill-liners.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-17T14:46:22.000Z",
    "tags": []
   },
   {
@@ -1173,88 +1264,6 @@
    "src": "La Nación",
    "region": "AR",
    "fecha": "2026-12-17T12:42:46.000Z",
-   "tags": []
-  },
-  {
-   "t": "Monto de la Asignación Universal por Hijo: de cuánto es la AUH en enero 2027, con el aumento oficial",
-   "link": "https://www.lanacion.com.ar/economia/monto-de-la-asignacion-universal-por-hijo-de-cuanto-es-la-auh-en-enero-2027-con-el-aumento-oficial-nid17122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-17T12:39:51.000Z",
-   "tags": []
-  },
-  {
-   "t": "La CNV modificó las reglas de los fideicomisos y fijó un límite del 30% para los canjes",
-   "link": "https://www.iprofesional.com/finanzas/472459-cnv-limita-canje-activos-fideicomisos-endurece-controles-inversores-diciembre-2026",
-   "src": "iProfesional",
-   "region": "AR",
-   "fecha": "2026-12-17T12:34:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "La reacción de Luis Caputo luego de que el Indec oficializara la recesión técnica de la economía: “Vinimos a gobernar bien”",
-   "link": "https://www.lanacion.com.ar/economia/la-reaccion-de-luis-caputo-luego-de-que-el-indec-oficializara-la-recesion-tecnica-del-primer-nid16122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-17T12:22:19.000Z",
-   "tags": []
-  },
-  {
-   "t": "Ni tech ni bancos: las 10 empresas más valiosas de LatAm en Wall Street",
-   "link": "https://www.iprofesional.com/finanzas/472455-ni-tech-ni-bancos-las-10-empresas-mas-valiosas-de-latam-en-wall-street",
-   "src": "iProfesional",
-   "region": "AR",
-   "fecha": "2026-12-17T12:20:00.000Z",
-   "tags": [
-    "SPY"
-   ]
-  },
-  {
-   "t": "La economía mundial no depende tanto de la deuda como parece",
-   "link": "https://www.infobae.com/opinion/2026/12/17/la-economia-mundial-no-depende-tanto-de-la-deuda-como-parece/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-17T11:58:15.000Z",
-   "tags": []
-  },
-  {
-   "t": "Poner inteligencia artificial sobre el caos solo hace que las empresas fallen más rápido",
-   "link": "https://www.infobae.com/opinion/2026/12/17/poner-inteligencia-artificial-sobre-el-caos-solo-hace-que-las-empresas-fallen-mas-rapido/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-17T11:56:34.000Z",
-   "tags": []
-  },
-  {
-   "t": "Vuelve un auto de origen japonés que llegó a ser un clásico de las calles argentinas: qué novedades trae",
-   "link": "https://www.infobae.com/economia/2026/12/17/vuelve-un-auto-de-origen-japones-que-llego-a-ser-un-clasico-de-las-calles-argentinas-que-novedades-trae/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-17T11:50:54.000Z",
-   "tags": []
-  },
-  {
-   "t": "Oro verde: una empresa invirtió US$6 millones y quiere tener 2000 hectáreas de pistacho",
-   "link": "https://www.lanacion.com.ar/economia/campo/oro-verde-una-empresa-invirtio-us6-millones-y-quiere-tener-2000-hectareas-de-pistacho-nid16122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-17T11:38:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "“Tienen un agro envidiable”: el elogio a la Argentina de Ignacio Vago de Haedo, máximo ejecutivo de Vylor para el Cono Sur, que hará una fuerte apuesta",
-   "link": "https://www.lanacion.com.ar/economia/campo/ignacio-vago-de-haedo-presidente-de-vylor-cono-sur-es-un-tema-importante-el-respeto-a-la-propiedad-nid16122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-17T11:35:13.000Z",
-   "tags": []
-  },
-  {
-   "t": "“Nos tomó por sorpresa”: desde la Patagonia, Tango fue elegido el mejor toro Hereford del mundo",
-   "link": "https://www.lanacion.com.ar/economia/campo/nos-tomo-por-sorpresa-desde-la-patagonia-tango-fue-elegido-el-mejor-toro-hereford-del-mundo-nid16122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-17T11:33:41.000Z",
    "tags": []
   }
  ]
