@@ -1,6 +1,114 @@
 {
- "actualizado": "2026-12-19T01:13:32.987Z",
+ "actualizado": "2026-12-19T06:55:51.492Z",
  "items": [
+  {
+   "t": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
+   "link": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-19T06:00:01.000Z",
+   "tags": []
+  },
+  {
+   "t": "El año electoral amenaza con recalentar la demanda de dólares: qué hacen los argentinos con los billetes que compran",
+   "link": "https://www.infobae.com/economia/2026/12/19/el-ano-electoral-amenaza-con-recalentar-la-demanda-de-dolares-que-hacen-los-argentinos-con-los-billetes-que-compran/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-19T04:42:16.000Z",
+   "tags": []
+  },
+  {
+   "t": "Estoico, quirúrgico, adaptado y resignado: radiografía del hiperconsumo argentino y cómo la caída de ventas puede impactar en las urnas",
+   "link": "https://www.infobae.com/economia/2026/12/19/estoico-quirurgico-adaptado-y-resignado-radiografia-del-hiperconsumo-argentino-y-como-la-caida-de-ventas-puede-impactar-en-las-urnas/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-19T04:41:54.000Z",
+   "tags": []
+  },
+  {
+   "t": "A 25 años de la crisis del 2001: los hechos económicos clave que terminaron en el estallido político y social",
+   "link": "https://www.infobae.com/economia/2026/12/19/a-25-anos-de-la-crisis-del-2001-los-hechos-economicos-clave-que-terminaron-en-el-estallido-politico-y-social/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-19T04:41:24.000Z",
+   "tags": []
+  },
+  {
+   "t": "Semana financiera: el riesgo país cayó 140 puntos y las acciones argentinas escalaron hasta 15% tras el respaldo de EEUU",
+   "link": "https://www.infobae.com/economia/2026/12/19/semana-financiera-el-riesgo-pais-cayo-140-puntos-y-las-acciones-argentinas-escalaron-hasta-15-tras-el-respaldo-de-eeuu/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-19T04:41:04.000Z",
+   "tags": [
+    "BONOS"
+   ]
+  },
+  {
+   "t": "El riesgo país argentino, bajo la lupa: versión “pura”, manejo de pasivos y el contundente informe de reconocido economista",
+   "link": "https://www.infobae.com/economia/2026/12/19/el-riesgo-pais-argentino-bajo-la-lupa-version-pura-manejo-de-pasivos-y-el-contundente-informe-de-reconocido-economista/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-19T04:40:41.000Z",
+   "tags": [
+    "BONOS"
+   ]
+  },
+  {
+   "t": "¿Turbulencia cambiaria en 2027?",
+   "link": "https://www.infobae.com/opinion/2026/12/19/turbulencia-cambiaria-en-2027/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-19T04:39:59.000Z",
+   "tags": []
+  },
+  {
+   "t": "Mal que les pese a los políticos, Liechtenstein es el camino",
+   "link": "https://www.infobae.com/opinion/2026/12/19/mal-que-les-pese-a-los-politicos-liechtenstein-es-el-camino/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-19T04:39:34.000Z",
+   "tags": []
+  },
+  {
+   "t": "El “Súper” RIGI podría impulsar la inversión en centros de datos en Argentina",
+   "link": "https://www.infobae.com/opinion/2026/12/19/el-super-rigi-podria-impulsar-la-inversion-en-centros-de-datos-en-argentina/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-19T04:39:03.000Z",
+   "tags": []
+  },
+  {
+   "t": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+   "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-19T04:28:46.000Z",
+   "tags": []
+  },
+  {
+   "t": "Lucía González: “Los algoritmos te destrozan si dependés exclusivamente de ellos para conseguir audiencia”",
+   "link": "https://www.lanacion.com.ar/economia/negocios/lucia-gonzalez-los-algoritmos-te-destrozan-si-dependes-exclusivamente-de-ellos-para-conseguir-nid19122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-19T03:01:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Cuál es el colchón de pesos que le queda a Luis Caputo para afrontar diciembre sin incumplir la meta fiscal",
+   "link": "https://www.ambito.com/economia/cual-es-el-colchon-pesos-que-le-queda-luis-caputo-afrontar-diciembre-incumplir-la-meta-fiscal-n6357532",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-19T03:00:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Fallo histórico: la Justicia ordenó limpiar una estancia afectada por un basural a cielo abierto que recibe 150 toneladas de residuos por día",
+   "link": "https://www.lanacion.com.ar/economia/campo/fallo-historico-la-justicia-ordeno-limpiar-una-estancia-afectada-por-un-basural-a-cielo-abierto-que-nid18122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-19T02:28:41.000Z",
+   "tags": []
+  },
   {
    "t": "Alerta Cedears: el dividendo de Nike ya vale más que sus ganancias proyectadas, ¿de dónde saldrá el dinero?",
    "link": "https://www.ambito.com/finanzas/alerta-cedears-el-dividendo-nike-ya-vale-mas-que-sus-ganancias-proyectadas-de-donde-saldra-el-dinero-n6357504",
@@ -55,14 +163,6 @@
    "tags": []
   },
   {
-   "t": "Fallo histórico: la Justicia ordenó limpiar una estancia afectada por un basural a cielo abierto que recibe 150 toneladas de residuos por día",
-   "link": "https://www.lanacion.com.ar/economia/campo/fallo-historico-la-justicia-ordeno-limpiar-una-estancia-afectada-por-un-basural-a-cielo-abierto-que-nid18122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-18T23:47:18.000Z",
-   "tags": []
-  },
-  {
    "t": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
    "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
    "src": "MarketWatch",
@@ -76,14 +176,6 @@
    "src": "La Nación",
    "region": "AR",
    "fecha": "2026-12-18T23:39:13.000Z",
-   "tags": []
-  },
-  {
-   "t": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-   "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-18T23:35:23.000Z",
    "tags": []
   },
   {
@@ -1176,96 +1268,6 @@
    "tags": [
     "GGAL"
    ]
-  },
-  {
-   "t": "Private equity has eyed 401(k)s for years. A new Labor Department rule may help ease access",
-   "link": "https://www.cnbc.com/2026/12/18/private-equity-401k-labor-department-alts-rule.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-18T13:15:02.000Z",
-   "tags": []
-  },
-  {
-   "t": "En su histórico edificio: la Bolsa de Comercio de Rosario abre un centro de innovación para conectar empresas tecnológicas e inversores",
-   "link": "https://www.lanacion.com.ar/economia/campo/en-su-historico-edificio-la-bolsa-de-comercio-de-rosario-abre-un-centro-de-innovacion-para-conectar-nid18122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-18T13:12:17.000Z",
-   "tags": []
-  },
-  {
-   "t": "Mastercard y Banco Provincia firman un acuerdo para impulsar la evolución de los pagos digitales",
-   "link": "https://www.iprofesional.com/finanzas/472628-banco-provincia-mastercard-lanzan-herramientas-amplian-opciones-negocios",
-   "src": "iProfesional",
-   "region": "AR",
-   "fecha": "2026-12-18T13:12:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Cuándo se paga el aguinaldo para empleadas domésticas en diciembre 2026",
-   "link": "https://www.lanacion.com.ar/economia/cuando-se-paga-el-aguinaldo-para-empleadas-domesticas-en-diciembre-2026-nid15122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-18T13:09:03.000Z",
-   "tags": []
-  },
-  {
-   "t": "“Menos Brutos”: un empresario pyme convocó a juntar 100.000 firmas y a un cacerolazo contra los 4 peores impuestos",
-   "link": "https://www.infobae.com/economia/2026/12/18/menos-brutos-un-empresario-pyme-convoco-a-juntar-mas-de-100000-firmas-y-a-un-cacerolazo-contra-los-4-peores-impuestos/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-18T13:01:34.000Z",
-   "tags": []
-  },
-  {
-   "t": "Por qué van a ser más caros los nuevos autos híbridos y eléctricos que entrarán al país en 2027 por el cupo del Gobierno",
-   "link": "https://www.infobae.com/economia/2026/12/18/por-que-van-a-ser-mas-caros-los-nuevos-autos-hibridos-y-electricos-que-entraran-al-pais-en-2027-por-el-cupo-del-gobierno/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-18T12:50:32.000Z",
-   "tags": []
-  },
-  {
-   "t": "Los bonos argentinos subieron por tercer día seguido y el riesgo país cayó a su nivel más bajo en seis semanas",
-   "link": "https://www.infobae.com/economia/2026/12/17/los-bonos-argentinos-suben-por-tercer-dia-seguido-y-el-riesgo-pais-cae-a-su-nivel-mas-bajo-en-un-mes/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-18T12:48:38.000Z",
-   "tags": [
-    "BONOS"
-   ]
-  },
-  {
-   "t": "Tours de compras a Chile: ¿todavía conviene viajar para traer televisores, notebooks o celulares?",
-   "link": "https://www.infobae.com/economia/2026/12/18/tours-de-compras-a-chile-todavia-conviene-viajar-para-traer-televisores-notebooks-o-celulares/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-18T12:39:36.000Z",
-   "tags": []
-  },
-  {
-   "t": "La actividad metalúrgica sigue en caída: acumuló una baja del 4,7% en lo que va del año",
-   "link": "https://www.infobae.com/economia/2026/12/18/la-actividad-metalurgica-sigue-en-caida-acumulo-una-baja-del-47-en-lo-que-va-del-ano/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-18T12:25:18.000Z",
-   "tags": []
-  },
-  {
-   "t": "Aguinaldo para empleadas domésticas: cómo se calcula el SAC en diciembre 2026",
-   "link": "https://www.lanacion.com.ar/economia/aguinaldo-para-empleadas-domesticas-como-se-calcula-el-sac-en-diciembre-2026-nid16122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-18T11:58:55.000Z",
-   "tags": []
-  },
-  {
-   "t": "Fecha de cobro de Anses: el calendario de pagos para este viernes 18 de diciembre",
-   "link": "https://www.lanacion.com.ar/economia/fecha-de-cobro-de-anses-el-calendario-de-pagos-para-este-viernes-18-de-diciembre-nid18122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-18T11:58:54.000Z",
-   "tags": []
   }
  ]
 }
