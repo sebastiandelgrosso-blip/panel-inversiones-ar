@@ -1,6 +1,76 @@
 {
- "actualizado": "2026-12-20T20:00:06.083Z",
+ "actualizado": "2026-12-20T23:27:03.398Z",
  "items": [
+  {
+   "t": "SpaceX aborts Starship test flight due to fuel leak",
+   "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-20T22:39:30.000Z",
+   "tags": []
+  },
+  {
+   "t": "El boom de la minería: las exportaciones podrían alcanzar un nuevo récord este año y quintuplicarse en la próxima década",
+   "link": "https://www.infobae.com/economia/2026/12/20/el-boom-de-la-mineria-las-exportaciones-podrian-alcanzar-un-nuevo-record-este-ano-y-quintuplicarse-en-la-proxima-decada/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-20T22:14:42.000Z",
+   "tags": []
+  },
+  {
+   "t": "Los bancos internacionales preparan créditos multimillonarios para Vaca Muerta pese al salto del riesgo país",
+   "link": "https://www.lanacion.com.ar/economia/los-bancos-internacionales-preparan-creditos-multimillonarios-para-vaca-muerta-pese-al-salto-del-nid20122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-20T21:50:37.000Z",
+   "tags": [
+    "BONOS"
+   ]
+  },
+  {
+   "t": "Más allá de Vaca Muerta: el futuro del petróleo y el gas convencionales y el temor por su impacto sobre la actividad y el empleo",
+   "link": "https://www.infobae.com/economia/2026/12/20/mas-alla-de-vaca-muerta-el-futuro-del-petroleo-y-el-gas-no-convencionales-y-el-temor-por-su-impacto-sobre-la-actividad-y-el-empleo/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-20T21:38:38.000Z",
+   "tags": []
+  },
+  {
+   "t": "Wall Street le cedió el paso a los toros, de la mano de la recuperación de las tecnológicas",
+   "link": "https://www.ambito.com/economia/wall-street-le-cedio-el-paso-los-toros-la-mano-la-recuperacion-las-tecnologicas-n6357936",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-20T21:33:27.000Z",
+   "tags": [
+    "SPY"
+   ]
+  },
+  {
+   "t": "Caputo recibe a la UIA en medio de la preocupación de los industriales por la actividad, el empleo y el Mercosur",
+   "link": "https://www.lanacion.com.ar/economia/caputo-recibe-a-la-uia-en-medio-de-la-preocupacion-de-los-industriales-por-la-actividad-el-empleo-y-nid20122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-20T20:37:52.000Z",
+   "tags": []
+  },
+  {
+   "t": "Ingresos Brutos, el impuesto que enfrenta a Caputo con los gobernadores, suma el reclamo de los mayoristas por el precio de los alimentos",
+   "link": "https://www.lanacion.com.ar/economia/ingresos-brutos-el-impuesto-que-enfrenta-a-caputo-con-los-gobernadores-suma-el-reclamo-de-los-nid20122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-20T20:13:16.000Z",
+   "tags": []
+  },
+  {
+   "t": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+   "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-20T20:06:14.000Z",
+   "tags": [
+    "NVDA"
+   ]
+  },
   {
    "t": "Calendario Anses: comienza el pago de las prestaciones sociales que se cobran en la semana del 21 al 25 de diciembre",
    "link": "https://www.lanacion.com.ar/economia/calendario-anses-comienza-el-pago-de-las-prestaciones-sociales-que-se-cobran-en-la-semana-del-21-al-nid20122026/",
@@ -16,16 +86,6 @@
    "region": "US",
    "fecha": "2026-12-20T19:30:58.000Z",
    "tags": []
-  },
-  {
-   "t": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-   "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-20T19:06:43.000Z",
-   "tags": [
-    "NVDA"
-   ]
   },
   {
    "t": "La provincia de Buenos Aires redujo ingresos brutos para cinco sectores industriales: a quiénes aplica",
@@ -430,14 +490,6 @@
    "tags": []
   },
   {
-   "t": "Dólar blue hoy: a cuánto opera este domingo 20 de diciembre",
-   "link": "https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-opera-este-domingo-20-diciembre-n6357796",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-20T03:01:00.000Z",
-   "tags": []
-  },
-  {
    "t": "Dólar hoy: a cuánto cotiza este domingo 20 de diciembre",
    "link": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-domingo-20-diciembre-n6357795",
    "src": "Ámbito",
@@ -446,9 +498,9 @@
    "tags": []
   },
   {
-   "t": "Por qué 2027 será un año de turbulencia y malas noticias para la IA",
-   "link": "https://www.lanacion.com.ar/economia/por-que-2027-sera-un-ano-de-turbulencia-y-malas-noticias-para-la-ia-nid20122026/",
-   "src": "La Nación",
+   "t": "Dólar blue hoy: a cuánto opera este domingo 20 de diciembre",
+   "link": "https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-opera-este-domingo-20-diciembre-n6357796",
+   "src": "Ámbito",
    "region": "AR",
    "fecha": "2026-12-20T03:01:00.000Z",
    "tags": []
@@ -456,6 +508,14 @@
   {
    "t": "Finanzas: el Gobierno hilvanó tres buenas noticias para el mercado",
    "link": "https://www.lanacion.com.ar/economia/finanzas-el-gobierno-hilvano-tres-buenas-noticias-para-el-mercado-nid20122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-20T03:01:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Por qué 2027 será un año de turbulencia y malas noticias para la IA",
+   "link": "https://www.lanacion.com.ar/economia/por-que-2027-sera-un-ano-de-turbulencia-y-malas-noticias-para-la-ia-nid20122026/",
    "src": "La Nación",
    "region": "AR",
    "fecha": "2026-12-20T03:01:00.000Z",
@@ -1139,14 +1199,6 @@
    "tags": []
   },
   {
-   "t": "Carne a EE.UU.: el Gobierno no prevé novedades por la millonaria cuota ampliada, que está por vencer, hasta que el Congreso apruebe el acuerdo comercial",
-   "link": "https://www.lanacion.com.ar/economia/campo/carne-a-eeuu-el-gobierno-no-preve-novedades-por-la-millonaria-cuota-ampliada-que-esta-por-vencer-nid18122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-18T22:39:34.000Z",
-   "tags": []
-  },
-  {
    "t": "El riesgo país cayó 14,4% en la semana a casi 800 puntos y el Merval tocó su mayor nivel en un mes y medio",
    "link": "https://www.ambito.com/finanzas/el-riesgo-pais-rebota-cerca-los-820-puntos-y-los-bonos-dolares-operan-mixtos-n6357391",
    "src": "Ámbito",
@@ -1194,54 +1246,6 @@
    "tags": [
     "BONOS"
    ]
-  },
-  {
-   "t": "El BCRA ya compró más de u$s17.000 M en el año y reservas marcaron nuevo récord desde 2019",
-   "link": "https://www.iprofesional.com/finanzas/472697-el-bcra-ya-compro-mas-de-us17000-m-en-el-ano-y-reserva-marcaron-nuevo-record-desde-2019",
-   "src": "iProfesional",
-   "region": "AR",
-   "fecha": "2026-12-18T21:44:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Por debajo de 2023: el ingreso disponible cayó en octubre, pero da señales de recuperación",
-   "link": "https://www.lanacion.com.ar/economia/por-debajo-de-2023-el-ingreso-disponible-cayo-en-octubre-pero-da-senales-de-recuperacion-nid18122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-18T21:41:02.000Z",
-   "tags": []
-  },
-  {
-   "t": "“Faltan varios pasos”: recién entre el segundo y tercer trimestre de 2027 se podría exportar carne a Japón y vislumbran un negocio de US$90 millones",
-   "link": "https://www.lanacion.com.ar/economia/campo/faltan-varios-pasos-recien-entre-el-segundo-y-tercer-trimestre-de-2027-se-podria-exportar-carne-a-nid18122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-18T21:38:48.000Z",
-   "tags": []
-  },
-  {
-   "t": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
-   "link": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-18T21:38:05.000Z",
-   "tags": []
-  },
-  {
-   "t": "La mora bancaria volvió a bajar en octubre, pero entre las empresas alcanzó su mayor nivel desde mayo de 2022",
-   "link": "https://www.lanacion.com.ar/economia/la-mora-bancaria-volvio-a-bajar-en-octubre-pero-entre-las-empresas-alcanzo-su-mayor-nivel-desde-mayo-nid18122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-18T21:32:10.000Z",
-   "tags": []
-  },
-  {
-   "t": "Nuevas boyas, identificación automática y conectividad satelital: el plan tecnológico de Vía Navegable Argentina",
-   "link": "https://www.infobae.com/economia/2026/12/18/nuevas-boyas-sistemas-de-identificacion-automatico-y-conectividad-satelital-el-plan-tecnologico-de-la-via-navegable-troncal/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-18T21:31:47.000Z",
-   "tags": []
   }
  ]
 }
