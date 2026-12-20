@@ -1,6 +1,30 @@
 {
- "actualizado": "2026-12-20T04:49:43.348Z",
+ "actualizado": "2026-12-20T10:45:23.207Z",
  "items": [
+  {
+   "t": "Dólar hoy y dólar blue hoy: a cuánto cotiza este domingo 20 de diciembre",
+   "link": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-hoy-a-cuanto-cotiza-este-domingo-20-de-diciembre-nid20122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-20T10:10:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Tras un exitoso plan: una provincia cubrirá casi un millón de hectáreas de cultivos con un superseguro",
+   "link": "https://www.lanacion.com.ar/economia/campo/tras-un-exitoso-plan-una-provincia-cubrira-casi-un-millon-de-hectareas-de-cultivos-con-un-nid20122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-20T10:00:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "A metros del Lago Buenos Aires: prueban el futuro del maíz en cuatro localidades estratégicas en el sur",
+   "link": "https://www.lanacion.com.ar/economia/campo/a-metros-del-lago-buenos-aires-prueban-el-futuro-del-maiz-en-cuatro-localidades-estrategicas-en-el-nid20122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-20T06:30:00.000Z",
+   "tags": []
+  },
   {
    "t": "El cheque de Bessent y el fin de las PASO le dan un gran impulso al Gobierno para enfrentar al año electoral",
    "link": "https://www.infobae.com/economia/2026/12/20/el-cheque-de-bessent-y-el-fin-de-las-paso-le-dan-un-gran-impulso-al-gobierno-para-enfrentar-al-ano-electoral/",
@@ -74,14 +98,6 @@
    "tags": []
   },
   {
-   "t": "Por qué 2027 será un año de turbulencia y malas noticias para la IA",
-   "link": "https://www.lanacion.com.ar/economia/por-que-2027-sera-un-ano-de-turbulencia-y-malas-noticias-para-la-ia-nid20122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-20T03:01:00.000Z",
-   "tags": []
-  },
-  {
    "t": "Finanzas: el Gobierno hilvanó tres buenas noticias para el mercado",
    "link": "https://www.lanacion.com.ar/economia/finanzas-el-gobierno-hilvano-tres-buenas-noticias-para-el-mercado-nid20122026/",
    "src": "La Nación",
@@ -90,8 +106,8 @@
    "tags": []
   },
   {
-   "t": "El fatal desfiladero económico que condujo al estallido de 2001",
-   "link": "https://www.lanacion.com.ar/economia/el-fatal-desfiladero-economico-que-condujo-al-estallido-de-2001-nid20122026/",
+   "t": "Por qué 2027 será un año de turbulencia y malas noticias para la IA",
+   "link": "https://www.lanacion.com.ar/economia/por-que-2027-sera-un-ano-de-turbulencia-y-malas-noticias-para-la-ia-nid20122026/",
    "src": "La Nación",
    "region": "AR",
    "fecha": "2026-12-20T03:01:00.000Z",
@@ -108,6 +124,14 @@
   {
    "t": "Lucas Llach: “Más importante que la carta orgánica es saber cuál es nuestro régimen de política monetaria”",
    "link": "https://www.lanacion.com.ar/economia/lucas-llach-mas-importante-que-la-carta-organica-es-saber-cual-es-nuestro-regimen-de-politica-nid20122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-20T03:01:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "El fatal desfiladero económico que condujo al estallido de 2001",
+   "link": "https://www.lanacion.com.ar/economia/el-fatal-desfiladero-economico-que-condujo-al-estallido-de-2001-nid20122026/",
    "src": "La Nación",
    "region": "AR",
    "fecha": "2026-12-20T03:01:00.000Z",
@@ -948,6 +972,16 @@
    ]
   },
   {
+   "t": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+   "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-18T21:27:34.000Z",
+   "tags": [
+    "MU"
+   ]
+  },
+  {
    "t": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
    "link": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
    "src": "CNBC",
@@ -1207,40 +1241,6 @@
    "src": "Ámbito",
    "region": "AR",
    "fecha": "2026-12-18T20:00:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
-   "link": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-18T19:58:58.000Z",
-   "tags": [
-    "MSFT"
-   ]
-  },
-  {
-   "t": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-   "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-18T19:54:20.000Z",
-   "tags": []
-  },
-  {
-   "t": "La desocupación aumentó al 8,3% en el tercer trimestre, afectó a 1,84 millones y alcanzó el nivel más alto desde 2021",
-   "link": "https://www.infobae.com/economia/2026/12/18/aumento-la-desocupacion-al-83-en-el-tercer-trimestre-de-2026-y-afecto-a-184-millones-de-personas/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-18T19:53:42.000Z",
-   "tags": []
-  },
-  {
-   "t": "Cierre de semana en positivo en el Mercado Agroganadero de Cañuelas",
-   "link": "https://www.lanacion.com.ar/economia/campo/cierre-de-semana-en-positivo-en-el-mercado-agroganadero-de-canuelas-nid18122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-18T19:42:48.000Z",
    "tags": []
   }
  ]
