@@ -1,6 +1,88 @@
 {
- "actualizado": "2026-12-20T23:27:03.398Z",
+ "actualizado": "2026-12-21T02:37:50.886Z",
  "items": [
+  {
+   "t": "Caputo confirmó que China desembolsó US$1800 millones del swap y que va a recomprar deuda",
+   "link": "https://www.lanacion.com.ar/economia/caputo-confirmo-que-china-le-giro-us1800-millones-del-swap-y-anuncio-que-va-a-recomprar-deuda-nid20122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-21T02:33:12.000Z",
+   "tags": []
+  },
+  {
+   "t": "Luis Caputo aseguró que hay \"muchísimos más seguros\" para las elecciones de 2027",
+   "link": "https://www.ambito.com/economia/luis-caputo-aseguro-que-hay-muchisimos-mas-seguros-las-elecciones-2027-n6357994",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-21T02:24:37.000Z",
+   "tags": []
+  },
+  {
+   "t": "Nvidia customer Megaspeed could face further action in Singapore",
+   "link": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-21T02:02:34.000Z",
+   "tags": [
+    "NVDA"
+   ]
+  },
+  {
+   "t": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+   "link": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-21T01:35:58.000Z",
+   "tags": []
+  },
+  {
+   "t": "Caputo advirtió que \"el Banco Central se va a defender si lo atacan\" y detalló el blindaje financiero para 2027",
+   "link": "https://www.infobae.com/economia/2026/12/21/caputo-advirtio-que-el-banco-central-se-va-a-defender-si-lo-atacan-y-detallo-el-blindaje-financiero-para-2027/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-21T00:39:20.000Z",
+   "tags": []
+  },
+  {
+   "t": "Tras un exitoso plan: una provincia cubrirá casi un millón de hectáreas de cultivos con un superseguro",
+   "link": "https://www.lanacion.com.ar/economia/campo/tras-un-exitoso-plan-una-provincia-cubrira-casi-un-millon-de-hectareas-de-cultivos-con-un-nid20122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-21T00:19:15.000Z",
+   "tags": []
+  },
+  {
+   "t": "A metros del Lago Buenos Aires: prueban el futuro del maíz en cuatro localidades estratégicas en el sur",
+   "link": "https://www.lanacion.com.ar/economia/campo/a-metros-del-lago-buenos-aires-prueban-el-futuro-del-maiz-en-cuatro-localidades-estrategicas-en-el-nid20122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-21T00:16:11.000Z",
+   "tags": []
+  },
+  {
+   "t": "Millones de dólares en riesgo: una iniciativa en Europa sobre biocombustibles dejaría a la Argentina afuera de ese mercado",
+   "link": "https://www.lanacion.com.ar/economia/campo/millones-de-dolares-en-riesgo-una-iniciativa-en-europa-sobre-biocombustibles-dejaria-a-la-argentina-nid20122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-21T00:10:49.000Z",
+   "tags": []
+  },
+  {
+   "t": "Ignore death crosses and other nonsense — signs of market resilience are everywhere",
+   "link": "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-20T23:45:53.000Z",
+   "tags": []
+  },
+  {
+   "t": "Según un Nobel de economía y un execonomista jefe del FMI, la IA aún no se ve en la productividad y puede provocar una recesión global",
+   "link": "https://www.infobae.com/economia/2026/12/20/segun-un-nobel-de-economia-y-un-execonomista-jefe-del-fmi-la-ia-aun-no-se-ve-en-la-productividad-y-puede-provocar-una-recesion-global/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-20T23:27:49.000Z",
+   "tags": []
+  },
   {
    "t": "SpaceX aborts Starship test flight due to fuel leak",
    "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
@@ -157,14 +239,6 @@
    "src": "Ámbito",
    "region": "AR",
    "fecha": "2026-12-20T17:00:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Millones de dólares en riesgo: una iniciativa en Europa sobre biocombustibles dejaría a la Argentina afuera de ese mercado",
-   "link": "https://www.lanacion.com.ar/economia/campo/millones-de-dolares-en-riesgo-una-iniciativa-en-europa-sobre-biocombustibles-dejaria-a-la-argentina-nid20122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-20T16:52:41.000Z",
    "tags": []
   },
   {
@@ -426,22 +500,6 @@
    "tags": []
   },
   {
-   "t": "Tras un exitoso plan: una provincia cubrirá casi un millón de hectáreas de cultivos con un superseguro",
-   "link": "https://www.lanacion.com.ar/economia/campo/tras-un-exitoso-plan-una-provincia-cubrira-casi-un-millon-de-hectareas-de-cultivos-con-un-nid20122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-20T10:00:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "A metros del Lago Buenos Aires: prueban el futuro del maíz en cuatro localidades estratégicas en el sur",
-   "link": "https://www.lanacion.com.ar/economia/campo/a-metros-del-lago-buenos-aires-prueban-el-futuro-del-maiz-en-cuatro-localidades-estrategicas-en-el-nid20122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-20T06:30:00.000Z",
-   "tags": []
-  },
-  {
    "t": "Clima de Negocios: Marcelo Mindlin, el zar de un imperio energético que participa en mega proyectos por más de USD 40.000 millones",
    "link": "https://www.infobae.com/economia/2026/12/20/clima-de-negocios-marcelo-mindlin-el-zar-de-un-imperio-energetico-que-participa-en-mega-proyectos-por-mas-de-usd-40000-millones/",
    "src": "Infobae",
@@ -506,16 +564,16 @@
    "tags": []
   },
   {
-   "t": "Finanzas: el Gobierno hilvanó tres buenas noticias para el mercado",
-   "link": "https://www.lanacion.com.ar/economia/finanzas-el-gobierno-hilvano-tres-buenas-noticias-para-el-mercado-nid20122026/",
+   "t": "Por qué 2027 será un año de turbulencia y malas noticias para la IA",
+   "link": "https://www.lanacion.com.ar/economia/por-que-2027-sera-un-ano-de-turbulencia-y-malas-noticias-para-la-ia-nid20122026/",
    "src": "La Nación",
    "region": "AR",
    "fecha": "2026-12-20T03:01:00.000Z",
    "tags": []
   },
   {
-   "t": "Por qué 2027 será un año de turbulencia y malas noticias para la IA",
-   "link": "https://www.lanacion.com.ar/economia/por-que-2027-sera-un-ano-de-turbulencia-y-malas-noticias-para-la-ia-nid20122026/",
+   "t": "Finanzas: el Gobierno hilvanó tres buenas noticias para el mercado",
+   "link": "https://www.lanacion.com.ar/economia/finanzas-el-gobierno-hilvano-tres-buenas-noticias-para-el-mercado-nid20122026/",
    "src": "La Nación",
    "region": "AR",
    "fecha": "2026-12-20T03:01:00.000Z",
@@ -792,14 +850,6 @@
    "tags": []
   },
   {
-   "t": "You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it",
-   "link": "https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-19T15:30:01.000Z",
-   "tags": []
-  },
-  {
    "t": "Navidad 2026: todas las promociones y descuentos de bancos y billeteras virtuales",
    "link": "https://www.lanacion.com.ar/economia/navidad-2026-todas-las-promociones-y-descuentos-de-bancos-y-billeteras-virtuales-nid19122026/",
    "src": "La Nación",
@@ -858,14 +908,6 @@
   {
    "t": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
    "link": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-19T13:00:01.000Z",
-   "tags": []
-  },
-  {
-   "t": "The mail carrier earning $44K a year who wants to be a TikTok star: 'If I have a shot at creating a fulfilling life, then I want to give it my all'",
-   "link": "https://www.cnbc.com/make-it/2026/12/19/the-mail-carrier-earning-44k-a-year-who-wants-to-be-a-tiktok-star.html",
    "src": "CNBC",
    "region": "US",
    "fecha": "2026-12-19T13:00:01.000Z",
@@ -1141,22 +1183,6 @@
    ]
   },
   {
-   "t": "Tiene 100 millones de consumidores: Vietnam habilitó más frigoríficos argentinos para la exportación de carne vacuna y aviar",
-   "link": "https://www.lanacion.com.ar/economia/campo/tiene-100-millones-de-consumidores-vietnam-habilito-mas-frigorificos-argentinos-para-la-exportacion-nid18122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-18T23:39:13.000Z",
-   "tags": []
-  },
-  {
-   "t": "Revés para el Gobierno: la Justicia anuló una resolución que eliminaba el financiamiento de una entidad del vino",
-   "link": "https://www.lanacion.com.ar/economia/campo/reves-para-el-gobierno-la-justicia-anulo-una-resolucion-que-eliminaba-el-financiamiento-de-una-nid18122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-18T23:33:05.000Z",
-   "tags": []
-  },
-  {
    "t": "“No tengo miedo ni voy a bajar los brazos”: el mensaje del CEO de YPF tras el intento de atentado en su contra",
    "link": "https://www.infobae.com/economia/2026/12/18/no-tengo-miedo-ni-voy-a-bajar-los-brazos-el-mensaje-del-ceo-de-ypf-tras-el-intento-de-atentado-contra-el/",
    "src": "Infobae",
@@ -1191,14 +1217,6 @@
    "tags": []
   },
   {
-   "t": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-   "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-18T22:43:03.000Z",
-   "tags": []
-  },
-  {
    "t": "El riesgo país cayó 14,4% en la semana a casi 800 puntos y el Merval tocó su mayor nivel en un mes y medio",
    "link": "https://www.ambito.com/finanzas/el-riesgo-pais-rebota-cerca-los-820-puntos-y-los-bonos-dolares-operan-mixtos-n6357391",
    "src": "Ámbito",
@@ -1222,27 +1240,6 @@
    "src": "iProfesional",
    "region": "AR",
    "fecha": "2026-12-18T22:05:00.000Z",
-   "tags": [
-    "BONOS"
-   ]
-  },
-  {
-   "t": "El riesgo país cayó por cuarto día consecutivo y las acciones argentinas repuntaron con el impulso de Wall Street",
-   "link": "https://www.infobae.com/economia/2026/12/18/el-riesgo-pais-cayo-por-cuarto-dia-consecutivo-y-las-acciones-argentinas-repuntaron-con-el-impulso-de-wall-street/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-18T21:45:05.000Z",
-   "tags": [
-    "SPY",
-    "BONOS"
-   ]
-  },
-  {
-   "t": "El riesgo país cayó hasta los 800 puntos, tras racha de buenas noticias para el Gobierno",
-   "link": "https://www.iprofesional.com/finanzas/472652-el-riesgo-pais-cayo-hasta-los-800-puntos-tras-racha-de-buenas-noticias-para-el-gobierno",
-   "src": "iProfesional",
-   "region": "AR",
-   "fecha": "2026-12-18T21:45:00.000Z",
    "tags": [
     "BONOS"
    ]
