@@ -1,12 +1,106 @@
 {
- "actualizado": "2026-12-22T02:05:02.745Z",
+ "actualizado": "2026-12-22T08:48:48.944Z",
  "items": [
   {
-   "t": "Is it fair to ask a family member for a loan right before Christmas?",
-   "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-   "src": "MarketWatch",
+   "t": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+   "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+   "src": "CNBC",
    "region": "US",
-   "fecha": "2026-12-22T01:35:00.000Z",
+   "fecha": "2026-12-22T08:42:47.000Z",
+   "tags": [
+    "BONOS"
+   ]
+  },
+  {
+   "t": "ASML shares fall 3% after House passes bill tightening AI export controls",
+   "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-22T08:39:46.000Z",
+   "tags": []
+  },
+  {
+   "t": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
+   "link": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-22T08:03:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "El Gobierno activó su plan B para garantizar el pago de la deuda en 2027 y bajar el riesgo país",
+   "link": "https://www.infobae.com/economia/2026/12/22/el-gobierno-activo-su-plan-b-para-garantizar-el-pago-de-la-deuda-en-2027-y-bajar-el-riesgo-pais/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-22T06:11:21.000Z",
+   "tags": [
+    "BONOS"
+   ]
+  },
+  {
+   "t": "Actividad económica: el indicador favorito del Gobierno registró siete meses consecutivos de caídas",
+   "link": "https://www.infobae.com/economia/2026/12/22/actividad-economica-el-indicador-favorito-del-gobierno-registro-siete-meses-consecutivos-de-caidas/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-22T06:11:13.000Z",
+   "tags": []
+  },
+  {
+   "t": "El uso del swap con China ayudó a bajar el riesgo país: qué hace falta para que siga cayendo",
+   "link": "https://www.infobae.com/economia/2026/12/22/el-uso-del-swap-con-china-ayudo-a-bajar-el-riesgo-pais-que-hace-falta-para-que-siga-cayendo/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-22T06:11:04.000Z",
+   "tags": [
+    "BONOS"
+   ]
+  },
+  {
+   "t": "Inocencia Fiscal: le plantearon a Caputo trabas para comprar autos con los dólares del colchón",
+   "link": "https://www.infobae.com/economia/2026/12/22/inocencia-fiscal-le-plantearon-a-caputo-trabas-para-comprar-autos-con-los-dolares-del-colchon/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-22T06:10:58.000Z",
+   "tags": []
+  },
+  {
+   "t": "Qué va a pasar con los precios de los autos 0 km el año que viene",
+   "link": "https://www.infobae.com/economia/2026/12/22/que-va-a-pasar-con-los-precios-de-los-autos-0-km-el-ano-que-viene/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-22T06:10:48.000Z",
+   "tags": []
+  },
+  {
+   "t": "La nueva ley de biocombustibles abre una oportunidad para el campo: cuánto crecería la demanda de biodiesel y bioetanol",
+   "link": "https://www.infobae.com/economia/2026/12/22/la-nueva-ley-de-biocombustibles-abre-una-oportunidad-para-el-campo-cuanto-creceria-la-demanda-de-biodiesel-y-bioetanol/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-22T06:10:41.000Z",
+   "tags": []
+  },
+  {
+   "t": "El swap con China libera margen de maniobra para el Banco Central antes de un vencimiento de deuda clave",
+   "link": "https://www.infobae.com/economia/2026/12/22/el-swap-con-china-libera-margen-de-maniobra-para-el-banco-central-antes-de-un-vencimiento-de-deuda-clave/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-22T06:10:35.000Z",
+   "tags": []
+  },
+  {
+   "t": "Para crecer no alcanza con tener superávit fiscal",
+   "link": "https://www.infobae.com/opinion/2026/12/22/para-crecer-no-alcanza-con-tener-superavit-fiscal/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-22T06:10:26.000Z",
+   "tags": []
+  },
+  {
+   "t": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
+   "link": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-22T06:00:01.000Z",
    "tags": []
   },
   {
@@ -14,15 +108,71 @@
    "link": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
    "src": "CNBC",
    "region": "US",
-   "fecha": "2026-12-22T01:14:14.000Z",
+   "fecha": "2026-12-22T05:53:00.000Z",
    "tags": []
   },
   {
-   "t": "Nike ends lifetime deal with Kevin Durant",
+   "t": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+   "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+   "src": "MarketWatch",
+   "region": "US",
+   "fecha": "2026-12-22T05:35:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+   "link": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-22T04:04:18.000Z",
+   "tags": []
+  },
+  {
+   "t": "Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal",
    "link": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
    "src": "CNBC",
    "region": "US",
-   "fecha": "2026-12-22T00:41:06.000Z",
+   "fecha": "2026-12-22T03:10:35.000Z",
+   "tags": []
+  },
+  {
+   "t": "Dólar hoy: a cuánto cotiza este martes 22 de diciembre",
+   "link": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-martes-22-diciembre-n6358419",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-22T03:01:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Dólar blue hoy: a cuánto opera este martes 22 de diciembre",
+   "link": "https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-opera-este-martes-22-diciembre-n6358420",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-22T03:01:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
+   "link": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-22T02:53:49.000Z",
+   "tags": []
+  },
+  {
+   "t": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+   "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-22T02:48:32.000Z",
+   "tags": []
+  },
+  {
+   "t": "Is it fair to ask a family member for a loan right before Christmas?",
+   "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+   "src": "MarketWatch",
+   "region": "US",
+   "fecha": "2026-12-22T01:35:00.000Z",
    "tags": []
   },
   {
@@ -81,22 +231,6 @@
    "src": "Infobae",
    "region": "AR",
    "fecha": "2026-12-21T23:42:07.000Z",
-   "tags": []
-  },
-  {
-   "t": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
-   "link": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-21T23:37:11.000Z",
-   "tags": []
-  },
-  {
-   "t": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-   "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-   "src": "MarketWatch",
-   "region": "US",
-   "fecha": "2026-12-21T23:35:00.000Z",
    "tags": []
   },
   {
@@ -380,14 +514,6 @@
    ]
   },
   {
-   "t": "Capital One to buy Cars.com for about $993 million",
-   "link": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-21T21:05:55.000Z",
-   "tags": []
-  },
-  {
    "t": "Reservas del BCRA superaron los u$s52.000 millones y anotaron un nuevo récord desde 2019",
    "link": "https://www.iprofesional.com/finanzas/472919-reservas-banco-central-marcaron-record-alivio-city-impulso-oficial-diciembre-2026",
    "src": "iProfesional",
@@ -577,14 +703,6 @@
    "src": "Ámbito",
    "region": "AR",
    "fecha": "2026-12-21T19:10:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "How wealthy investors use stock market volatility to save on taxes",
-   "link": "https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-21T19:09:18.000Z",
    "tags": []
   },
   {
@@ -963,14 +1081,6 @@
    "tags": []
   },
   {
-   "t": "Job seekers are tired of hearing your bad advice: It’s ‘oblivious to the realities of the current market’",
-   "link": "https://www.cnbc.com/make-it/2026/12/21/job-search-advice-job-seekers-are-tired-of-hiring.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-21T14:15:01.000Z",
-   "tags": []
-  },
-  {
    "t": "El mercado cripto cae a nivel global, pero crece en América Latina: qué lugar ocupa la Argentina",
    "link": "https://www.lanacion.com.ar/economia/IA/el-mercado-cripto-cae-a-nivel-global-pero-crece-en-america-latina-que-lugar-ocupa-la-argentina-nid21122026/",
    "src": "La Nación",
@@ -1135,129 +1245,19 @@
    "tags": []
   },
   {
+   "t": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+   "link": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-21T12:26:24.000Z",
+   "tags": []
+  },
+  {
    "t": "China mantiene sus tasas de interés de referencia sin cambios por decimonoveno mes consecutivo",
    "link": "https://www.ambito.com/finanzas/china-mantiene-sus-tasas-interes-referencia-cambios-decimonoveno-mes-consecutivo-n6358042",
    "src": "Ámbito",
    "region": "AR",
    "fecha": "2026-12-21T12:17:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "A cuánto llegará la inflación de diciembre y cómo impactará el 0% de los precios mayoristas de noviembre",
-   "link": "https://www.infobae.com/economia/2026/12/21/a-cuanto-llegara-la-inflacion-de-diciembre-y-como-impactara-el-0-de-los-precios-mayoristas-de-noviembre/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-21T12:08:43.000Z",
-   "tags": []
-  },
-  {
-   "t": "Luis Caputo recibe a la UIA: pedido de medidas fiscales, preocupación por el Mercosur y el RIGI como trasfondo",
-   "link": "https://www.ambito.com/economia/luis-caputo-recibe-la-uia-pedido-medidas-fiscales-preocupacion-el-mercosur-y-el-rigi-como-trasfondo-n6358030",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-21T11:54:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "El Gobierno enfrenta esta semana el último vencimiento del año con el FMI: cuánto deberá pagar y cómo lo hará",
-   "link": "https://www.infobae.com/economia/2026/12/21/el-gobierno-enfrenta-esta-semana-el-ultimo-vencimiento-del-ano-con-el-fmi-cuanto-debera-pagar-y-como-lo-hara/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-21T11:52:37.000Z",
-   "tags": []
-  },
-  {
-   "t": "Fecha de cobro de Anses: el calendario de pagos para este lunes 21 de diciembre",
-   "link": "https://www.lanacion.com.ar/economia/fecha-de-cobro-de-anses-el-calendario-de-pagos-para-este-lunes-21-de-diciembre-nid18122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-21T11:47:54.000Z",
-   "tags": []
-  },
-  {
-   "t": "Ocho grandes bancos de Wall Street entraron en mercado bajista",
-   "link": "https://www.iprofesional.com/finanzas/471918-ocho-bancos-lideres-de-ee-uu-sufren-caidas-de-hasta-35",
-   "src": "iProfesional",
-   "region": "AR",
-   "fecha": "2026-12-21T11:38:00.000Z",
-   "tags": [
-    "SPY"
-   ]
-  },
-  {
-   "t": "El Ministerio de Salud usará una cartera de $426.000 millones para cubrir el déficit del Fondo Solidario de Redistribución",
-   "link": "https://www.ambito.com/economia/el-ministerio-salud-usara-una-cartera-426000-millones-cubrir-el-deficit-del-fondo-solidario-redistribucion-n6358002",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-21T11:34:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Un gigante financiero mira los bonos argentinos y evalúa ampliar su apuesta pese al riesgo electoral",
-   "link": "https://www.ambito.com/finanzas/un-gigante-financiero-mira-los-bonos-argentinos-y-evalua-ampliar-su-apuesta-pese-al-riesgo-electoral-n6358024",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-21T11:17:00.000Z",
-   "tags": [
-    "BONOS"
-   ]
-  },
-  {
-   "t": "El Senado de EEUU aprueba una ley de control de exportaciones de chips ante los temores por el caso Nvidia",
-   "link": "https://www.ambito.com/economia/el-senado-eeuu-aprueba-una-ley-control-exportaciones-chips-los-temores-el-caso-nvidia-n6358022",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-21T11:15:00.000Z",
-   "tags": [
-    "NVDA"
-   ]
-  },
-  {
-   "t": "Cómo funcionarán los bancos con el paro de la CGT y en qué horario atenderán al público las sucursales",
-   "link": "https://www.infobae.com/economia/2026/12/21/como-funcionaran-los-bancos-con-el-paro-de-la-cgt-y-en-que-horario-atenderan-al-publico-las-sucursales/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-21T11:02:36.000Z",
-   "tags": []
-  },
-  {
-   "t": "Banco Provincia tiene nueva app con reintegros por ventas y cuotas para comercios y profesionales",
-   "link": "https://www.iprofesional.com/finanzas/472769-banco-provincia-relanza-cuenta-dni-comision-minima-bonifica-200000-cobros",
-   "src": "iProfesional",
-   "region": "AR",
-   "fecha": "2026-12-21T10:50:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "El puerto de Bahía Blanca aumentará 5,53% sus tarifas en dólares desde enero",
-   "link": "https://www.ambito.com/economia/el-puerto-bahia-blanca-aumentara-553-sus-tarifas-dolares-enero-n6358009",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-21T10:45:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Promulgan la ley que reduce el IVA a la fécula y la harina de mandioca",
-   "link": "https://www.ambito.com/economia/promulgan-la-ley-que-reduce-el-iva-la-fecula-y-la-harina-mandioca-n6358007",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-21T10:44:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Higher yields are only half the story. Why bond pros see more upside in 2027",
-   "link": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-21T10:29:41.000Z",
-   "tags": []
-  },
-  {
-   "t": "ANSES: quiénes cobran hoy, lunes 21 de diciembre de 2026",
-   "link": "https://www.infobae.com/economia/2026/12/21/anses-quienes-cobran-hoy-lunes-21-de-diciembre-de-2026/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-21T09:38:19.000Z",
    "tags": []
   }
  ]
