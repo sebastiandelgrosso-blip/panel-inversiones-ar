@@ -1,6 +1,146 @@
 {
- "actualizado": "2026-12-23T02:13:14.729Z",
+ "actualizado": "2026-12-23T09:03:24.054Z",
  "items": [
+  {
+   "t": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
+   "link": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-23T08:46:15.000Z",
+   "tags": [
+    "NVDA"
+   ]
+  },
+  {
+   "t": "America's relationships and global order will be tested in 2027's electoral supercycle",
+   "link": "https://www.cnbc.com/2026/12/23/2027-elections-france-nato-ukraine.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-23T07:17:30.000Z",
+   "tags": []
+  },
+  {
+   "t": "El Gobierno confirmó nuevamente el pago del bono de $70.000 para jubilados y pensionados",
+   "link": "https://www.infobae.com/economia/2026/12/23/el-gobierno-confirmo-nuevamente-el-pago-del-bono-de-70000-para-jubilados-y-pensionados/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-23T07:02:03.000Z",
+   "tags": []
+  },
+  {
+   "t": "Declararon la emergencia agropecuaria en Entre Ríos por las inundaciones",
+   "link": "https://www.infobae.com/economia/2026/12/23/declararon-la-emergencia-agropecuaria-en-entre-rios-por-las-inundaciones/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-23T06:44:56.000Z",
+   "tags": []
+  },
+  {
+   "t": "El Gobierno postergó hasta febrero la aplicación de los aumentos impositivos sobre los combustibles",
+   "link": "https://www.infobae.com/economia/2026/12/23/el-gobierno-postergo-hasta-febrero-la-aplicacion-de-los-aumentos-impositivos-sobre-los-combustibles/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-23T06:14:25.000Z",
+   "tags": []
+  },
+  {
+   "t": "El Gobierno busca curarse en salud: apuesta a la estabilidad cambiaria y una menor dolarización en el año de las elecciones",
+   "link": "https://www.infobae.com/economia/2026/12/23/el-gobierno-busca-curarse-en-salud-apuesta-a-la-estabilidad-cambiaria-y-una-menor-dolarizacion-en-el-ano-de-las-elecciones/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-23T05:51:54.000Z",
+   "tags": []
+  },
+  {
+   "t": "La actividad económica se estancó en octubre: qué proyectan las consultoras para fin de año y 2027",
+   "link": "https://www.infobae.com/economia/2026/12/23/la-actividad-economica-se-estanco-en-octubre-que-proyectan-las-consultoras-para-fin-de-ano-y-2027/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-23T05:50:18.000Z",
+   "tags": []
+  },
+  {
+   "t": "Pesimismo industrial: la falta de demanda local frena la producción para más de la mitad de los empresarios",
+   "link": "https://www.infobae.com/economia/2026/12/23/pesimismo-industrial-la-falta-de-demanda-local-frena-la-produccion-para-mas-de-la-mitad-de-los-empresarios/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-23T05:49:58.000Z",
+   "tags": []
+  },
+  {
+   "t": "La industria automotriz caerá un 12% en 2026 y las fábricas vendieron casi 95.000 unidades menos: ganadores y perdedores",
+   "link": "https://www.infobae.com/economia/2026/12/23/la-industria-automotriz-caera-un-12-en-2026-y-las-fabricas-vendieron-casi-95000-unidades-menos-ganadores-y-perdedores/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-23T05:49:39.000Z",
+   "tags": []
+  },
+  {
+   "t": "El salario pretendido por los argentinos perdió la carrera contra la inflación: cuánto piden ganar según el sector",
+   "link": "https://www.infobae.com/economia/2026/12/23/el-salario-pretendido-por-los-argentinos-perdio-la-carrera-contra-la-inflacion-cuanto-piden-ganar-segun-el-sector/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-23T05:49:17.000Z",
+   "tags": []
+  },
+  {
+   "t": "Riesgo país bajo presión: la Argentina resistió un día adverso para los mercados emergentes",
+   "link": "https://www.infobae.com/economia/2026/12/23/riesgo-pais-bajo-presion-la-argentina-resistio-un-dia-adverso-para-los-mercados-emergentes/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-23T05:48:46.000Z",
+   "tags": [
+    "BONOS"
+   ]
+  },
+  {
+   "t": "Japan’s megabanks are betting billions on India’s credit boom",
+   "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-23T05:07:39.000Z",
+   "tags": []
+  },
+  {
+   "t": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
+   "link": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-23T04:45:19.000Z",
+   "tags": []
+  },
+  {
+   "t": "Trump says 'no immediate plan' for new military action against Iran",
+   "link": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-23T03:11:07.000Z",
+   "tags": []
+  },
+  {
+   "t": "Dólar hoy: a cuánto cotiza este miércoles 23 de diciembre",
+   "link": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-miercoles-23-diciembre-n6358916",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-23T03:01:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Dólar blue hoy: a cuánto opera este miércoles 23 de diciembre",
+   "link": "https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-opera-este-miercoles-23-diciembre-n6358917",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-23T03:01:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "El modelo no se toca: Milei rechaza aflojar el ajuste y confía en su blindaje anti corrida",
+   "link": "https://www.iprofesional.com/politica/473127-milei-rechaza-aflojar-el-ajuste-y-confia-en-su-blindaje-de-dolares-anti-corrida",
+   "src": "iProfesional",
+   "region": "AR",
+   "fecha": "2026-12-23T02:52:00.000Z",
+   "tags": []
+  },
   {
    "t": "El Gobierno concretó la venta de AySA por u$s340 millones",
    "link": "https://www.ambito.com/economia/el-gobierno-concreto-la-venta-aysa-us340-millones-n6358895",
@@ -15,6 +155,14 @@
    "src": "MarketWatch",
    "region": "US",
    "fecha": "2026-12-23T01:00:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Javier Milei explicó por qué su programa económico evitó \"una catástrofe muchísimo peor que la del 2001-2002\"",
+   "link": "https://www.ambito.com/economia/javier-milei-explico-que-su-programa-economico-evito-una-catastrofe-muchisimo-peor-que-la-del-2001-2002-n6358894",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-23T00:56:00.000Z",
    "tags": []
   },
   {
@@ -913,14 +1061,6 @@
    ]
   },
   {
-   "t": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
-   "link": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-22T16:32:32.000Z",
-   "tags": []
-  },
-  {
    "t": "Expertos explican cómo proteger los dispositivos de ciberataques y hackeos en la era de la inteligencia artificial",
    "link": "https://www.lanacion.com.ar/tecnologia/expertos-explican-como-proteger-los-dispositivos-de-ciberataques-y-hackeos-en-la-era-de-la-nid22122026/",
    "src": "La Nación",
@@ -971,14 +1111,6 @@
    "src": "Ámbito",
    "region": "AR",
    "fecha": "2026-12-22T15:17:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
-   "link": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-22T14:56:38.000Z",
    "tags": []
   },
   {
@@ -1115,136 +1247,6 @@
    "src": "Ámbito",
    "region": "AR",
    "fecha": "2026-12-22T13:14:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "What 20 years of CNBC polling reveal about how Americans see the economy and themselves",
-   "link": "https://www.cnbc.com/2026/12/22/all-america-survey-20-years.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-22T13:12:44.000Z",
-   "tags": []
-  },
-  {
-   "t": "Cómo se cargarán los autos eléctricos e híbridos en los edificios con cocheras: qué dice una nueva ley porteña",
-   "link": "https://www.infobae.com/economia/2026/12/22/como-se-cargaran-los-autos-electricos-e-hibridos-en-los-edificios-con-cocheras-que-dice-una-nueva-ley-portena/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-22T12:56:36.000Z",
-   "tags": []
-  },
-  {
-   "t": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
-   "link": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-22T12:54:40.000Z",
-   "tags": []
-  },
-  {
-   "t": "Caputo confirmó que China desembolsó US$1800 millones del swap y que va a recomprar deuda",
-   "link": "https://www.lanacion.com.ar/economia/caputo-confirmo-que-china-le-giro-us1800-millones-del-swap-y-anuncio-que-va-a-recomprar-deuda-nid20122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-22T12:48:40.000Z",
-   "tags": []
-  },
-  {
-   "t": "Préstamos para jubilados de hasta $70 millones: cuánto se paga y qué bancos los ofrecen",
-   "link": "https://www.iprofesional.com/finanzas/472823-prestamos-para-jubilados-banco-nacion-provincia-y-bbva-ofrecen-hasta-70-millones",
-   "src": "iProfesional",
-   "region": "AR",
-   "fecha": "2026-12-22T12:47:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Navidad: cuándo conviene pagar al contado y cuándo en cuotas",
-   "link": "https://www.iprofesional.com/finanzas/472936-compras-navidenas-que-conviene-contado-o-cuotas",
-   "src": "iProfesional",
-   "region": "AR",
-   "fecha": "2026-12-22T12:47:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Cómo activar el “modo Navidad 2026” en WhatsApp",
-   "link": "https://www.lanacion.com.ar/tecnologia/como-activar-el-modo-navidad-2026-en-whatsapp-nid22122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-22T12:23:25.000Z",
-   "tags": []
-  },
-  {
-   "t": "Deuda: el Gobierno aprobó un crédito de hasta u$s250 millones con la CAF",
-   "link": "https://www.ambito.com/economia/el-gobierno-aprobo-un-prestamo-la-caf-us250-millones-n6358427",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-22T12:04:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "El consumidor argentino cambió: el desafío de la industria alimenticia para seguir creciendo",
-   "link": "https://www.infobae.com/opinion/2026/12/22/el-consumidor-argentino-cambio-el-desafio-de-la-industria-alimenticia-para-seguir-creciendo/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-22T11:49:06.000Z",
-   "tags": []
-  },
-  {
-   "t": "China amenaza con represalias a EEUU por las restricciones a la exportación de chips: ¿cómo podría responder?",
-   "link": "https://www.ambito.com/economia/china-amenaza-represalias-eeuu-las-restricciones-la-exportacion-chips-como-podria-responder-n6358450",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-22T11:44:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "PNC de Anses: cuál es el monto de las Pensiones No Contributivas en enero de 2027",
-   "link": "https://www.lanacion.com.ar/economia/pnc-de-anses-cual-es-el-monto-de-las-pensiones-no-contributivas-en-enero-de-2027-nid22122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-22T11:34:52.000Z",
-   "tags": []
-  },
-  {
-   "t": "Qué va a pasar con el precio del Bitcoin: cayó 50% este año y borró las ganancias desde el debut de los fondos cripto en Wall Street",
-   "link": "https://www.infobae.com/economia/2026/12/22/que-va-a-pasar-con-el-precio-del-bitcoin-cayo-50-este-ano-y-borro-las-ganancias-desde-el-debut-de-los-fondos-cripto-en-wall-street/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-22T11:30:49.000Z",
-   "tags": [
-    "SPY"
-   ]
-  },
-  {
-   "t": "Uno de los organismos del Estado que mejores sueldos paga busca trabajadores: qué puestos ofrece y cómo postularse",
-   "link": "https://www.infobae.com/economia/2026/12/22/uno-de-los-organismos-del-estado-que-mejores-sueldos-paga-busca-trabajadores-que-puestos-ofrece-y-como-postularse/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-22T11:13:07.000Z",
-   "tags": []
-  },
-  {
-   "t": "Aumenta la AUH: de cuánto es la la Asignación Universal por Hijo en enero 2027",
-   "link": "https://www.lanacion.com.ar/economia/aumenta-la-auh-de-cuanto-es-la-la-asignacion-universal-por-hijo-en-enero-2027-nid20122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-22T11:12:58.000Z",
-   "tags": []
-  },
-  {
-   "t": "Jubilaciones de Anses: cuánto cobro en enero 2027 con el aumento y el bono",
-   "link": "https://www.lanacion.com.ar/economia/jubilaciones-de-anses-cuanto-cobro-en-enero-2027-con-el-aumento-y-el-bono-nid16122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-22T11:12:55.000Z",
-   "tags": []
-  },
-  {
-   "t": "Monto de la Asignación Universal por Hijo: de cuánto es la AUH en enero 2027, con el aumento oficial",
-   "link": "https://www.lanacion.com.ar/economia/monto-de-la-asignacion-universal-por-hijo-de-cuanto-es-la-auh-en-enero-2027-con-el-aumento-oficial-nid17122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-22T11:12:53.000Z",
    "tags": []
   }
  ]
