@@ -1,6 +1,74 @@
 {
- "actualizado": "2026-12-25T01:45:29.863Z",
+ "actualizado": "2026-12-25T08:55:26.339Z",
  "items": [
+  {
+   "t": "Pronóstico: el 2027 llegará con lluvias superiores a los 100 milímetros en algunas regiones y temperaturas de 40 grados",
+   "link": "https://www.lanacion.com.ar/economia/campo/pronostico-el-2027-llegara-con-lluvias-superiores-a-los-100-milimetros-en-algunas-regiones-y-nid24122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-25T07:00:59.000Z",
+   "tags": []
+  },
+  {
+   "t": "Acciones y bonos cierran un año para el olvido: ¿cuáles son las chances de recuperación en 2027?",
+   "link": "https://www.infobae.com/economia/2026/12/25/acciones-y-bonos-cierran-un-ano-para-el-olvido-cuales-son-las-chances-de-recuperacion-en-2027/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-25T03:37:02.000Z",
+   "tags": [
+    "BONOS"
+   ]
+  },
+  {
+   "t": "La economía cerrará 2026 estancada y según especialistas afronta un 2027 de crecimiento acotado",
+   "link": "https://www.infobae.com/economia/2026/12/25/la-economia-cerrara-2026-estancada-y-segun-especialistas-afronta-un-2027-de-crecimiento-acotado/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-25T03:35:34.000Z",
+   "tags": []
+  },
+  {
+   "t": "Produce casi el doble en tres años: la Argentina volvió a romper un récord mensual de producción de petróleo en noviembre",
+   "link": "https://www.infobae.com/economia/2026/12/25/produce-casi-el-doble-en-tres-anos-la-argentina-volvio-a-romper-un-record-mensual-de-produccion-de-petroleo-en-noviembre/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-25T03:35:27.000Z",
+   "tags": []
+  },
+  {
+   "t": "El buffer de YPF: cómo sigue el amortiguador que mantiene fijo el precio de la nafta",
+   "link": "https://www.infobae.com/economia/2026/12/25/el-buffer-de-ypf-como-sigue-el-amortiguador-que-mantiene-fijo-el-precio-de-la-nafta/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-25T03:34:50.000Z",
+   "tags": [
+    "YPFD"
+   ]
+  },
+  {
+   "t": "Cuenta regresiva para Bienes Personales: qué movimientos hay que definir entre el lunes y el cierre del año",
+   "link": "https://www.infobae.com/economia/2026/12/25/cuenta-regresiva-para-bienes-personales-que-movimientos-hay-que-definir-entre-el-lunes-y-el-cierre-del-ano/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-25T03:34:42.000Z",
+   "tags": []
+  },
+  {
+   "t": "De la pulseada por Navidad al asueto de Año Nuevo: cómo quedó el esquema de atención en los bancos en las fiestas",
+   "link": "https://www.infobae.com/economia/2026/12/25/de-la-pulseada-por-navidad-al-asueto-de-ano-nuevo-como-quedo-el-esquema-de-atencion-en-los-bancos-en-las-fiestas/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-25T03:34:30.000Z",
+   "tags": []
+  },
+  {
+   "t": "Copper faces a $332 billion mining investment gap even as prices slide",
+   "link": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-25T02:26:05.000Z",
+   "tags": []
+  },
   {
    "t": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
    "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
@@ -42,6 +110,30 @@
    "tags": []
   },
   {
+   "t": "Dólar blue hoy: a cuánto cerró este jueves 24 de diciembre",
+   "link": "https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-cerro-este-jueves-24-diciembre-n6359570",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-24T21:21:33.000Z",
+   "tags": []
+  },
+  {
+   "t": "Dólar hoy: a cuánto cerró este jueves 24 de diciembre",
+   "link": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cerro-este-jueves-24-diciembre-n6359569",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-24T21:21:31.000Z",
+   "tags": []
+  },
+  {
+   "t": "Industria: solo una rama logró crecer en los tres años de la gestión Milei, ¿cuál es el desafío de cara a 2027?",
+   "link": "https://www.ambito.com/economia/industria-solo-una-rama-logro-crecer-los-tres-anos-la-gestion-milei-cual-es-el-desafio-cara-2027-n6359592",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-24T21:16:35.000Z",
+   "tags": []
+  },
+  {
    "t": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
    "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
    "src": "MarketWatch",
@@ -50,14 +142,6 @@
    "tags": [
     "BRKB"
    ]
-  },
-  {
-   "t": "Industria: solo una rama logró crecer en los tres años de la gestión Milei, ¿cuál es el desafío de cara a 2027?",
-   "link": "https://www.ambito.com/economia/industria-solo-una-rama-logro-crecer-los-tres-anos-la-gestion-milei-cual-es-el-desafio-cara-2027-n6359592",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-24T21:06:00.000Z",
-   "tags": []
   },
   {
    "t": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
@@ -76,6 +160,14 @@
    "tags": []
   },
   {
+   "t": "Dólar: pese a nulas compras del BCRA, el oficial alcanzó los $1.630 y las reservas rozaron los u$s53.000 millones",
+   "link": "https://www.ambito.com/finanzas/dolar-pese-nulas-compras-del-bcra-el-oficial-alcanzo-los-1630-y-las-reservas-rozaron-los-us53000-millones-n6359585",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-24T20:37:42.000Z",
+   "tags": []
+  },
+  {
    "t": "La Bolsa porteña subió en una rueda reducida y las reservas rozaron los USD 53.000 millones por primera vez desde 2019",
    "link": "https://www.infobae.com/economia/2026/12/24/la-bolsa-portena-subio-en-una-rueda-reducida-y-las-reservas-rozaron-los-usd-53000-millones-por-primera-vez-desde-2019/",
    "src": "Infobae",
@@ -91,14 +183,6 @@
    "src": "Infobae",
    "region": "AR",
    "fecha": "2026-12-24T20:34:14.000Z",
-   "tags": []
-  },
-  {
-   "t": "Dólar: pese a nulas compras del BCRA, el oficial alcanzó los $1.630 y las reservas rozaron los u$s53.000 millones",
-   "link": "https://www.ambito.com/finanzas/dolar-pese-nulas-compras-del-bcra-el-oficial-alcanzo-los-1630-y-las-reservas-rozaron-los-us53000-millones-n6359585",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-24T20:33:00.000Z",
    "tags": []
   },
   {
@@ -244,22 +328,6 @@
    "src": "MarketWatch",
    "region": "US",
    "fecha": "2026-12-24T19:08:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Dólar hoy: a cuánto cerró este jueves 24 de diciembre",
-   "link": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cerro-este-jueves-24-diciembre-n6359569",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-24T19:05:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Dólar blue hoy: a cuánto cerró este jueves 24 de diciembre",
-   "link": "https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-cerro-este-jueves-24-diciembre-n6359570",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-24T19:05:00.000Z",
    "tags": []
   },
   {
@@ -606,14 +674,6 @@
    "t": "Mercados emergentes: anticipan un ingreso de capitales de u$s1,39 billones en 2027, pese a las mayores tasas",
    "link": "https://www.ambito.com/finanzas/mercados-emergentes-anticipan-un-ingreso-capitales-us139-billones-2027-pese-las-mayores-tasas-n6359322",
    "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-24T10:00:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Pronóstico: el 2027 llegará con lluvias superiores a los 100 milímetros en algunas regiones y temperaturas de 40 grados",
-   "link": "https://www.lanacion.com.ar/economia/campo/pronostico-el-2027-llegara-con-lluvias-superiores-a-los-100-milimetros-en-algunas-regiones-y-nid24122026/",
-   "src": "La Nación",
    "region": "AR",
    "fecha": "2026-12-24T10:00:00.000Z",
    "tags": []
@@ -979,8 +1039,8 @@
    "tags": []
   },
   {
-   "t": "El dólar mayorista subió, pero se mantuvo debajo de los $1.630 en vísperas de Nochebuena",
-   "link": "https://www.ambito.com/finanzas/el-dolar-enfrenta-su-ultima-rueda-antes-navidad-el-discurso-javier-milei-y-la-aprobacion-del-presupuesto-2027-n6358934",
+   "t": "Las reservas del BCRA treparon casi u$s570 millones y tocaron otro máximo desde 2019 tras desembolso del BID",
+   "link": "https://www.ambito.com/finanzas/las-reservas-del-bcra-treparon-casi-us570-millones-y-tocaron-otro-maximo-2019-desembolso-del-bid-n6359296",
    "src": "Ámbito",
    "region": "AR",
    "fecha": "2026-12-23T21:02:00.000Z",
@@ -1178,66 +1238,6 @@
    "src": "La Nación",
    "region": "AR",
    "fecha": "2026-12-23T17:38:57.000Z",
-   "tags": []
-  },
-  {
-   "t": "Investigan una repentina desaparición de 199 ovejas",
-   "link": "https://www.lanacion.com.ar/economia/campo/investigan-una-sospechosa-desaparicion-de-199-ovejas-nid22122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-23T17:36:54.000Z",
-   "tags": []
-  },
-  {
-   "t": "Bitcoin se disparó a US$48.000 después de que Anthropic evaluara su criptografía",
-   "link": "https://www.lanacion.com.ar/economia/IA/bitcoin-se-disparo-a-us48000-despues-de-que-anthropic-evaluara-su-criptografia-nid23122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-23T17:32:51.000Z",
-   "tags": []
-  },
-  {
-   "t": "El boom del café de especialidad: cuánto cuesta abrir un local, cuánto hay que vender y qué rentabilidad deja",
-   "link": "https://www.infobae.com/economia/2026/12/23/el-boom-del-cafe-de-especialidad-cuanto-cuesta-abrir-un-local-cuanto-hay-que-vender-y-que-rentabilidad-deja/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-23T17:20:41.000Z",
-   "tags": []
-  },
-  {
-   "t": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
-   "link": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-23T17:10:38.000Z",
-   "tags": [
-    "NVDA"
-   ]
-  },
-  {
-   "t": "¿Veranear en la Costa es más caro que hacerlo en el exterior?: la comparación de precios para la temporada 2027",
-   "link": "https://www.infobae.com/economia/2026/12/11/veranear-en-la-costa-es-mas-caro-que-hacerlo-en-el-exterior-la-comparacion-de-precios-para-la-temporada-2027/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-23T17:01:25.000Z",
-   "tags": []
-  },
-  {
-   "t": "Crónica del día en el que Wall Street se embanderó con un banco argentino",
-   "link": "https://www.lanacion.com.ar/economia/negocios/cronica-del-dia-en-el-que-wall-street-se-embandero-con-un-banco-argentino-nid23122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-23T16:43:55.000Z",
-   "tags": [
-    "SPY"
-   ]
-  },
-  {
-   "t": "AySA ya es manejada por manos privadas: qué va a pasar con los aumentos en las próximas facturas",
-   "link": "https://www.infobae.com/economia/2026/12/23/aysa-ya-es-manejada-por-manos-privadas-que-va-a-pasar-con-los-aumentos-en-las-proximas-facturas/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-23T16:37:35.000Z",
    "tags": []
   }
  ]
