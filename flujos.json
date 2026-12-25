@@ -1,6 +1,6 @@
 {
  "fuente": "github.com/arisbdar/rendimientos-ar",
- "descargado": "2026-12-24",
+ "descargado": "2026-12-25",
  "ons": {
   "CBK1D": {
    "nombre": "COCOS BANK",
@@ -2250,13 +2250,13 @@
    "nombre": "LECAP/BONCAP",
    "venc": "2027-01-29",
    "fuente": "argentinadatos (estimado)",
-   "pago": 111.687
+   "pago": 111.689
   },
   "S16F7": {
    "nombre": "LECAP/BONCAP",
    "venc": "2027-02-16",
    "fuente": "argentinadatos (estimado)",
-   "pago": 105.673
+   "pago": 105.668
   },
   "S26F7": {
    "nombre": "LECAP/BONCAP",
@@ -2264,11 +2264,23 @@
    "fuente": "argentinadatos (estimado)",
    "pago": 108.368
   },
+  "S16A7": {
+   "nombre": "LECAP/BONCAP",
+   "venc": "2027-04-16",
+   "fuente": "argentinadatos (estimado)",
+   "pago": 109.864
+  },
   "S16L7": {
    "nombre": "LECAP/BONCAP",
    "venc": "2027-07-16",
    "fuente": "argentinadatos (estimado)",
-   "pago": 120.45
+   "pago": 120.446
+  },
+  "S31G7": {
+   "nombre": "LECAP/BONCAP",
+   "venc": "2027-08-31",
+   "fuente": "argentinadatos (estimado)",
+   "pago": 124.484
   }
  },
  "cer": {

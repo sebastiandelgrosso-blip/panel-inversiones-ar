@@ -1,12 +1,44 @@
 {
- "actualizado": "2026-12-24T21:29:09.669Z",
+ "actualizado": "2026-12-25T01:45:29.863Z",
  "items": [
   {
    "t": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
    "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
    "src": "CNBC",
    "region": "US",
-   "fecha": "2026-12-24T21:23:37.000Z",
+   "fecha": "2026-12-25T00:22:25.000Z",
+   "tags": []
+  },
+  {
+   "t": "Business is booming in the year-round Christmas town",
+   "link": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-24T22:35:24.000Z",
+   "tags": []
+  },
+  {
+   "t": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+   "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+   "src": "MarketWatch",
+   "region": "US",
+   "fecha": "2026-12-24T22:15:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Las reservas del BCRA cerraron cerca de los u$s53.000 millones, nuevo récord desde 2019",
+   "link": "https://www.iprofesional.com/finanzas/473324-las-reservas-del-bcra-cerraron-cerca-de-los-53000-millones-nuevo-record-desde-2019-dolares",
+   "src": "iProfesional",
+   "region": "AR",
+   "fecha": "2026-12-24T21:42:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "ARCA: cómo deducir de Ganancias la devolución del 30% del dólar tarjeta",
+   "link": "https://www.iprofesional.com/finanzas/473323-arca-como-deducir-de-ganancias-la-devolucion-del-30-del-dolar-tarjeta",
+   "src": "iProfesional",
+   "region": "AR",
+   "fecha": "2026-12-24T21:34:00.000Z",
    "tags": []
   },
   {
@@ -83,9 +115,7 @@
    "src": "La Nación",
    "region": "AR",
    "fecha": "2026-12-24T20:26:40.000Z",
-   "tags": [
-    "BONOS"
-   ]
+   "tags": []
   },
   {
    "t": "Se podrá solicitar la devolución del 30% de impuestos por compras en el exterior",
@@ -230,14 +260,6 @@
    "src": "Ámbito",
    "region": "AR",
    "fecha": "2026-12-24T19:05:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
-   "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-   "src": "MarketWatch",
-   "region": "US",
-   "fecha": "2026-12-24T19:00:00.000Z",
    "tags": []
   },
   {
@@ -408,14 +430,6 @@
    "src": "CNBC",
    "region": "US",
    "fecha": "2026-12-24T16:11:59.000Z",
-   "tags": []
-  },
-  {
-   "t": "Business is booming in the year-round Christmas town",
-   "link": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-24T16:08:01.000Z",
    "tags": []
   },
   {
@@ -1219,27 +1233,11 @@
    ]
   },
   {
-   "t": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
-   "link": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-23T16:40:33.000Z",
-   "tags": []
-  },
-  {
    "t": "AySA ya es manejada por manos privadas: qué va a pasar con los aumentos en las próximas facturas",
    "link": "https://www.infobae.com/economia/2026/12/23/aysa-ya-es-manejada-por-manos-privadas-que-va-a-pasar-con-los-aumentos-en-las-proximas-facturas/",
    "src": "Infobae",
    "region": "AR",
    "fecha": "2026-12-23T16:37:35.000Z",
-   "tags": []
-  },
-  {
-   "t": "Huawei trae el Pura X Max y su reloj más delgado, el Watch Air, al país",
-   "link": "https://www.lanacion.com.ar/tecnologia/huawei-trae-el-pura-x-max-y-su-reloj-mas-delgado-el-watch-air-al-pais-nid23122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-23T16:24:12.000Z",
    "tags": []
   }
  ]
