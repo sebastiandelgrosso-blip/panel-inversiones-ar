@@ -1,6 +1,96 @@
 {
- "actualizado": "2026-12-26T19:41:01.135Z",
+ "actualizado": "2026-12-26T23:37:08.530Z",
  "items": [
+  {
+   "t": "A lomo de Vaca Muerta: Neuquén mejoró su rating crediticio para deuda a corto y largo plazo",
+   "link": "https://www.infobae.com/economia/2026/12/26/a-lomo-de-vaca-muerta-neuquen-mejoro-su-rating-crediticio-para-deuda-a-corto-y-largo-plazo/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-26T22:35:01.000Z",
+   "tags": [
+    "BONOS"
+   ]
+  },
+  {
+   "t": "Pirotecnia para Año Nuevo: los precios subieron un 25% y el sector espera igualar las ventas de 2025",
+   "link": "https://www.ambito.com/economia/pirotecnia-ano-nuevo-los-precios-subieron-un-25-y-el-sector-espera-igualar-las-ventas-2025-n6359900",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-26T22:12:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "¿Escasez de mano de obra por el boom de Vaca Muerta?",
+   "link": "https://www.lanacion.com.ar/economia/escasez-de-mano-de-obra-por-el-boom-de-vaca-muerta-nid26122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-26T22:00:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+   "link": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-26T21:04:40.000Z",
+   "tags": []
+  },
+  {
+   "t": "El petróleo argentino tiene nuevos clientes y ya llega a cuatro continentes: cuáles son los cinco países que se sumaron en 2026",
+   "link": "https://www.infobae.com/economia/2026/12/26/el-petroleo-argentino-tiene-nuevos-clientes-y-ya-llega-a-cuatro-continentes-cuales-son-los-cinco-paises-que-se-sumaron-en-2026/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-26T21:03:13.000Z",
+   "tags": []
+  },
+  {
+   "t": "Preguntamos a ChatGPT, Gemini y Claude en qué CEDEARs invertir $1 millón: qué eligieron",
+   "link": "https://www.iprofesional.com/finanzas/471983-los-cedears-que-eligen-chatgpt-gemini-y-claude-para-invertir-en-2027",
+   "src": "iProfesional",
+   "region": "AR",
+   "fecha": "2026-12-26T21:00:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Gigante financiero pone reparos para apostar por bancos argentinos y solo mira una acción",
+   "link": "https://www.iprofesional.com/finanzas/473214-la-unica-accion-de-banco-argentino-a-la-que-apuesta-gigante-financiero",
+   "src": "iProfesional",
+   "region": "AR",
+   "fecha": "2026-12-26T21:00:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Un especialista en inversiones ratifica los riesgos de “poner todos los huevos en la misma canasta”",
+   "link": "https://www.lanacion.com.ar/economia/un-especialista-en-inversiones-senala-que-se-pasa-por-alto-al-buscar-altos-rendimientos-nid26122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-26T21:00:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Oro rojo: el tesoro que una familia cultiva en una tierra de petróleo y minería",
+   "link": "https://www.lanacion.com.ar/economia/campo/oro-rojo-el-tesoro-que-una-familia-cultiva-en-una-tierra-de-petroleo-y-mineria-nid25122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-26T20:07:01.000Z",
+   "tags": []
+  },
+  {
+   "t": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+   "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+   "src": "MarketWatch",
+   "region": "US",
+   "fecha": "2026-12-26T19:58:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Ganadores y perdedores de la apertura comercial: qué industrias están mutando de fabricantes a importadores",
+   "link": "https://www.infobae.com/economia/2026/12/26/ganadores-y-perdedores-de-la-apertura-comercial-que-industrias-estan-mutando-de-fabricantes-a-importadores/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-26T19:40:52.000Z",
+   "tags": []
+  },
   {
    "t": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
    "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
@@ -116,22 +206,6 @@
    "tags": []
   },
   {
-   "t": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
-   "link": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-26T17:15:53.000Z",
-   "tags": []
-  },
-  {
-   "t": "3 reasons this is a great time to buy stocks — and 3 stocks that insiders love",
-   "link": "https://www.marketwatch.com/story/3-reasons-why-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love-e597b053?mod=mw_rss_topstories",
-   "src": "MarketWatch",
-   "region": "US",
-   "fecha": "2026-12-26T17:10:00.000Z",
-   "tags": []
-  },
-  {
    "t": "Ingresos formales y poder adquisitivo: quiénes ganaron y quiénes perdieron en tres años de gobierno de Milei",
    "link": "https://www.infobae.com/economia/2026/12/26/ingresos-formales-quienes-ganaron-y-quienes-perdieron-en-tres-anos-de-gobierno-de-milei/",
    "src": "Infobae",
@@ -203,14 +277,6 @@
    "src": "iProfesional",
    "region": "AR",
    "fecha": "2026-12-26T14:20:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Oro rojo: el tesoro que una familia cultiva en una tierra de petróleo y minería",
-   "link": "https://www.lanacion.com.ar/economia/campo/oro-rojo-el-tesoro-que-una-familia-cultiva-en-una-tierra-de-petroleo-y-mineria-nid25122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-26T14:15:34.000Z",
    "tags": []
   },
   {
@@ -590,14 +656,6 @@
    ]
   },
   {
-   "t": "Navidad 2026: las ventas minoristas pymes subieron apenas 0,1% real frente al año pasado",
-   "link": "https://www.ambito.com/economia/navidad-2026-las-ventas-minoristas-pymes-subieron-apenas-01-real-frente-al-ano-pasado-n6359685",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-25T17:15:29.000Z",
-   "tags": []
-  },
-  {
    "t": "Plazo fijo en dólares: cuánto tengo que invertir antes de fin de año para ganar u$s 100 en enero 2027",
    "link": "https://www.ambito.com/economia/plazo-fijo-dolares-cuanto-tengo-que-invertir-antes-fin-ano-ganar-us-100-enero-2027-n6358586",
    "src": "Ámbito",
@@ -614,6 +672,14 @@
    "tags": [
     "TSLA"
    ]
+  },
+  {
+   "t": "Navidad 2026: las ventas minoristas pymes subieron apenas 0,1% real frente al año pasado",
+   "link": "https://www.ambito.com/economia/navidad-2026-las-ventas-minoristas-pymes-subieron-apenas-01-real-frente-al-ano-pasado-n6359685",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-25T16:34:00.000Z",
+   "tags": []
   },
   {
    "t": "Con consumidores cautelosos que usaron mucho la tarjeta, las ventas de Navidad subieron solo 0,1%: cuál fue el ticket promedio",
@@ -913,7 +979,7 @@
    "link": "https://www.ambito.com/economia/industria-solo-una-rama-logro-crecer-los-tres-anos-la-gestion-milei-cual-es-el-desafio-cara-2027-n6359592",
    "src": "Ámbito",
    "region": "AR",
-   "fecha": "2026-12-24T21:16:35.000Z",
+   "fecha": "2026-12-24T21:06:00.000Z",
    "tags": []
   },
   {
@@ -943,14 +1009,6 @@
    "tags": []
   },
   {
-   "t": "Las acciones argentinas extendieron el rebote y las reservas brutas del BCRA cerraron en el nivel más alto desde 2019",
-   "link": "https://www.lanacion.com.ar/economia/las-acciones-argentinas-extienden-el-rebote-en-una-rueda-reducida-por-nochebuena-nid24122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-24T20:26:40.000Z",
-   "tags": []
-  },
-  {
    "t": "Se podrá solicitar la devolución del 30% de impuestos por compras en el exterior",
    "link": "https://www.iprofesional.com/economia/473256-arca-se-podra-solicitar-la-devolucion-del-30-por-compras-en-el-exterior",
    "src": "iProfesional",
@@ -969,14 +1027,6 @@
    ]
   },
   {
-   "t": "Las tasas en pesos le volvieron a ganar al dólar por tercer año consecutivo",
-   "link": "https://www.lanacion.com.ar/economia/las-tasas-en-pesos-le-volvieron-a-ganar-al-dolar-por-tercer-ano-consecutivo-nid24122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-24T20:00:28.000Z",
-   "tags": []
-  },
-  {
    "t": "Plazo fijo en diciembre: qué banco paga hasta 24,15% TNA y cómo quedan los grandes",
    "link": "https://www.ambito.com/economia/plazo-fijo-diciembre-que-banco-paga-2415-tna-y-como-quedan-los-grandes-n6359171",
    "src": "Ámbito",
@@ -990,14 +1040,6 @@
    "src": "Infobae",
    "region": "AR",
    "fecha": "2026-12-24T19:55:26.000Z",
-   "tags": []
-  },
-  {
-   "t": "La Navidad gaucha: los pesebres criollos y una Nochebuena con guitarreros, fogones y pasteles",
-   "link": "https://www.lanacion.com.ar/economia/campo/la-navidad-gaucha-los-pesebres-criollos-y-una-nochebuena-con-guitarreros-fogones-y-pasteles-nid24122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-24T19:37:35.000Z",
    "tags": []
   },
   {
@@ -1184,14 +1226,6 @@
    "tags": []
   },
   {
-   "t": "El campo guarda u$s 4.500 millones en soja: el dato que puede cambiar el verano de Caputo",
-   "link": "https://www.iprofesional.com/finanzas/473271-el-campo-guarda-4500-millones-de-dolares-en-soja-el-dato-que-puede-cambiar-el-verano-de-caputo",
-   "src": "iProfesional",
-   "region": "AR",
-   "fecha": "2026-12-24T11:21:00.000Z",
-   "tags": []
-  },
-  {
    "t": "¿Más cara o más barata?: cuánto cuesta la mesa navideña en 2026 y cómo se movió el precio de cada producto en el último año",
    "link": "https://www.infobae.com/economia/2026/12/24/mas-cara-o-mas-barata-cuanto-cuesta-la-mesa-navidena-en-2026-y-como-se-movio-el-precio-de-cada-producto-en-el-ultimo-ano/",
    "src": "Infobae",
@@ -1208,43 +1242,11 @@
    "tags": []
   },
   {
-   "t": "Tarjetas de crédito: qué bancos cobran más interés por financiar el saldo",
-   "link": "https://www.iprofesional.com/finanzas/472940-tarjeta-de-credito-ranking-de-tasas-de-refinanciamiento-por-banco",
-   "src": "iProfesional",
-   "region": "AR",
-   "fecha": "2026-12-24T11:08:00.000Z",
-   "tags": []
-  },
-  {
    "t": "Mercados emergentes: anticipan un ingreso de capitales de u$s1,39 billones en 2027, pese a las mayores tasas",
    "link": "https://www.ambito.com/finanzas/mercados-emergentes-anticipan-un-ingreso-capitales-us139-billones-2027-pese-las-mayores-tasas-n6359322",
    "src": "Ámbito",
    "region": "AR",
    "fecha": "2026-12-24T10:00:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Wanda, Icardi y los papeles que se firman tarde",
-   "link": "https://www.infobae.com/opinion/2026/12/24/wanda-icardi-y-los-papeles-que-se-firman-tarde/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-24T09:55:13.000Z",
-   "tags": []
-  },
-  {
-   "t": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
-   "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-24T06:41:17.000Z",
-   "tags": []
-  },
-  {
-   "t": "The controversial Rosebank oil field in Britain highlights a global energy tension",
-   "link": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-24T06:07:43.000Z",
    "tags": []
   }
  ]
