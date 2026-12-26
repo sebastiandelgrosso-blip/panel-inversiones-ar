@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-25T21:34:19.919Z",
+ "actualizado": "2026-12-26T01:44:45.274Z",
  "items": [
+  {
+   "t": "Criptomonedas: Bitcoin roza los u$s50.000 y las altcoins avanzan hasta 7%",
+   "link": "https://www.ambito.com/finanzas/bitcoin-avanza-y-roza-los-us50000-mientras-el-mercado-cripto-extiende-el-rebote-navideno-n6359642",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-25T21:51:00.000Z",
+   "tags": []
+  },
   {
    "t": "Radiografía de ingresos formales: quiénes ganaron y quiénes perdieron desde fines de 2023",
    "link": "https://www.ambito.com/finanzas/radiografia-ingresos-formales-quienes-ganaron-y-quienes-perdieron-fines-2023-n6359747",
@@ -247,14 +255,6 @@
    "src": "Infobae",
    "region": "AR",
    "fecha": "2026-12-25T13:44:02.000Z",
-   "tags": []
-  },
-  {
-   "t": "Bitcoin sube con moderación y se mantiene en los u$49.000, tras el rebote de Navidad",
-   "link": "https://www.ambito.com/finanzas/bitcoin-avanza-y-roza-los-us50000-mientras-el-mercado-cripto-extiende-el-rebote-navideno-n6359642",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-25T13:44:00.000Z",
    "tags": []
   },
   {
@@ -1110,14 +1110,6 @@
    "tags": []
   },
   {
-   "t": "Navidad en la fábrica: los trabajadores de Pauny recibirán $263.000 cada uno y siguen con una ocupación pacífica",
-   "link": "https://www.lanacion.com.ar/economia/campo/navidad-en-la-fabrica-los-trabajadores-de-pauny-recibiran-263000-cada-uno-y-siguen-con-una-ocupacion-nid23122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-23T23:22:38.000Z",
-   "tags": []
-  },
-  {
    "t": "El Gobierno aclaró que no usará el swap con China para pagar la deuda de enero: de dónde saldrán los dólares",
    "link": "https://www.ambito.com/finanzas/el-gobierno-aclaro-que-no-usara-el-swap-china-pagar-la-deuda-enero-donde-saldran-los-dolares-n6359332",
    "src": "Ámbito",
@@ -1134,40 +1126,6 @@
    "tags": [
     "SPY"
    ]
-  },
-  {
-   "t": "La provincia de Buenos Aires le reclamó a Nación avales para tomar créditos internacionales por US$1530 millones",
-   "link": "https://www.lanacion.com.ar/economia/la-provincia-de-buenos-aires-le-reclamo-a-nacion-avales-para-tomar-creditos-internacionales-por-nid23122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-23T22:52:41.000Z",
-   "tags": []
-  },
-  {
-   "t": "“Es muy grotesco”: denuncian el ingreso de 150 millones de huevos de contrabando desde Bolivia",
-   "link": "https://www.lanacion.com.ar/economia/campo/es-muy-grotesco-denuncian-el-ingreso-de-150-millones-de-huevos-de-contrabando-desde-bolivia-nid23122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-23T22:52:14.000Z",
-   "tags": []
-  },
-  {
-   "t": "Recompra con Estados Unidos y swap con China: las aclaraciones del Gobierno sobre los pagos de la deuda en 2027",
-   "link": "https://www.lanacion.com.ar/economia/recompra-con-estados-unidos-y-swap-con-china-las-aclaraciones-del-gobierno-sobre-los-pagos-de-la-nid23122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-23T22:45:34.000Z",
-   "tags": [
-    "BONOS"
-   ]
-  },
-  {
-   "t": "Qué pasó con el poder de compra de las jubilaciones de la Anses desde que asumió Javier Milei",
-   "link": "https://www.lanacion.com.ar/economia/que-paso-con-el-poder-de-compra-de-las-jubilaciones-de-la-anses-desde-que-asumio-javier-milei-nid23122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-23T22:45:17.000Z",
-   "tags": []
   },
   {
    "t": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
@@ -1244,6 +1202,50 @@
    "region": "AR",
    "fecha": "2026-12-23T21:46:00.000Z",
    "tags": []
+  },
+  {
+   "t": "El consumo cayó 0,3% en noviembre y se contrajo casi 2% en doce meses, según la entidad que agrupa a los comerciantes",
+   "link": "https://www.infobae.com/economia/2026/12/23/el-consumo-cayo-03-en-noviembre-y-se-contrajo-casi-2-en-doce-meses-segun-la-entidad-que-agrupa-a-los-comerciantes/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-23T21:40:12.000Z",
+   "tags": []
+  },
+  {
+   "t": "Qué dice la City sobre el muro de u$s120.000 M que Milei dice tener para frenar corrida",
+   "link": "https://www.iprofesional.com/finanzas/473227-el-veredicto-de-la-city-sobre-el-muro-de-dolares-de-milei-para-frenar-corrida",
+   "src": "iProfesional",
+   "region": "AR",
+   "fecha": "2026-12-23T21:38:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+   "link": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-23T21:37:12.000Z",
+   "tags": [
+    "NVDA"
+   ]
+  },
+  {
+   "t": "Más presión sobre las pymes: ARCA fiscaliza retenciones a las exportaciones de servicios entre 2019 y 2021",
+   "link": "https://www.ambito.com/economia/mas-presion-las-pymes-arca-fiscaliza-retenciones-las-exportaciones-servicios-2019-y-2021-n6359206",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-23T21:27:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Cayeron las acciones argentinas, en el tramo final de un diciembre ganador",
+   "link": "https://www.infobae.com/economia/2026/12/23/las-acciones-y-los-bonos-argentinos-operan-estables-en-el-tramo-final-de-un-diciembre-ganador/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-23T21:18:36.000Z",
+   "tags": [
+    "BONOS"
+   ]
   }
  ]
 }
