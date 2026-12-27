@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-26T23:37:08.530Z",
+ "actualizado": "2026-12-27T02:52:06.922Z",
  "items": [
+  {
+   "t": "El precio del bitcoin y el miedo cuántico: qué va a pasar con la principal cripto luego de la remontada de los últimos días",
+   "link": "https://www.infobae.com/economia/2026/12/26/el-precio-del-bitcoin-y-el-miedo-cuantico-que-va-a-pasar-con-la-principal-cripto-luego-de-la-remontada-de-los-ultimos-dias/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-26T23:33:20.000Z",
+   "tags": []
+  },
   {
    "t": "A lomo de Vaca Muerta: Neuquén mejoró su rating crediticio para deuda a corto y largo plazo",
    "link": "https://www.infobae.com/economia/2026/12/26/a-lomo-de-vaca-muerta-neuquen-mejoro-su-rating-crediticio-para-deuda-a-corto-y-largo-plazo/",
@@ -656,6 +664,14 @@
    ]
   },
   {
+   "t": "Navidad 2026: las ventas minoristas pymes subieron apenas 0,1% real frente al año pasado",
+   "link": "https://www.ambito.com/economia/navidad-2026-las-ventas-minoristas-pymes-subieron-apenas-01-real-frente-al-ano-pasado-n6359685",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-25T17:15:29.000Z",
+   "tags": []
+  },
+  {
    "t": "Plazo fijo en dólares: cuánto tengo que invertir antes de fin de año para ganar u$s 100 en enero 2027",
    "link": "https://www.ambito.com/economia/plazo-fijo-dolares-cuanto-tengo-que-invertir-antes-fin-ano-ganar-us-100-enero-2027-n6358586",
    "src": "Ámbito",
@@ -672,14 +688,6 @@
    "tags": [
     "TSLA"
    ]
-  },
-  {
-   "t": "Navidad 2026: las ventas minoristas pymes subieron apenas 0,1% real frente al año pasado",
-   "link": "https://www.ambito.com/economia/navidad-2026-las-ventas-minoristas-pymes-subieron-apenas-01-real-frente-al-ano-pasado-n6359685",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-25T16:34:00.000Z",
-   "tags": []
   },
   {
    "t": "Con consumidores cautelosos que usaron mucho la tarjeta, las ventas de Navidad subieron solo 0,1%: cuál fue el ticket promedio",
@@ -959,35 +967,11 @@
    "tags": []
   },
   {
-   "t": "Dólar blue hoy: a cuánto cerró este jueves 24 de diciembre",
-   "link": "https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-cerro-este-jueves-24-diciembre-n6359570",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-24T21:21:33.000Z",
-   "tags": []
-  },
-  {
-   "t": "Dólar hoy: a cuánto cerró este jueves 24 de diciembre",
-   "link": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cerro-este-jueves-24-diciembre-n6359569",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-24T21:21:31.000Z",
-   "tags": []
-  },
-  {
    "t": "Industria: solo una rama logró crecer en los tres años de la gestión Milei, ¿cuál es el desafío de cara a 2027?",
    "link": "https://www.ambito.com/economia/industria-solo-una-rama-logro-crecer-los-tres-anos-la-gestion-milei-cual-es-el-desafio-cara-2027-n6359592",
    "src": "Ámbito",
    "region": "AR",
-   "fecha": "2026-12-24T21:06:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Dólar: pese a nulas compras del BCRA, el oficial alcanzó los $1.630 y las reservas rozaron los u$s53.000 millones",
-   "link": "https://www.ambito.com/finanzas/dolar-pese-nulas-compras-del-bcra-el-oficial-alcanzo-los-1630-y-las-reservas-rozaron-los-us53000-millones-n6359585",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-24T20:37:42.000Z",
+   "fecha": "2026-12-24T21:16:35.000Z",
    "tags": []
   },
   {
@@ -1006,6 +990,14 @@
    "src": "Infobae",
    "region": "AR",
    "fecha": "2026-12-24T20:34:14.000Z",
+   "tags": []
+  },
+  {
+   "t": "Dólar: pese a nulas compras del BCRA, el oficial alcanzó los $1.630 y las reservas rozaron los u$s53.000 millones",
+   "link": "https://www.ambito.com/finanzas/dolar-pese-nulas-compras-del-bcra-el-oficial-alcanzo-los-1630-y-las-reservas-rozaron-los-us53000-millones-n6359585",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-24T20:33:00.000Z",
    "tags": []
   },
   {
@@ -1070,6 +1062,22 @@
     "SPY",
     "BONOS"
    ]
+  },
+  {
+   "t": "Dólar hoy: a cuánto cerró este jueves 24 de diciembre",
+   "link": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cerro-este-jueves-24-diciembre-n6359569",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-24T19:05:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Dólar blue hoy: a cuánto cerró este jueves 24 de diciembre",
+   "link": "https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-cerro-este-jueves-24-diciembre-n6359570",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-24T19:05:00.000Z",
+   "tags": []
   },
   {
    "t": "Devolución del 30% del dólar tarjeta: cómo deducirla del Impuesto a las Ganancias y pedirla a través de ARCA",
@@ -1239,14 +1247,6 @@
    "src": "Infobae",
    "region": "AR",
    "fecha": "2026-12-24T11:15:06.000Z",
-   "tags": []
-  },
-  {
-   "t": "Mercados emergentes: anticipan un ingreso de capitales de u$s1,39 billones en 2027, pese a las mayores tasas",
-   "link": "https://www.ambito.com/finanzas/mercados-emergentes-anticipan-un-ingreso-capitales-us139-billones-2027-pese-las-mayores-tasas-n6359322",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-24T10:00:00.000Z",
    "tags": []
   }
  ]
