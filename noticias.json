@@ -1,6 +1,407 @@
 {
- "actualizado": "2026-12-29T03:38:49.274Z",
+ "actualizado": "2026-12-29T12:22:46.123Z",
  "items": [
+  {
+   "t": "Extienden a 2027 el programa que elimina contribuciones patronales por contratar beneficiarios de planes",
+   "link": "https://www.ambito.com/economia/extienden-2027-el-programa-que-elimina-contribuciones-patronales-contratar-beneficiarios-planes-n6360504",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-29T12:20:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Wall Street anticipa una baja por las tensiones con Cuba, las dudas sobre la IA y presión sobre los bonos",
+   "link": "https://www.ambito.com/finanzas/wall-street-anticipa-una-baja-las-tensiones-cuba-las-dudas-la-ia-y-presion-los-bonos-n6360495",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-29T12:17:00.000Z",
+   "tags": [
+    "SPY",
+    "BONOS"
+   ]
+  },
+  {
+   "t": "Promulgan la ley que aprueba la adhesión al Tratado de Cooperación en Materia de Patentes",
+   "link": "https://www.ambito.com/economia/promulgan-la-ley-que-aprueba-la-adhesion-al-tratado-cooperacion-materia-patentes-n6360498",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-29T12:12:01.000Z",
+   "tags": []
+  },
+  {
+   "t": "Las exportaciones argentinas superarán este año los USD 100.000 millones, impulsadas por el petróleo",
+   "link": "https://www.infobae.com/economia/2026/12/29/las-exportaciones-argentinas-superaran-este-ano-los-usd-100000-millones-impulsadas-por-el-petroleo/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-29T12:06:20.000Z",
+   "tags": []
+  },
+  {
+   "t": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
+   "link": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-29T12:03:33.000Z",
+   "tags": []
+  },
+  {
+   "t": "The race to build self-improving AI has an unconventional contender",
+   "link": "https://www.marketwatch.com/story/the-race-to-build-self-improving-ai-has-an-unconventional-contender-85829861?mod=mw_rss_topstories",
+   "src": "MarketWatch",
+   "region": "US",
+   "fecha": "2026-12-29T12:00:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este martes 29 de diciembre",
+   "link": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid29122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-29T11:53:39.000Z",
+   "tags": []
+  },
+  {
+   "t": "El Gobierno activa el plan de venta de ciudadanía: aporte de u$s500.000, compra de un bono y promoción familiar",
+   "link": "https://www.ambito.com/economia/el-gobierno-activa-el-plan-venta-ciudadania-aporte-us500000-compra-un-bono-y-promocion-familiar-n6360475",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-29T11:50:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Colegios privados: el Gobierno prorrogó un beneficio fiscal para contener la suba de las cuotas",
+   "link": "https://www.ambito.com/economia/colegios-privados-el-gobierno-prorrogo-un-beneficio-fiscal-contener-la-suba-las-cuotas-n6360481",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-29T11:50:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "El Gobierno actualizó las tasas migratorias para residencias, turistas y salida de menores",
+   "link": "https://www.ambito.com/economia/el-gobierno-actualizo-las-tasas-migratorias-residencias-turistas-y-salida-menores-n6360483",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-29T11:39:11.000Z",
+   "tags": []
+  },
+  {
+   "t": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
+   "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+   "src": "MarketWatch",
+   "region": "US",
+   "fecha": "2026-12-29T11:30:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Buscan trabajadores para el megaproyecto que llevará GNL argentino al mundo: qué puestos ofrecen y cómo postularse",
+   "link": "https://www.infobae.com/economia/2026/12/29/buscan-trabajadores-para-el-megaproyecto-que-llevara-gnl-argentino-al-mundo-que-puestos-ofrecen-y-como-postularse/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-29T11:20:37.000Z",
+   "tags": []
+  },
+  {
+   "t": "Es argentino, vive en Japón y mostró cuánto le cuesta hacer milanesas caseras: el ticket se viralizó",
+   "link": "https://www.infobae.com/economia/2026/12/29/es-argentino-vive-en-japon-y-mostro-cuanto-le-cuesta-hacer-milanesas-caseras-el-ticket-se-viralizo/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-29T11:19:36.000Z",
+   "tags": []
+  },
+  {
+   "t": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
+   "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-29T11:19:30.000Z",
+   "tags": []
+  },
+  {
+   "t": "We fear our 401(k)s will run out. So why do we treat our paychecks as infinite?",
+   "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+   "src": "MarketWatch",
+   "region": "US",
+   "fecha": "2026-12-29T11:15:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "My brother left 70% of his estate to charities. Can I challenge these beneficiary designations?",
+   "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+   "src": "MarketWatch",
+   "region": "US",
+   "fecha": "2026-12-29T11:15:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Dólar: el mercado abre la penúltima rueda del año con la brecha debajo del 7%",
+   "link": "https://www.ambito.com/finanzas/dolar-el-mercado-abre-la-penultima-rueda-del-ano-la-brecha-debajo-del-7-n6360469",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-29T10:57:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Pagos de Anses: a cuánto llega la PUAM en enero de 2027 con el aumento",
+   "link": "https://www.lanacion.com.ar/economia/pagos-de-anses-a-cuanto-llega-la-puam-en-enero-de-2027-con-el-aumento-nid28122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-29T10:30:17.000Z",
+   "tags": []
+  },
+  {
+   "t": "A cuánto llega la jubilación mínima en enero de 2027",
+   "link": "https://www.lanacion.com.ar/economia/a-cuanto-llega-la-jubilacion-minima-en-enero-de-2027-nid23122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-29T10:30:15.000Z",
+   "tags": []
+  },
+  {
+   "t": "PNC de Anses: cuál es el monto de las Pensiones No Contributivas en enero de 2027",
+   "link": "https://www.lanacion.com.ar/economia/pnc-de-anses-cual-es-el-monto-de-las-pensiones-no-contributivas-en-enero-de-2027-nid22122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-29T10:30:13.000Z",
+   "tags": []
+  },
+  {
+   "t": "Aumenta la AUH: de cuánto es la la Asignación Universal por Hijo en enero 2027",
+   "link": "https://www.lanacion.com.ar/economia/aumenta-la-auh-de-cuanto-es-la-la-asignacion-universal-por-hijo-en-enero-2027-nid20122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-29T10:30:10.000Z",
+   "tags": []
+  },
+  {
+   "t": "Jubilaciones de Anses: cuánto cobro en enero 2027 con el aumento y el bono",
+   "link": "https://www.lanacion.com.ar/economia/jubilaciones-de-anses-cuanto-cobro-en-enero-2027-con-el-aumento-y-el-bono-nid16122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-29T10:30:09.000Z",
+   "tags": []
+  },
+  {
+   "t": "Monto de la Asignación Universal por Hijo: de cuánto es la AUH en enero 2027, con el aumento oficial",
+   "link": "https://www.lanacion.com.ar/economia/monto-de-la-asignacion-universal-por-hijo-de-cuanto-es-la-auh-en-enero-2027-con-el-aumento-oficial-nid17122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-29T10:30:06.000Z",
+   "tags": []
+  },
+  {
+   "t": "Paritaria de servicio doméstico: cuánto cobran en enero de 2027",
+   "link": "https://www.lanacion.com.ar/economia/paritaria-de-servicio-domestico-cuanto-cobran-en-enero-de-2027-nid28122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-29T10:29:55.000Z",
+   "tags": []
+  },
+  {
+   "t": "Cuánto gana el personal de la Gendarmería Nacional Argentina en enero de 2027",
+   "link": "https://www.lanacion.com.ar/economia/cuanto-gana-el-personal-de-la-gendarmeria-nacional-argentina-en-enero-de-2027-nid24122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-29T10:28:57.000Z",
+   "tags": []
+  },
+  {
+   "t": "Cuáles son las nuevas escalas del monotributo 2027",
+   "link": "https://www.lanacion.com.ar/economia/cuales-son-las-nuevas-escalas-del-monotributo-2027-nid22122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-29T10:28:08.000Z",
+   "tags": []
+  },
+  {
+   "t": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
+   "link": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-29T10:23:53.000Z",
+   "tags": []
+  },
+  {
+   "t": "Dólar hoy y dólar blue hoy minuto a minuto: a cuánto opera este martes 29 de diciembre",
+   "link": "https://www.ambito.com/finanzas/dolar-hoy-y-dolar-blue-hoy-minuto-minuto-cuanto-opera-este-martes-29-diciembre-n6360466",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-29T10:23:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Taylor Swift’s former Beverly Hills estate, where she wrote ‘1989,’ sells for $6.9 million",
+   "link": "https://www.marketwatch.com/story/taylor-swifts-former-beverly-hills-estate-where-she-wrote-1989-sells-for-6-9-million-6523fbca?mod=mw_rss_topstories",
+   "src": "MarketWatch",
+   "region": "US",
+   "fecha": "2026-12-29T10:03:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Singer Børns sells charming L.A. bungalow for $1.3 million, just 2 years after buying it",
+   "link": "https://www.marketwatch.com/story/singer-brns-sells-charming-l-a-bungalow-for-1-3-million-just-2-years-after-buying-it-7125ca41?mod=mw_rss_topstories",
+   "src": "MarketWatch",
+   "region": "US",
+   "fecha": "2026-12-29T10:01:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+   "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-29T09:55:34.000Z",
+   "tags": []
+  },
+  {
+   "t": "Debate en la Justicia: cuánto pueden perder los jubilados",
+   "link": "https://www.lanacion.com.ar/economia/debate-en-la-justicia-cuanto-pueden-perder-los-jubilados-nid29122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-29T09:50:17.000Z",
+   "tags": []
+  },
+  {
+   "t": "Treasury yields rise as investors await Fed Minutes",
+   "link": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-29T09:23:15.000Z",
+   "tags": [
+    "BONOS"
+   ]
+  },
+  {
+   "t": "ANSES: quiénes cobran hoy, martes 29 de diciembre de 2026",
+   "link": "https://www.infobae.com/economia/2026/12/29/anses-quienes-cobran-hoy-martes-29-de-diciembre-de-2026/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-29T09:00:01.000Z",
+   "tags": []
+  },
+  {
+   "t": "Vivir sin depender del sueldo: 3 formas de medir tu futura independencia financiera",
+   "link": "https://www.lanacion.com.ar/economia/vivir-sin-depender-del-sueldo-3-formas-de-medir-tu-futura-independencia-financiera-nid29122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-29T09:00:01.000Z",
+   "tags": []
+  },
+  {
+   "t": "Súper Niño: advierten que sus efectos se extenderán hasta mayo con tormentas severas, calores extremos e inundaciones",
+   "link": "https://www.lanacion.com.ar/economia/campo/super-nino-advierten-que-sus-efectos-se-extenderan-hasta-mayo-con-tormentas-severas-calores-extremos-nid29122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-29T09:00:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "El Gobierno extendió el régimen que exime a los colegios privados de pagar contribuciones patronales",
+   "link": "https://www.infobae.com/economia/2026/12/29/el-gobierno-extendio-el-regimen-que-exime-a-los-colegios-privados-de-pagar-contribuciones-patronales/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-29T07:34:02.000Z",
+   "tags": []
+  },
+  {
+   "t": "El Gobierno anunció que aplicará descuentos de hasta 25% en luz y gas para 2027: quiénes podrán acceder",
+   "link": "https://www.infobae.com/economia/2026/12/29/el-gobierno-anuncio-que-aplicara-descuentos-de-hasta-25-en-luz-y-gas-para-2027-quienes-podran-acceder/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-29T07:17:43.000Z",
+   "tags": []
+  },
+  {
+   "t": "El riesgo país aflojó, pero el mercado aún teme un default en 2028 y exige tasas del 16% ante las dudas electorales",
+   "link": "https://www.infobae.com/economia/2026/12/29/el-riesgo-pais-aflojo-pero-el-mercado-aun-teme-un-default-en-2028-y-exige-tasas-del-16-ante-las-dudas-electorales/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-29T05:58:35.000Z",
+   "tags": [
+    "BONOS"
+   ]
+  },
+  {
+   "t": "Un índice privado que mide precios semana a semana marcó en diciembre la inflación más baja en 13 años",
+   "link": "https://www.infobae.com/economia/2026/12/29/un-indice-privado-que-mide-precios-semana-a-semana-marco-en-diciembre-la-inflacion-mas-baja-en-13-anos/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-29T05:58:17.000Z",
+   "tags": []
+  },
+  {
+   "t": "Cuenta regresiva final: ya se termina la opción de pagar peajes en efectivo, pero habrá un esquema especial para ir a la Costa",
+   "link": "https://www.infobae.com/economia/2026/12/29/cuenta-regresiva-final-ya-se-termina-la-opcion-de-pagar-peajes-en-efectivo-pero-habra-un-esquema-especial-para-ir-a-la-costa/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-29T05:57:22.000Z",
+   "tags": []
+  },
+  {
+   "t": "Créditos hipotecarios: cuánto se necesita para comprar una vivienda y qué bancos ofrecen las cuotas iniciales más bajas",
+   "link": "https://www.infobae.com/economia/2026/12/29/creditos-hipotecarios-cuanto-se-necesita-para-comprar-una-vivienda-y-que-bancos-ofrecen-las-cuotas-iniciales-mas-bajas/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-29T05:57:15.000Z",
+   "tags": []
+  },
+  {
+   "t": "La Argentina termina el año con calma cambiaria y financiera pese a las dudas globales por una ley clave de EEUU",
+   "link": "https://www.infobae.com/economia/2026/12/29/la-argentina-termina-el-ano-con-calma-cambiaria-y-financiera-pese-a-las-dudas-globales-por-una-ley-clave-de-eeuu/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-29T05:57:08.000Z",
+   "tags": [
+    "BONOS"
+   ]
+  },
+  {
+   "t": "No importa terminar con la desigualdad de los ingresos, importa terminar con la pobreza",
+   "link": "https://www.infobae.com/opinion/2026/12/29/no-importa-terminar-con-la-desigualdad-de-los-ingresos-importa-terminar-con-la-pobreza/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2026-12-29T05:55:46.000Z",
+   "tags": []
+  },
+  {
+   "t": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+   "link": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-29T05:17:31.000Z",
+   "tags": []
+  },
+  {
+   "t": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
+   "link": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-29T04:42:42.000Z",
+   "tags": []
+  },
+  {
+   "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "src": "MarketWatch",
+   "region": "US",
+   "fecha": "2026-12-29T04:25:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Finanzas al día: novedades de bancos, inversiones y mercado de capitales",
+   "link": "https://www.ambito.com/economia/finanzas-al-dia-novedades-bancos-inversiones-y-mercado-capitales-n6335525",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-29T03:42:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "La presión impositiva cerraría 2026 un punto del PBI por debajo del nivel que recibió Javier Milei al asumir",
+   "link": "https://www.ambito.com/economia/la-presion-impositiva-cerraria-2026-un-punto-del-pbi-debajo-del-nivel-que-recibio-javier-milei-al-asumir-n6360341",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-29T03:11:00.000Z",
+   "tags": []
+  },
   {
    "t": "La economía de CABA cayó 2,5% interanual y entró en recesión técnica",
    "link": "https://www.ambito.com/economia/la-caba-cayo-25-interanual-y-entro-recesion-tecnica-n6360444",
@@ -23,22 +424,6 @@
    "src": "Ámbito",
    "region": "AR",
    "fecha": "2026-12-29T02:51:31.000Z",
-   "tags": []
-  },
-  {
-   "t": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
-   "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-29T02:47:37.000Z",
-   "tags": []
-  },
-  {
-   "t": "We fear our 401(k) will run out — so why do we treat our paychecks as infinite?",
-   "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-   "src": "MarketWatch",
-   "region": "US",
-   "fecha": "2026-12-29T02:39:00.000Z",
    "tags": []
   },
   {
@@ -96,35 +481,11 @@
    ]
   },
   {
-   "t": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
-   "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-   "src": "MarketWatch",
-   "region": "US",
-   "fecha": "2026-12-29T01:15:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
-   "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-29T01:13:25.000Z",
-   "tags": []
-  },
-  {
    "t": "Sound smart this holiday season with these conversation starters around AI, wealth and more",
    "link": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
    "src": "MarketWatch",
    "region": "US",
    "fecha": "2026-12-29T00:50:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
-   "link": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-29T00:21:14.000Z",
    "tags": []
   },
   {
@@ -141,22 +502,6 @@
    "src": "La Nación",
    "region": "AR",
    "fecha": "2026-12-28T23:16:36.000Z",
-   "tags": []
-  },
-  {
-   "t": "Pagos de Anses: a cuánto llega la PUAM en enero de 2027 con el aumento",
-   "link": "https://www.lanacion.com.ar/economia/pagos-de-anses-a-cuanto-llega-la-puam-en-enero-de-2027-con-el-aumento-nid28122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-28T23:01:59.000Z",
-   "tags": []
-  },
-  {
-   "t": "Paritaria de servicio doméstico: cuánto cobran en enero de 2027",
-   "link": "https://www.lanacion.com.ar/economia/paritaria-de-servicio-domestico-cuanto-cobran-en-enero-de-2027-nid28122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-28T22:59:37.000Z",
    "tags": []
   },
   {
@@ -225,14 +570,6 @@
    "src": "MarketWatch",
    "region": "US",
    "fecha": "2026-12-28T20:59:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
-   "link": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
-   "src": "MarketWatch",
-   "region": "US",
-   "fecha": "2026-12-28T20:55:00.000Z",
    "tags": []
   },
   {
@@ -316,14 +653,6 @@
    "tags": []
   },
   {
-   "t": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
-   "link": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-28T19:49:20.000Z",
-   "tags": []
-  },
-  {
    "t": "Las ventas en supermercados subieron por primera vez desde mayo, pero cerrarían el año en rojo",
    "link": "https://www.lanacion.com.ar/economia/las-ventas-en-supermercados-subieron-por-primera-vez-desde-mayo-pero-cerrarian-el-ano-en-rojo-nid28122026/",
    "src": "La Nación",
@@ -354,16 +683,6 @@
    "region": "AR",
    "fecha": "2026-12-28T19:32:30.000Z",
    "tags": []
-  },
-  {
-   "t": "The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better.",
-   "link": "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories",
-   "src": "MarketWatch",
-   "region": "US",
-   "fecha": "2026-12-28T19:31:00.000Z",
-   "tags": [
-    "SPY"
-   ]
   },
   {
    "t": "La inflación de diciembre podría ser la más baja para ese mes en diez años",
@@ -424,14 +743,6 @@
    "tags": []
   },
   {
-   "t": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
-   "link": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
-   "src": "MarketWatch",
-   "region": "US",
-   "fecha": "2026-12-28T19:15:00.000Z",
-   "tags": []
-  },
-  {
    "t": "Dólar blue hoy: a cuánto opera este lunes 28 de diciembre",
    "link": "https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-opera-este-lunes-28-diciembre-n6360096",
    "src": "Ámbito",
@@ -466,6 +777,14 @@
    "tags": []
   },
   {
+   "t": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+   "link": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-28T18:31:18.000Z",
+   "tags": []
+  },
+  {
    "t": "El Gobierno le pidió explicaciones a Meta por las restricciones a otras IA en WhatsApp",
    "link": "https://www.lanacion.com.ar/economia/el-gobierno-le-pidio-explicaciones-a-meta-por-las-restricciones-a-otras-ia-en-whatsapp-nid28122026/",
    "src": "La Nación",
@@ -482,14 +801,6 @@
    "tags": [
     "BONOS"
    ]
-  },
-  {
-   "t": "It’s not just chips — how new controls on exports to China could hit the broader AI trade",
-   "link": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
-   "src": "MarketWatch",
-   "region": "US",
-   "fecha": "2026-12-28T18:13:00.000Z",
-   "tags": []
   },
   {
    "t": "El Niño: las inundaciones obligan a trasladar miles de animales",
@@ -524,27 +835,11 @@
    "tags": []
   },
   {
-   "t": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
-   "link": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
-   "src": "MarketWatch",
-   "region": "US",
-   "fecha": "2026-12-28T17:45:00.000Z",
-   "tags": []
-  },
-  {
    "t": "Dólar hoy y dólar blue hoy minuto a minuto: a cuánto opera este lunes 28 de diciembre",
    "link": "https://www.ambito.com/finanzas/dolar-hoy-y-dolar-blue-hoy-minuto-minuto-cuanto-opera-este-lunes-28-diciembre-n6360106",
    "src": "Ámbito",
    "region": "AR",
    "fecha": "2026-12-28T17:44:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "La presión impositiva cerraría 2026 un punto del PBI por debajo del nivel que recibió Javier Milei al asumir",
-   "link": "https://www.ambito.com/economia/la-presion-impositiva-cerraria-2026-un-punto-del-pbi-debajo-del-nivel-que-recibio-javier-milei-al-asumir-n6360341",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-28T17:40:00.000Z",
    "tags": []
   },
   {
@@ -884,62 +1179,6 @@
    "tags": []
   },
   {
-   "t": "A cuánto llega la jubilación mínima en enero de 2027",
-   "link": "https://www.lanacion.com.ar/economia/a-cuanto-llega-la-jubilacion-minima-en-enero-de-2027-nid23122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-28T12:29:38.000Z",
-   "tags": []
-  },
-  {
-   "t": "PNC de Anses: cuál es el monto de las Pensiones No Contributivas en enero de 2027",
-   "link": "https://www.lanacion.com.ar/economia/pnc-de-anses-cual-es-el-monto-de-las-pensiones-no-contributivas-en-enero-de-2027-nid22122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-28T12:29:36.000Z",
-   "tags": []
-  },
-  {
-   "t": "Aumenta la AUH: de cuánto es la la Asignación Universal por Hijo en enero 2027",
-   "link": "https://www.lanacion.com.ar/economia/aumenta-la-auh-de-cuanto-es-la-la-asignacion-universal-por-hijo-en-enero-2027-nid20122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-28T12:29:33.000Z",
-   "tags": []
-  },
-  {
-   "t": "Jubilaciones de Anses: cuánto cobro en enero 2027 con el aumento y el bono",
-   "link": "https://www.lanacion.com.ar/economia/jubilaciones-de-anses-cuanto-cobro-en-enero-2027-con-el-aumento-y-el-bono-nid16122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-28T12:29:30.000Z",
-   "tags": []
-  },
-  {
-   "t": "Monto de la Asignación Universal por Hijo: de cuánto es la AUH en enero 2027, con el aumento oficial",
-   "link": "https://www.lanacion.com.ar/economia/monto-de-la-asignacion-universal-por-hijo-de-cuanto-es-la-auh-en-enero-2027-con-el-aumento-oficial-nid17122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-28T12:29:29.000Z",
-   "tags": []
-  },
-  {
-   "t": "Cuánto gana el personal de la Gendarmería Nacional Argentina en enero de 2027",
-   "link": "https://www.lanacion.com.ar/economia/cuanto-gana-el-personal-de-la-gendarmeria-nacional-argentina-en-enero-de-2027-nid24122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-28T12:29:21.000Z",
-   "tags": []
-  },
-  {
-   "t": "Cuáles son las nuevas escalas del monotributo 2027",
-   "link": "https://www.lanacion.com.ar/economia/cuales-son-las-nuevas-escalas-del-monotributo-2027-nid22122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-28T12:27:39.000Z",
-   "tags": []
-  },
-  {
    "t": "Donald Trump carga contra la Fed y la acusa de ser \"el mayor y más peligroso enemigo\" de EEUU",
    "link": "https://www.ambito.com/economia/donald-trump-carga-contra-la-fed-y-la-acusa-ser-el-mayor-y-mas-peligroso-enemigo-eeuu-n6360135",
    "src": "Ámbito",
@@ -993,242 +1232,6 @@
    "src": "iProfesional",
    "region": "AR",
    "fecha": "2026-12-28T10:02:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Salarios vs inflación: qué gremios ganaron y cuáles perdieron poder adquisitivo en 2026",
-   "link": "https://www.ambito.com/economia/salarios-vs-inflacion-que-gremios-ganaron-y-cuales-perdieron-poder-adquisitivo-2026-n6360011",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-28T10:00:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "De cuánto será la PUAM de ANSES en enero 2027",
-   "link": "https://www.infobae.com/economia/2026/12/28/de-cuanto-sera-la-puam-de-anses-en-enero-2027/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-28T09:19:35.000Z",
-   "tags": []
-  },
-  {
-   "t": "ANSES: quiénes cobran hoy, lunes 28 de diciembre de 2026",
-   "link": "https://www.infobae.com/economia/2026/12/28/anses-quienes-cobran-hoy-lunes-28-de-diciembre-de-2026/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-28T09:18:43.000Z",
-   "tags": []
-  },
-  {
-   "t": "Retenciones: ¿menos impuestos, más producción o simplemente mejor clima?",
-   "link": "https://www.lanacion.com.ar/economia/campo/retenciones-menos-impuestos-mas-produccion-o-simplemente-mejor-clima-nid28122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-28T09:00:01.000Z",
-   "tags": []
-  },
-  {
-   "t": "La nueva ley laboral avanza entre escollos institucionales",
-   "link": "https://www.lanacion.com.ar/economia/la-nueva-ley-laboral-avanza-entre-escollos-institucionales-nid28122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-28T09:00:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Para el pago de enero, el Gobierno descarta utilizar el swap con China y también otros USD 300 millones que llegan este lunes",
-   "link": "https://www.infobae.com/economia/2026/12/28/para-el-pago-de-enero-el-gobierno-descarta-utilizar-el-swap-con-china-y-tambien-otros-usd-300-millones-que-llegan-este-lunes/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-28T06:17:41.000Z",
-   "tags": []
-  },
-  {
-   "t": "El consumo masivo siguió en caída en noviembre: retrocedió 6,7% anual y los kioscos fueron los más golpeados",
-   "link": "https://www.infobae.com/economia/2026/12/28/el-consumo-masivo-siguio-en-caida-en-noviembre-retrocedio-67-anual-y-los-kioscos-fueron-los-mas-golpeados/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-28T06:17:20.000Z",
-   "tags": []
-  },
-  {
-   "t": "La inflación de diciembre viene con subas moderadas en alimentos, pero el dato anual sería casi igual al de 2025",
-   "link": "https://www.infobae.com/economia/2026/12/28/la-inflacion-de-diciembre-viene-con-subas-moderadas-en-alimentos-pero-el-dato-anual-seria-casi-igual-al-de-2025/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-28T06:17:02.000Z",
-   "tags": []
-  },
-  {
-   "t": "Las consultoras, más optimistas sobre la economía en 2027: consideran que bajó el riesgo electoral",
-   "link": "https://www.infobae.com/economia/2026/12/28/las-consultoras-mas-optimistas-sobre-la-economia-en-2027-consideran-que-bajo-el-riesgo-electoral/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-28T06:16:26.000Z",
-   "tags": []
-  },
-  {
-   "t": "El crecimiento de la India y el mercado chino: ¿dónde están las mejores oportunidades para la Argentina?",
-   "link": "https://www.infobae.com/economia/2026/12/28/el-crecimiento-de-la-india-y-el-mercado-chino-donde-estan-las-mejores-oportunidades-para-la-argentina/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-28T06:16:08.000Z",
-   "tags": []
-  },
-  {
-   "t": "How the world’s super rich are investing in 2027 — and what they’re avoiding",
-   "link": "https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-28T06:00:01.000Z",
-   "tags": []
-  },
-  {
-   "t": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
-   "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-28T03:51:54.000Z",
-   "tags": []
-  },
-  {
-   "t": "Dólar hoy: a cuánto cotiza este lunes 28 de diciembre",
-   "link": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-lunes-28-diciembre-n6360095",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-28T03:02:15.000Z",
-   "tags": []
-  },
-  {
-   "t": "Con ayuda de China, Wall Street desactiva las alarmas y celebra las fiestas por anticipado",
-   "link": "https://www.ambito.com/economia/con-ayuda-beijing-wall-street-desactiva-las-alarmas-y-celebra-las-fiestas-anticipado-n6360054",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-28T03:00:00.000Z",
-   "tags": [
-    "SPY"
-   ]
-  },
-  {
-   "t": "Japan’s megabanks are betting billions on India’s credit boom",
-   "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-28T02:01:54.000Z",
-   "tags": []
-  },
-  {
-   "t": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
-   "link": "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-28T01:54:58.000Z",
-   "tags": []
-  },
-  {
-   "t": "“Que nadie se quede afuera”: por US$60, una empresa ofrece un maíz a quienes perdieron todo por las fuertes tormentas",
-   "link": "https://www.lanacion.com.ar/economia/campo/que-nadie-se-quede-afuera-por-us60-una-empresa-ofrece-un-maiz-a-quienes-perdieron-todo-por-las-nid27122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-27T23:00:23.000Z",
-   "tags": []
-  },
-  {
-   "t": "Cuáles fueron las cuatro etapas por las que pasó la economía en tres años de gobierno de Milei",
-   "link": "https://www.infobae.com/economia/2026/12/27/cuales-fueron-las-cuatro-etapas-por-las-que-paso-la-economia-en-tres-anos-de-gobierno-de-milei/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-27T22:26:47.000Z",
-   "tags": []
-  },
-  {
-   "t": "Se crearon más de 100.000 puestos por la reforma laboral, pero no alcanzó a compensar la caída del empleo privado formal",
-   "link": "https://www.lanacion.com.ar/economia/se-crearon-mas-de-100000-puestos-por-la-reforma-laboral-pero-no-alcanzo-a-compensar-la-caida-del-nid27122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-27T22:18:36.000Z",
-   "tags": []
-  },
-  {
-   "t": "Dólar vs actividad: ¿la estabilidad cambiaria le pondrá límites al crecimiento económico en el año electoral?",
-   "link": "https://www.infobae.com/economia/2026/12/27/dolar-vs-actividad-la-estabilidad-cambiaria-le-pondra-limites-al-crecimiento-economico-en-el-ano-electoral/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-27T19:34:30.000Z",
-   "tags": []
-  },
-  {
-   "t": "El crédito al campo alcanzó un récord de $8,3 billones y la dolarización del financiamiento es la más alta en 25 años",
-   "link": "https://www.ambito.com/campo/el-credito-al-alcanzo-un-record-83-billones-y-la-dolarizacion-del-financiamiento-es-la-mas-alta-25-anos-n6360026",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-27T18:59:51.000Z",
-   "tags": []
-  },
-  {
-   "t": "El INDEC publicará tres informes clave para medir la evolución del consumo en Argentina",
-   "link": "https://www.ambito.com/economia/el-indec-publicara-tres-informes-clave-medir-la-evolucion-del-consumo-argentina-n6360025",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-27T18:51:23.000Z",
-   "tags": []
-  },
-  {
-   "t": "Elon Musk vs Jeff Bezos, carrera de satélites en la nueva economía espacial",
-   "link": "https://www.infobae.com/economia/2026/12/27/elon-musk-vs-jeff-bezos-carrera-de-satelites-en-la-nueva-economia-espacial/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-27T17:50:47.000Z",
-   "tags": []
-  },
-  {
-   "t": "Empleados de una fábrica cordobesa de tractores pasaron Navidad en la empresa y enviados chinos visitaron un parque industrial cercano",
-   "link": "https://www.infobae.com/economia/2026/12/27/empleados-de-una-fabrica-cordobesa-de-tractores-pasaron-navidad-en-la-empresa-y-enviados-chinos-visitaron-un-parque-industrial-cercano/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-27T17:43:31.000Z",
-   "tags": []
-  },
-  {
-   "t": "Morgan Stanley anticipa otro año alcista para Wall Street: cuánto podría subir el S&P 500 en 2027",
-   "link": "https://www.ambito.com/finanzas/morgan-stanley-anticipa-otro-ano-alcista-wall-street-cuanto-podria-subir-el-sp-500-2027-n6360002",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-27T17:18:00.000Z",
-   "tags": [
-    "SPY"
-   ]
-  },
-  {
-   "t": "Primera inversión en 2027: todo lo que tenés que saber sobre el plazo fijo",
-   "link": "https://www.ambito.com/economia/primera-inversion-2027-todo-lo-que-tenes-que-saber-el-plazo-fijo-n6359187",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-27T17:00:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Impulsada por Vaca Muerta, Neuquén mejoró la calificación crediticia y consolidó su posición financiera",
-   "link": "https://www.ambito.com/finanzas/impulsada-vaca-muerta-neuquen-mejoro-la-calificacion-crediticia-y-consolido-su-posicion-financiera-n6359997",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-27T16:21:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Radiografía del cuentapropismo: cómo se trabaja y cuánto se gana en una de las modalidades laborales que más creció en la Argentina",
-   "link": "https://www.infobae.com/economia/2026/12/27/radiografia-del-cuentapropismo-como-se-trabaja-y-cuanto-se-gana-en-una-de-las-modalidades-laborales-que-mas-crecio-en-la-argentina/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-27T15:41:14.000Z",
-   "tags": []
-  },
-  {
-   "t": "El peso argentino fue la cuarta moneda emergente con peor desempeño en 2026",
-   "link": "https://www.iprofesional.com/finanzas/473406-el-peso-argentino-fue-la-cuarta-moneda-emergente-con-peor-desempeno-en-2026",
-   "src": "iProfesional",
-   "region": "AR",
-   "fecha": "2026-12-27T15:12:00.000Z",
    "tags": []
   }
  ]
