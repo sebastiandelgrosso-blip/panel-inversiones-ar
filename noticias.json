@@ -1,12 +1,141 @@
 {
- "actualizado": "2026-12-31T20:11:24.335Z",
+ "actualizado": "2027-01-01T01:38:07.688Z",
  "items": [
+  {
+   "t": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+   "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+   "src": "MarketWatch",
+   "region": "US",
+   "fecha": "2026-12-31T23:45:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+   "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+   "src": "MarketWatch",
+   "region": "US",
+   "fecha": "2026-12-31T23:31:00.000Z",
+   "tags": [
+    "WMT"
+   ]
+  },
+  {
+   "t": "Trump hikes Canada auto tariffs to 35%",
+   "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-31T23:22:08.000Z",
+   "tags": []
+  },
   {
    "t": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
    "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
    "src": "MarketWatch",
    "region": "US",
-   "fecha": "2026-12-31T20:00:00.000Z",
+   "fecha": "2026-12-31T23:15:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+   "link": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
+   "src": "MarketWatch",
+   "region": "US",
+   "fecha": "2026-12-31T23:07:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Wall Street cerró en rojo tras repunte del petróleo y rendimientos de bonos en la última rueda del año",
+   "link": "https://www.ambito.com/finanzas/wall-street-retrocede-la-ultima-rueda-del-ano-la-disparada-del-petroleo-y-los-nuevos-aranceles-eeuu-n6361427",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-31T22:03:00.000Z",
+   "tags": [
+    "SPY",
+    "BONOS"
+   ]
+  },
+  {
+   "t": "Las acciones argentinas operaron con volatilidad en Wall Street y cerraron un año de bajas",
+   "link": "https://www.ambito.com/finanzas/las-acciones-argentinas-operan-volatilidad-wall-street-y-cierran-un-ano-bajas-n6361575",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-31T21:55:00.000Z",
+   "tags": [
+    "SPY"
+   ]
+  },
+  {
+   "t": "Ciberataque y bloqueo de tarjetas de crédito: qué deben hacer los usuarios afectados",
+   "link": "https://www.ambito.com/finanzas/ciberataque-y-bloqueo-tarjetas-credito-que-deben-hacer-los-usuarios-afectados-n6361584",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-31T21:20:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+   "link": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-31T21:18:13.000Z",
+   "tags": []
+  },
+  {
+   "t": "Tenebris Somnia: cómo es el multipremiado juego argentino de terror que combina pixel art con actores reales",
+   "link": "https://www.lanacion.com.ar/tecnologia/tenebris-somnia-como-es-el-multipremiado-juego-argentino-de-terror-que-combina-pixel-art-con-actores-nid31122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-31T21:00:01.000Z",
+   "tags": []
+  },
+  {
+   "t": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
+   "link": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories",
+   "src": "MarketWatch",
+   "region": "US",
+   "fecha": "2026-12-31T20:59:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Qué hacer si tu tarjeta de crédito quedó bloqueada por el ciberataque a Prisma",
+   "link": "https://www.lanacion.com.ar/tecnologia/que-hacer-si-tu-tarjeta-de-credito-quedo-bloqueada-por-el-hackeo-a-prisma-nid31122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-31T20:57:19.000Z",
+   "tags": []
+  },
+  {
+   "t": "Ciberataque en el sistema financiero: bloquean miles de tarjetas de crédito de distintos bancos tras hackeo",
+   "link": "https://www.ambito.com/finanzas/ciberataque-el-sistema-financiero-bloquean-miles-tarjetas-credito-distintos-bancos-hackeo-n6361580",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2026-12-31T20:56:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Un ciberataque a Prisma obligó a bloquear miles de tarjetas de crédito Visa, Mastercard y American Express en la Argentina",
+   "link": "https://www.lanacion.com.ar/economia/un-ciberataque-a-prisma-obligo-a-bloquear-miles-de-tarjetas-de-credito-visa-mastercard-y-american-nid31122026/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2026-12-31T20:47:15.000Z",
+   "tags": []
+  },
+  {
+   "t": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
+   "link": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
+   "src": "MarketWatch",
+   "region": "US",
+   "fecha": "2026-12-31T20:35:00.000Z",
+   "tags": [
+    "NVDA"
+   ]
+  },
+  {
+   "t": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+   "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+   "src": "CNBC",
+   "region": "US",
+   "fecha": "2026-12-31T20:07:56.000Z",
    "tags": []
   },
   {
@@ -72,16 +201,6 @@
    "region": "US",
    "fecha": "2026-12-31T19:21:00.000Z",
    "tags": []
-  },
-  {
-   "t": "Wall Street cae con fuerza al cierre del año por la disparada del petróleo y los nuevos aranceles de EEUU",
-   "link": "https://www.ambito.com/finanzas/wall-street-retrocede-la-ultima-rueda-del-ano-la-disparada-del-petroleo-y-los-nuevos-aranceles-eeuu-n6361427",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-31T19:20:00.000Z",
-   "tags": [
-    "SPY"
-   ]
   },
   {
    "t": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este jueves 31 de diciembre",
@@ -156,14 +275,6 @@
    "tags": []
   },
   {
-   "t": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-   "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-   "src": "MarketWatch",
-   "region": "US",
-   "fecha": "2026-12-31T18:15:00.000Z",
-   "tags": []
-  },
-  {
    "t": "Hackeo a Prisma: cómo reclamar paso a paso si detectás compras desconocidas en tu tarjeta",
    "link": "https://www.iprofesional.com/finanzas/473901-hackeo-prisma-como-recuperar-dinero-proteger-tarjeta-ciberataque",
    "src": "iProfesional",
@@ -188,29 +299,11 @@
    "tags": []
   },
   {
-   "t": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-   "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-   "src": "MarketWatch",
+   "t": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+   "link": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
+   "src": "CNBC",
    "region": "US",
-   "fecha": "2026-12-31T18:00:00.000Z",
-   "tags": [
-    "WMT"
-   ]
-  },
-  {
-   "t": "Want to work less but not ready to retire? Here’s how to make the shift.",
-   "link": "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories",
-   "src": "MarketWatch",
-   "region": "US",
-   "fecha": "2026-12-31T17:57:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "My husband, 62, wants to retire and take a trip to Japan. Is it wrong to ask him to wait?",
-   "link": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
-   "src": "MarketWatch",
-   "region": "US",
-   "fecha": "2026-12-31T17:45:00.000Z",
+   "fecha": "2026-12-31T17:45:33.000Z",
    "tags": []
   },
   {
@@ -237,14 +330,6 @@
    "src": "Infobae",
    "region": "AR",
    "fecha": "2026-12-31T17:37:08.000Z",
-   "tags": []
-  },
-  {
-   "t": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
-   "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-   "src": "MarketWatch",
-   "region": "US",
-   "fecha": "2026-12-31T17:30:00.000Z",
    "tags": []
   },
   {
@@ -868,14 +953,6 @@
    "tags": []
   },
   {
-   "t": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
-   "link": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-30T22:21:39.000Z",
-   "tags": []
-  },
-  {
    "t": "Un 2026 bursátil para el olvido: el Merval se hundió 25% en dólares, los ADRs hasta 54% y el riesgo país saltó 40%",
    "link": "https://www.ambito.com/finanzas/los-bonos-operan-estables-y-el-riesgo-pais-supera-los-800-puntos-la-ultima-rueda-del-ano-n6360918",
    "src": "Ámbito",
@@ -984,16 +1061,6 @@
    ]
   },
   {
-   "t": "Short-term Treasury yields inch lower as investors assess Fed minutes",
-   "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-30T21:17:47.000Z",
-   "tags": [
-    "BONOS"
-   ]
-  },
-  {
    "t": "El año cerró con desplome de acciones y bonos con fuertes subas: en qué invertir en 2027",
    "link": "https://www.iprofesional.com/finanzas/473817-en-que-invertir-en-2027-tras-desplome-de-acciones-de-hasta-47-por-ciento",
    "src": "iProfesional",
@@ -1044,14 +1111,6 @@
    "tags": []
   },
   {
-   "t": "Dólar blue hoy: a cuánto cerró este miércoles 30 de diciembre",
-   "link": "https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-cerro-este-miercoles-30-diciembre-n6361158",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-30T20:45:00.000Z",
-   "tags": []
-  },
-  {
    "t": "La compra de dólares volvió a crecer: 1,8 millones de argentinos adquirieron US$4106 millones",
    "link": "https://www.lanacion.com.ar/economia/la-compra-de-dolares-volvio-a-crecer-18-millones-de-argentinos-adquirieron-us4106-millones-nid30122026/",
    "src": "La Nación",
@@ -1083,14 +1142,6 @@
    "src": "Infobae",
    "region": "AR",
    "fecha": "2026-12-30T20:13:29.000Z",
-   "tags": []
-  },
-  {
-   "t": "El dólar blue trepó casi $190 en el año, más que el oficial y el MEP, pero menos que el CCL",
-   "link": "https://www.ambito.com/finanzas/el-dolar-blue-trepo-casi-190-el-ano-mas-que-el-oficial-y-el-mep-pero-menos-que-el-ccl-n6361163",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-30T20:10:00.000Z",
    "tags": []
   },
   {
@@ -1197,54 +1248,6 @@
    "src": "La Nación",
    "region": "AR",
    "fecha": "2026-12-30T19:11:13.000Z",
-   "tags": []
-  },
-  {
-   "t": "El dólar oficial subió apenas 12% en 2026, menos de la mitad respecto de la inflación anual estimada",
-   "link": "https://www.ambito.com/finanzas/dolar-el-mercado-afronta-la-ultima-rueda-del-ano-calma-y-la-mirada-puesta-las-elecciones-2027-n6360838",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-30T19:10:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "El dólar subió 12% en 2026: perdió contra la inflación y quedó a 400 pesos del techo de las bandas",
-   "link": "https://www.infobae.com/economia/2026/12/30/el-dolar-subio-12-en-2026-perdio-contra-la-inflacion-y-quedo-a-400-pesos-del-techo-de-las-bandas/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-30T19:09:58.000Z",
-   "tags": []
-  },
-  {
-   "t": "El BCRA no fijó un objetivo de compra de divisas para 2027 y explicó por qué la economía creció menos de lo esperado",
-   "link": "https://www.infobae.com/economia/2026/12/30/el-bcra-no-fijo-un-objetivo-de-compra-de-divisas-para-2027-y-explico-por-que-la-economia-crecio-menos-de-lo-esperado/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-30T19:04:45.000Z",
-   "tags": []
-  },
-  {
-   "t": "El Banco Central presentó su plan para 2027 sin precisar cuánto ni a qué ritmo comprará dólares en el año electoral",
-   "link": "https://www.lanacion.com.ar/economia/el-banco-central-presento-su-plan-para-2027-sin-precisar-cuanto-ni-a-que-ritmo-comprara-dolares-en-nid30122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-30T18:56:55.000Z",
-   "tags": []
-  },
-  {
-   "t": "El BCRA anticipó su estrategia para 2027 y reveló qué hará con el dólar y las reservas",
-   "link": "https://www.iprofesional.com/economia/473801-el-bcra-anticipo-su-estrategia-para-2027-y-revelo-que-hara-con-el-dolar-y-las-reservas",
-   "src": "iProfesional",
-   "region": "AR",
-   "fecha": "2026-12-30T18:54:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Dólar en el año electoral: el BCRA ratificó las bandas cambiarias, pero evitó fijar una meta de compras",
-   "link": "https://www.ambito.com/economia/dolar-el-ano-electoral-el-bcra-ratifico-las-bandas-cambiarias-pero-evito-fijar-una-meta-compras-n6361127",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-30T18:52:00.000Z",
    "tags": []
   }
  ]
