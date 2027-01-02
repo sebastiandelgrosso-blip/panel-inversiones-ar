@@ -1,17 +1,142 @@
 {
- "actualizado": "2027-01-01T18:07:57.169Z",
+ "actualizado": "2027-01-02T00:06:44.051Z",
  "items": [
   {
-   "t": "6 stocks that look attractive because they are beaten down by tax-loss selling",
-   "link": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
-   "src": "MarketWatch",
+   "t": "Trump says the U.S. has launched airstrikes against Iran",
+   "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+   "src": "CNBC",
    "region": "US",
-   "fecha": "2027-01-01T18:04:00.000Z",
+   "fecha": "2027-01-02T00:06:15.000Z",
+   "tags": []
+  },
+  {
+   "t": "Qué deben hacer los afectados por el ciberataque que bloqueó miles de tarjetas de crédito en la Argentina",
+   "link": "https://www.lanacion.com.ar/economia/que-deben-hacer-los-afectados-por-el-ciberataque-que-bloqueo-miles-de-tarjetas-de-credito-en-la-nid01012027/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2027-01-01T22:34:48.000Z",
+   "tags": []
+  },
+  {
+   "t": "Las importaciones de China ganan terreno: las compras de autos crecieron más de 1.600% desde 2023",
+   "link": "https://www.ambito.com/economia/las-importaciones-china-ganan-terreno-las-compras-autos-crecieron-mas-1600-2023-n6361735",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2027-01-01T21:54:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "“Enorme potencial”: una cadena de alimentos de Vietnam empezó a comprar mozzarella de una pyme argentina",
+   "link": "https://www.lanacion.com.ar/economia/campo/enorme-potencial-una-cadena-de-alimentos-de-vietnam-empezo-a-comprar-mozzarella-de-una-pyme-nid01012027/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2027-01-01T21:16:43.000Z",
+   "tags": []
+  },
+  {
+   "t": "Sin un “plan platita”, el Gobierno apuesta al repunte de uno de los principales motores económicos para impulsar la actividad",
+   "link": "https://www.infobae.com/economia/2027/01/01/sin-un-plan-platita-el-gobierno-apuesta-al-repunte-de-uno-de-los-principales-motores-economicos-para-impulsar-la-actividad/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2027-01-01T21:10:37.000Z",
+   "tags": []
+  },
+  {
+   "t": "Los bancos esperan ruido político, tensión con el dólar y más ciberataques",
+   "link": "https://www.lanacion.com.ar/economia/los-bancos-esperan-ruido-politico-tension-con-el-dolar-y-mas-ciberataques-nid01012027/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2027-01-01T21:01:03.000Z",
+   "tags": []
+  },
+  {
+   "t": "Nvidia se hundió 28% en Wall Street durante 2026 y registró su peor pérdida en cuatro años",
+   "link": "https://www.ambito.com/finanzas/nvidia-se-hundio-28-wall-street-2026-y-registro-su-peor-perdida-cuatro-anos-n6361719",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2027-01-01T20:33:00.000Z",
+   "tags": [
+    "NVDA",
+    "SPY"
+   ]
+  },
+  {
+   "t": "De la abogacía a buscar agua: el hombre que sigue las señales de una cinta de acero",
+   "link": "https://www.lanacion.com.ar/economia/campo/de-la-abogacia-a-buscar-agua-el-hombre-que-sigue-las-senales-de-una-cinta-de-acero-nid01012027/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2027-01-01T20:31:49.000Z",
    "tags": []
   },
   {
    "t": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
    "link": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
+   "src": "MarketWatch",
+   "region": "US",
+   "fecha": "2027-01-01T20:30:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Qué se sabe del hackeo que obligó a bloquear miles de tarjetas de crédito en la Argentina",
+   "link": "https://www.lanacion.com.ar/economia/que-se-sabe-del-hackeo-que-obligo-a-bloquear-miles-de-tarjetas-de-credito-en-la-argentina-nid01012027/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2027-01-01T20:23:58.000Z",
+   "tags": []
+  },
+  {
+   "t": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este viernes 1 de enero",
+   "link": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid01012027/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2027-01-01T20:20:37.000Z",
+   "tags": []
+  },
+  {
+   "t": "Ciberataque a Prisma: qué se sabe del hackeo que puso en alerta al sistema financiero",
+   "link": "https://www.ambito.com/finanzas/ciberataque-prisma-que-se-sabe-del-hackeo-que-puso-alerta-al-sistema-financiero-n6361718",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2027-01-01T20:08:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Es uno de los instrumentos en pesos más rendidores contra la inflación y su uso se multiplicó en 2026: cómo funciona",
+   "link": "https://www.infobae.com/economia/2027/01/01/es-uno-de-los-instrumentos-en-pesos-mas-rendidores-contra-la-inflacion-y-su-uso-se-multiplico-en-2026-como-funciona/",
+   "src": "Infobae",
+   "region": "AR",
+   "fecha": "2027-01-01T19:52:30.000Z",
+   "tags": []
+  },
+  {
+   "t": "Garante a la carta: Nación avaló US$2150 millones de deuda de diez provincias, con Neuquén a la cabeza y Buenos Aires afuera",
+   "link": "https://www.lanacion.com.ar/economia/garante-a-la-carta-nacion-avalo-us2150-millones-de-deuda-de-diez-provincias-con-neuquen-a-la-cabeza-nid01012027/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2027-01-01T19:41:38.000Z",
+   "tags": []
+  },
+  {
+   "t": "Dólar: a cuánto puede llegar la divisa en enero sin que intervenga el Gobierno tras la demanda récord de noviembre",
+   "link": "https://www.ambito.com/finanzas/dolar-cuanto-puede-llegar-la-divisa-enero-que-intervenga-el-gobierno-la-demanda-record-noviembre-n6361700",
+   "src": "Ámbito",
+   "region": "AR",
+   "fecha": "2027-01-01T18:34:00.000Z",
+   "tags": []
+  },
+  {
+   "t": "Las elecciones, el evento de 2027 para los mercados: por qué preocupa el bolsillo",
+   "link": "https://www.lanacion.com.ar/economia/las-elecciones-el-evento-de-2027-para-los-mercados-por-que-preocupa-el-bolsillo-nid01012027/",
+   "src": "La Nación",
+   "region": "AR",
+   "fecha": "2027-01-01T18:05:22.000Z",
+   "tags": [
+    "BONOS"
+   ]
+  },
+  {
+   "t": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+   "link": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
    "src": "MarketWatch",
    "region": "US",
    "fecha": "2027-01-01T18:04:00.000Z",
@@ -23,14 +148,6 @@
    "src": "MarketWatch",
    "region": "US",
    "fecha": "2027-01-01T18:00:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este viernes 1 de enero",
-   "link": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid01012027/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2027-01-01T17:58:47.000Z",
    "tags": []
   },
   {
@@ -96,14 +213,6 @@
    ]
   },
   {
-   "t": "Qué deben hacer los afectados por el ciberataque que bloqueó miles de tarjetas de crédito en la Argentina",
-   "link": "https://www.lanacion.com.ar/economia/que-deben-hacer-los-afectados-por-el-ciberataque-que-bloqueo-miles-de-tarjetas-de-credito-en-la-nid01012027/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2027-01-01T16:44:06.000Z",
-   "tags": []
-  },
-  {
    "t": "Con un cambio en la matriz productiva, 2027 se encamina hacia un nuevo récord de exportaciones",
    "link": "https://www.lanacion.com.ar/economia/con-un-cambio-en-la-matriz-productiva-2027-se-encamina-hacia-un-nuevo-record-de-exportaciones-nid01012027/",
    "src": "La Nación",
@@ -146,7 +255,7 @@
    "tags": []
   },
   {
-   "t": "Arranca la baja de retenciones gradual para el campo: el costo fiscal superará los u$s1,6 millones en dos años",
+   "t": "Arranca la baja de retenciones gradual para el campo: el costo fiscal superará los u$s1.600 millones en dos años",
    "link": "https://www.ambito.com/economia/arranca-la-baja-retenciones-gradual-el-campo-el-costo-fiscal-superara-los-us16-millones-dos-anos-n6361662",
    "src": "Ámbito",
    "region": "AR",
@@ -167,14 +276,6 @@
    "src": "La Nación",
    "region": "AR",
    "fecha": "2027-01-01T15:08:55.000Z",
-   "tags": []
-  },
-  {
-   "t": "Qué se sabe del hackeo que obligó a bloquear miles de tarjetas de crédito en la Argentina",
-   "link": "https://www.lanacion.com.ar/economia/que-se-sabe-del-hackeo-que-obligo-a-bloquear-miles-de-tarjetas-de-credito-en-la-argentina-nid01012027/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2027-01-01T14:41:13.000Z",
    "tags": []
   },
   {
@@ -215,14 +316,6 @@
    "src": "Infobae",
    "region": "AR",
    "fecha": "2027-01-01T13:29:20.000Z",
-   "tags": []
-  },
-  {
-   "t": "“Enorme potencial”: una cadena de alimentos de Vietnam empezó a comprar mozzarella de una pyme argentina",
-   "link": "https://www.lanacion.com.ar/economia/campo/enorme-potencial-una-cadena-de-alimentos-de-vietnam-empezo-a-comprar-mozzarella-de-una-pyme-nid01012027/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2027-01-01T13:28:22.000Z",
    "tags": []
   },
   {
@@ -277,14 +370,6 @@
    "t": "El bróker Allaria renovó su cartera de inversiones y reveló sus 11 CEDEARs para 2027",
    "link": "https://www.iprofesional.com/finanzas/473240-11-cedears-elegidos-por-un-reconocido-broker-para-invertir-en-2027",
    "src": "iProfesional",
-   "region": "AR",
-   "fecha": "2027-01-01T12:00:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "De la abogacía a buscar agua: el hombre que sigue las señales de una cinta de acero",
-   "link": "https://www.lanacion.com.ar/economia/campo/de-la-abogacia-a-buscar-agua-el-hombre-que-sigue-las-senales-de-una-cinta-de-acero-nid01012027/",
-   "src": "La Nación",
    "region": "AR",
    "fecha": "2027-01-01T12:00:00.000Z",
    "tags": []
@@ -351,14 +436,6 @@
    "src": "La Nación",
    "region": "AR",
    "fecha": "2027-01-01T09:00:01.000Z",
-   "tags": []
-  },
-  {
-   "t": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
-   "link": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2027-01-01T08:05:30.000Z",
    "tags": []
   },
   {
@@ -468,14 +545,6 @@
    "src": "Ámbito",
    "region": "AR",
    "fecha": "2026-12-31T21:20:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
-   "link": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-31T21:18:13.000Z",
    "tags": []
   },
   {
@@ -1164,72 +1233,6 @@
    "region": "AR",
    "fecha": "2026-12-31T00:15:00.000Z",
    "tags": []
-  },
-  {
-   "t": "Los patentamientos de motos crecieron 37,3% en 2026",
-   "link": "https://www.ambito.com/economia/los-patentamientos-motos-crecieron-373-2026-n6361276",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-31T00:14:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Los patentamientos de autos cayeron 10,2% en 2026, pese al repunte de diciembre",
-   "link": "https://www.ambito.com/economia/los-patentamientos-autos-cayeron-102-2026-pese-al-repunte-diciembre-n6361259",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-31T00:09:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Dólar en enero de 2027: la city ya le puso precio y advirtió sobre tres riesgos cambiarios",
-   "link": "https://www.ambito.com/finanzas/dolar-enero-2027-la-city-ya-le-puso-precio-y-advirtio-tres-riesgos-cambiarios-n6361103",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-31T00:07:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Polémica en Santa Fe: excluirán a veterinarios que opten por vacunar contra la aftosa de forma independiente",
-   "link": "https://www.lanacion.com.ar/economia/campo/polemica-en-santa-fe-excluiran-a-veterinarios-que-opten-por-vacunar-contra-la-aftosa-de-forma-nid30122026/",
-   "src": "La Nación",
-   "region": "AR",
-   "fecha": "2026-12-30T23:50:11.000Z",
-   "tags": []
-  },
-  {
-   "t": "Cuba y la fallida apertura económica inspirada en el \"modelo vietnamita\": qué papel jugaron las sanciones de EEUU",
-   "link": "https://www.ambito.com/economia/cuba-y-la-fallida-apertura-economica-inspirada-el-modelo-vietnamita-que-papel-jugaron-las-sanciones-eeuu-n6361164",
-   "src": "Ámbito",
-   "region": "AR",
-   "fecha": "2026-12-30T23:45:00.000Z",
-   "tags": []
-  },
-  {
-   "t": "Las ventas de autos 0 km repuntaron fuerte en diciembre, pero cerraron el año 10% por debajo de 2025",
-   "link": "https://www.infobae.com/economia/2026/12/30/las-ventas-de-autos-0-km-repuntaron-fuerte-en-diciembre-pero-cerraron-el-ano-10-por-debajo-de-2025/",
-   "src": "Infobae",
-   "region": "AR",
-   "fecha": "2026-12-30T23:25:32.000Z",
-   "tags": []
-  },
-  {
-   "t": "This tiny Asian country is set to be the first to fly tourists in air taxis",
-   "link": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
-   "src": "CNBC",
-   "region": "US",
-   "fecha": "2026-12-30T23:13:14.000Z",
-   "tags": []
-  },
-  {
-   "t": "La bolsa argentina fue una de las 3 peores del mundo: el riesgo país, segundo en la región",
-   "link": "https://www.iprofesional.com/finanzas/473841-bolsa-argentina-fue-una-de-las-3-peores-del-mundo-el-riesgo-pais-segundo-en-la-region",
-   "src": "iProfesional",
-   "region": "AR",
-   "fecha": "2026-12-30T22:49:00.000Z",
-   "tags": [
-    "BONOS"
-   ]
   }
  ]
 }
